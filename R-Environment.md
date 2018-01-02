@@ -9,6 +9,28 @@ TOC
 
 ## Workspace and working directory
 
+### Working directory
+When importing or exporting data into R, it needs to know where to find files on your computer, this is called the working directory. Any thing that you want to import/export outside your working directory needs the entire pathway specified, or you need to change the working directory first.
+
+```R
+# To print your current working directory
+getwd()
+
+# To change your working directory
+setwd("/Users/Lucy/RWorkshop2017")
+```
+
+### Workspace
+
+Your workspace is the collection of all the variables you've defined.  You can easily see what those are in R Studio's "Environment" window.  You have the option to save all your variables using `save.image()` or specific objects using `save()`.  Remember, unless you tell it otherwise, anything you save will go into your current working directory.
+
+
+### Exercise
+
+1. Make a folder somewhere on your computer for this workshop.
+
+2. Set that folder as your working directory.
+
 ## Scripts (using them, saving them, loading them)
 A script is a series of commands that is executed by R to achieve author's goals.
 * In R, scripts are saved as .R files

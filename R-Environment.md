@@ -1,10 +1,14 @@
 TOC
+* R environment
 * Workspace and working directory
 * Scripts (using them, saving them, loading them)
-* Help files / stackoverflow
+* Help files
 * Comments
 
-### Workspace and working directory
+## R environment
+
+## Workspace and working directory
+
 ## Scripts (using them, saving them, loading them)
 A script is a series of commands that is executed by R to achieve author's goals.
 * In R, scripts are saved as .R files

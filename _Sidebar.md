@@ -1,0 +1,14 @@
+Home
+
+Day 1
+* R environment
+* Variables and functions
+* Data types
+* Types of objects
+
+Day 2
+* Conditionals and logical operators
+* Reading files
+* Exploring objects
+* Troubleshooting
+* Data frame navigation and manipulation

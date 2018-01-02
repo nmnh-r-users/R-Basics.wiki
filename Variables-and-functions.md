@@ -152,6 +152,3 @@ Using `seq()`, make a variable `every.other` such that when I run
 it returns:
 
     "1.1" "1.6" "2.1" "2.6" "3.1" "3.6" "4.1" "4.6" "apple"
-
-
-## What is a package?

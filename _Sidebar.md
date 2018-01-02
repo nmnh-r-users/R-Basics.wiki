@@ -7,7 +7,7 @@ Day 1
 * Types of objects
 
 Day 2
-* Conditionals and logical operators
+* [Conditionals and logical operators](https://github.com/nmnh-r-users/R-Basics/wiki/Conditionals-and-logical-operators)
 * Reading files
 * Exploring objects
 * Troubleshooting

@@ -35,7 +35,7 @@ print("Start run of code.")
 
 if(TRUE){
   print("This statement is true.")
-} else {
+} else { # here we give the false condition some actions
   print("This statement is false.")
 }
 

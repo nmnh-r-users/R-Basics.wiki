@@ -1,8 +1,8 @@
 [Home](https://github.com/nmnh-r-users/R-Basics/wiki)
 
 Day 1
-* [R environment](https://github.com/nmnh-r-users/R-Basics/wiki/R-environment)
-* [Variables and functions](https://github.com/nmnh-r-users/R-Basics/wiki/Variables-and-functions)
+* [Basics of R](https://github.com/nmnh-r-users/R-Basics/wiki/Basics-of-R)
+* [Variables and objects](https://github.com/nmnh-r-users/R-Basics/wiki/Variables-and-objects)
 * Data types
 * Types of objects
 

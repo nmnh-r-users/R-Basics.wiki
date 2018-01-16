@@ -18,11 +18,11 @@ The function `if()` evaluates a condition - whatever statement is inside the par
 print("Start run of code.")
 
 if(TRUE){
-  print("This statement is true.")
+  print("Our 'if' statement is true.")
 }
 
 if(FALSE){
-  print("This statement is false.")
+  print("Our 'if' statement is false.")
 }
 
 print("End run of code.")
@@ -34,9 +34,9 @@ The `else` statement.  If the conditional is `FALSE`, then it performs the code 
 print("Start run of code.")
 
 if(TRUE){
-  print("This statement is true.")
+  print("Our 'if' statement is true.")
 } else { # here we give the false condition some actions
-  print("This statement is false.")
+  print("Our 'if' statement is false.")
 }
 
 print("End run of code.")

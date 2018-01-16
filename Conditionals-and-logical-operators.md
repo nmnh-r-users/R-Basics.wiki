@@ -29,4 +29,4 @@ if(iris[, 1] > 7){
 }
 ```
 
-Did it work?  What happened?
+Did it work?  What happened?  What are some ways this can be improved on?

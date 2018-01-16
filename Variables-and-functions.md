@@ -2,153 +2,271 @@
 * Anatomy of a function
 * What is a package?
 
-## Naming variables
-## Anatomy of a function
+[To continue with the basics, you need to know that _functions_ perform actions. Function names can be recognized by the parentheses that follow them: `functionName()`.  We will go into much more detail over functions in a little bit.]
 
-### Function
+## What is a variable?
 
-_Functions_ perform actions. You can recognize a function because they are followed by parentheses.
+Variables are the names you assign objects to.  They hold information and, just like variables in formulas (ex: the `x` and `y` in `x = 2*y`), they are nicknames for some to-be-determined value. In R, variable names have no meaning until you assign a value to them and can be recognized as words with no quotation marks around them.
 
-You can view the function by typing the function name
-
+For example, running:
 ```R
-> log
+> grape
+```
+confuses R, because it has never seen that name before. It's not a thing yet, it has no value. However, you can run
+```R
+> grape <- "red"
+```
+Here we are assigning a _value_ to `grape` using an arrow `<-`.  If you then ask R what `grape` is by printing it like before, it will tell you that `grape` is a string of characters called `"red"`.
+```R
+> grape
+[1] "red"
+```
+You can overwrite variables with new values.
+```R
+> grape <- "green"
+> grape
+[1] "green"
+```
+You can manipulate variables.
+```R
+> grape <- 2 # grape is equivalent to the number 2
+> grape*grape
+[1] 4
+> ten.grapes <- 5*grape
+> ten.grapes
+[1] 10
 ```
 
-You run the function using parentheses
+**Namespace Violations** Because certain variables in base R already have meaning assigned to them, you need to be careful what you choose as variable names.  If you are unsure, try printing the object first.  Examples include: `c`, `T`, `F`, and `NA`.
 
+## What is an object?
+
+> The entities that R creates and manipulates are known as objects. These may be variables, arrays of numbers, character strings, functions, or more general structures built from such components.
+
+## Modes and classes
+
+There are a certain number of types of data that R recognizes.  These modes capture the fundamental properties of an object.  Common modes:
+* *numeric*: numbers, which R can perform arithmetic on among other things
+* *character*: words, always designated by quotation marks
+* *factor*: categories, which R keeps a lookup table for
+* *logical*: `TRUE`, `FALSE`, and `NA`, these words have special meaning to R and are returned after evaluations of the data
+
+In the simplest cases, an object's mode is also its class.  Other classes can exist however, like `phylo` which is a phylogenetic tree, which add additional properties on top of the mode.  For now we will stick with the simplest cases and so explore class properties.
+
+The type of object you are working with affects what functions can be performed on them. `2 + 2` means something to R, but `2 + "2"` does not. You can always use the function `class()` to discover what type of data you are working with.
+
+Two simple functions will help us explore different classes of objects: `is.xxx()` where xxx is a class and `class()`.
+
+Try these functions:
 ```R
-> log()
+> is.numeric(2)
+> is.numeric("two")
+> class("two")
+> class(is.numeric("two")) # a function inside of another function!
 ```
 
-### Arguments
+### Numeric
 
-Functions take _arguments_, which you write inside the parentheses. Arguments designate what information to perform the function's action on and any other settings the function has.
+As we saw with `grape`, R can do calculations with objects that are numeric.
+
+Examples: 2, 5, 100, 3e6, pi
 
 ```R
-> log(x=3) # has one argument x
-[1] 1.098612
-> log(x=3, base=10) # has two arguments x and base
-[1] 0.4771213
+grape # this should still be the number 2
+grape*10
 ```
 
-### Value
+### Character
 
-The output of a function is its _value_.
+A string of text, identifiable with the quotation marks.  This is pretty barebones - there isn't a lot that R can do automatically with characters - but great if you need to take words apart and put words together again.
+
+Example: "cat", "apple", "A sentence or something", "U.arctos"
 
 ```R
-> log(x=3, base=10)
-[1] 1.098612
-> a <- log(x=3, base=10) # assigning this function's value to a variable
+class(grape)
+
+grapeChar <- as.character(grape) # coerce grape the number into a string which we'll store in grapeChar
+
+grapeChar
+class(grapeChar)
+
+grapeChar*10
+```
+
+### Factor
+
+At face value, factors look like strings.  However, R treats factors like categories, generating a sort of lookup table.  You can define an order to the categories.  You can quickly rename a category and have it propagate through your data.
+
+```R
+# say we have coded up the public/private status of five universities as 1s and 0s
+univ <- c(0,0,1,0,1)
+
+is.factor(univ)
+is.numeric(univ)
+
+univFactor <- factor(univ, labels = c("private", "public"))
+
+is.factor(univFactor)
+
+univFactor
+```
+
+Turn to the person next to you to discuss what each line above is doing.  How is `factor()` deciding what categories our five universities are?  What happens if you coerce `univFactor` back to numeric?
+
+### Logical
+
+Anytime you ask R to evaluate something, you will get a `TRUE` or `FALSE` back.  You also use this to define arguments in functions, which we will come back to in the next session.  Similarly, `NA` (for "not available") represents missing numbers.
+
+**Logical Operators**
+
+Logical operators pose a question (e.g. is 3 greater than or equal to 10?).  R lets you know if the statement is TRUE or if it’s FALSE. Common logical operators include:
+
+Common Logical Operators
+<table>
+<tr><td><</td><td>less than</td><td><=</td><td>less than or equal to</td></tr>
+<tr><td>></td><td>greater than</td><td>>=</td><td>greater than or equal to</td></tr>
+<tr><td>==</td><td>equals</td><td>!=</td><td>does not equal</td></tr>
+<tr><td>|</td><td>or</td><td>&</td><td>and</td></tr>
+</table>
+
+Before you run the following, what is each line asking?  What do you expect the output to be?
+
+```R
+grape > 2
+
+grape >= 2
+
+grape == "red"
+
+grape == "red" | grape == 2
+```
+
+## Data structures
+
+![](http://image.slidesharecdn.com/3-r-tutorial-data-structure-151030161143-lva1-app6892/95/3-r-tutorial-data-structure-2-638.jpg?cb=1446222296)
+
+### Vectors
+
+Vectors are one-dimensional collection of objects - just a line of values (each one called an element). You can create vectors using the concatenate function `c()`.
+
+```R
+> a <- c(3, 6, 15, 20)
 > a
-[1] 1.098612
+[1] 3 6 15 20
+> class(a)
+[1] "numeric"
+> a*3
+[1] 9 18 45 60
 ```
 
-## Packages
-
-Packages are thematically bundled functions.  The functions in a package are often written to perform very specialized actions.  These packages are a result of R's open-source, and usually if you need to do something, someone has written a package for it.
-
-Examples of thematic packages:  
-+ `ape`: Analyses of Phylogenetics and Evolution  
-+ `vegan`: Community Ecology Package  
-+ `wesanderson`: A Wes Anderson Palette Generator
-
-There are two steps to being able to actually use any function that is bundled in a package.
-
-### 1. *Install* the package
-
-You need to download and install the package.  Once this is done, it's on your computer and you don't have to do this step again.  We'll need a package called `ggplot2` later on in this workshop.  You can install it using:
+Actions you take on vectors (like multiplying by 3) happen recursively - each element is effected in sequence.
 
 ```R
-> install.packages("ggplot2")
+a > 5
 ```
 
-Notice our use of quotation marks.  What's the difference between running this and:
+You can add new things to vectors.
+```R
+> a <- c(a,"thing") # note, we're using a variable to rewrite itself!
+> a
+[1] "3" "6" "15" "20" "thing"
+> class(a)
+[1] "character"
+> a*3
+Error in a * 3 : non-numeric argument to binary operator
+```
+Notice that by adding a different type of data (a string instead of another numeric), you've changed the class of your vector. In other words, R no longer thinks of 3, 6, 15, and 20 as numbers but as text.
+
+### Matrices
+
+Matrices are 2-dimensional vectors.
+
+### Arrays
+
+Arrays are matrices in more than 2 dimensions.
+
+### Data Frames
+
+Data frames are matrices where the columns can be different data types (a column of strings and a column of numbers together).
 
 ```R
-> install.packages(ggplot2)
+# a few examples data frames that come with base R
+iris
+mtcars
 ```
 
-We'll actually need a few packages for the rest of this workshop: `plyr` and `reshape2`.
+### Lists
 
-    > install.packages(c("plyr","reshape2"))
+Lists are collections of objects.  These objects can be anything.  The point of a list is that it can store together a bunch of different kinds of objects - strings, data frames, more lists, weird specialized objects like model outputs.  If variables are the labeled cardboard boxes you use to find your objects, lists are the garages that store those.
 
+## Indexing
 
-### 2. *Load* the package
+The function `str()` is great for exploring the structure and dimensions of your variables.
 
-To save on memory, R doesn't keep around every function from every package you've ever downloaded ready for you to use.  Every time you want to use a function in a package, you have to tell R you need it.
+### `[ ]`
+
+Vectors are 1-dimensional - you need one piece of information (index) to locate an element.  You can build a vector with the function `c()`.
 
 ```R
-> library(ggplot2)
+# build a vector called ten storing the values 1 through 10
+ten <- c(1,2,3,4,5,6,7,8,9,10)
+
+# another way to do this is
+ten <- c(1:10) ## this is a little shortcut to generate a sequence of numbers
+
+# return the 6th value stored in the vector "ten"
+ten[6]
+
+# try: return both the 8th and 9th values stored in the vector "ten"
 ```
 
-Since you only need to do this once, it's best to put it at the very top of your script, run it once at the start of your session, and move on.
+### `[ , ]`, `[ , , ]` and beyond
 
-```R
-# Here's an R script that I'm writing that I need a few packages for
-# install.packages(c("ggplot2","plyr","reshape2"))
-library(ggplot2)
-library(plyr)
-library(reshape2)
-```
+Matrices are 2-dimensional - you need two pieces of information (what row and what column) to locate an element.  Every row is a vector.  Every column is a vector.
 
-## Help files or `?`*function* or `help(`*function*`)`
+Arrays can have more than 2 dimensions.
 
-Documentation in R is really quite good once you know how to read it.  If you need to find out more about a function (what arguments it takes, what value it returns) you can run:
-```R
-> ?log
-```
+### `[[ ]]`
 
-or
-
-```R
-> help(log)
-```
-
-Likewise, the ability to read help files you come across online and understand community contributed advice is important.  This is why we are emphasizing learning some terminology (so when someone tells you your code is missing an argument, you'll know what that means!).
-
-### "log{base}"
-In the upper-left hand corner, you see a function name followed by a word in squiggly brackets.  That word is the **package** that the function is bundled into.  So if you're Googling around and come across the help file for a function you really want to use, you know where to find it.
-
-### Description
-Describes the purpose of the function or group of functions.
-
-### Usage
-Notice there are more functions there than just the one we looked up (`log()`).  These functions are all somehow closely related.  For more related functions, there is a section in the help file **See Also** that is also useful.
-
-### Arguments
-Lists arguments, what format/data type they should each be.
-
-* **Ordering**. R picks up the arguments in order. If you are giving a function its arguments out of order or skipping certain arguments, you need to tell it what argument you're filling in.
-
-```R
-log(x=3,base=10)
-log(3,10)
-log(10,3)
-log(10,x=3)
-```
-
-* **Defaults**.  Notice that some arguments are set ("=") in the definition of the function.  This is the default for that argument.  If you do not redefine it when you run your function, R uses that value.
-
-### Details
-This section often includes more detailed description of the function's purpose, equations it uses, what each option for an argument means, occasionally opinions.
-
-### Value
-The output of the function is its _value_.  This bit of documentation should tell you what type of object is returned.
-
-### Examples
-Examples are great.  If you still are unsure how to use a function, run through the examples on the help page.  You can also automatically run the examples for a function using `example(`_functionName_`)`
-
-## When you're lost
-
-People who have coded for years still Google everything all the time.  Even little simple things.  Community-driven resources, like StackOverflow, are your friends.
-
+Use double brackets for lists the way that you use single brackets for vectors.
 
 ### Exercise:
-Using `seq()`, make a variable `every.other` such that when I run
+```R
+# the following creates a list called "stuff", containing:
+#   a vector containing numbers 66 through 101
+#   the word "second"
+#   the data frame stored in mtcars that is built into R
 
-    > every.other
+stuff <- list(c(66:101),"second",mtcars)
 
-it returns:
+# 1) what is the 18th element of the numeric vector?
 
-    "1.1" "1.6" "2.1" "2.6" "3.1" "3.6" "4.1" "4.6" "apple"
+# 2) return a vector of TRUE and FALSE corresponding to which numbers
+#    in the numeric vector are less than 70 and greater than 80
+
+```
+
+
+## Scripting best practices
+
+**Naming variables**
+Don't use underscores ( _ ) or hyphens ( - ) in identifiers. Identifiers should be named according to the following conventions. The preferred form for variable names is all lower case letters and words separated with dots
+ * GOOD: avg.clicks 
+ * OK: avgClicks 
+ * BAD: avg_Clicks
+
+**Spacing**
+Place spaces around all binary operators (=, +, -, <-, etc.). 
+Do not place a space before a comma, but always place one after a comma. 
+
+```R
+# GOOD
+tab.prior <- table(df[df$days.from.opt < 0, "campaign.id"])
+total <- sum(x[, 1])
+total <- sum(x[1, ])
+```
+
+**Indentation**
+When indenting your code, use two spaces. Never use tabs or mix tabs and spaces. 
+
+**Lastly** be consistent. Pick a style for a script and stick with it. The earlier you incorporate consistently and style into your scripting, the better.

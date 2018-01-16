@@ -17,7 +17,7 @@ if(FALSE){
 print("End run of code.")
 ```
 
-# Exercise
+### Exercise
 
 We want to find out if any number in a vector (the first column of the R dataset `iris`) is greater than 7.  Here's my first attempt:
 
@@ -32,3 +32,5 @@ if(iris[, 1] > 7){
 Turn to a neighbor and discuss:
 * What happened?  Did it work?
 * What are some ways this can be improved on? (Try out some other approaches.)
+
+Next, find out `which` elements in the first column are greater than 7.

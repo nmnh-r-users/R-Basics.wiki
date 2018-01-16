@@ -4,8 +4,7 @@ Day 1
 * [Basics of R](https://github.com/nmnh-r-users/R-Basics/wiki/Basics-of-R)
 * [Variables and objects](https://github.com/nmnh-r-users/R-Basics/wiki/Variables-and-objects)
 * [Functions and packages](https://github.com/nmnh-r-users/R-Basics/wiki/Functions-and-packages)
-* Data types
-* Types of objects
+* Practice
 
 Day 2
 * [Conditionals and logical operators](https://github.com/nmnh-r-users/R-Basics/wiki/Conditionals-and-logical-operators)

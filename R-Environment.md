@@ -5,33 +5,31 @@ TOC
 * Help files
 * Comments
 
-## R environment
+## What is R?
 
-## Workspace and working directory
+R is a free open-source computer language and environment for statistics and visualizations. It is a higher level language, meaning it makes assumptions and has intuitions to make the user experience simpler, however this is at the cost of computational speed.
 
-### Working directory
-When importing or exporting data into R, it needs to know where to find files on your computer, this is called the working directory. Any thing that you want to import/export outside your working directory needs the entire pathway specified, or you need to change the working directory first.
+## The Program
 
-```R
-# To print your current working directory
-getwd()
+### R
+![](http://www.indiana.edu/~phonlab/R/WebsiteImages/With%20scripting%20window%20open.PNG)
 
-# To change your working directory
-setwd("/Users/Lucy/RWorkshop2017")
-```
+* R Console (left): keeps a log of what lines of script you have run and their outputs. You can't manipulate anything in its history, only read it. Anything after the `>` is a line of code you've run.
+ * You may run commands from the console, but it is not recommended for the bulk of your work. That is what scripts are for.
 
-### Workspace
+Choosing "File > New Document" opens up the script editor.
 
-Your workspace is the collection of all the variables you've defined.  You can easily see what those are in R Studio's "Environment" window.  You have the option to save all your variables using `save.image()` or specific objects using `save()`.  Remember, unless you tell it otherwise, anything you save will go into your current working directory.
+* Script editor (right): allows you to edit scripts (".R" files).  Scripts are a set of instructions - a recipe - that you give R to execute.
 
+### RStudio
+![](http://rprogramming.net/wp-content/uploads/2012/10/RStudio-Screenshot.png)
 
-### Exercise
+R Studio is a user interface for R that provides more graphical features.  When you open R Studio you will see 4 panels.  These include a script editor (here, top left) and an R console (bottom left) like in base R.  The other two are:
+* Environment and History (top right): an easy way to see all the R objects you've created and stored
+* Plots and Help (bottom right): where you can view plots and help screens that you generate
 
-1. Make a folder somewhere on your computer for this workshop.
+## The Script
 
-2. Set that folder as your working directory.
-
-## Scripts (using them, saving them, loading them)
 A script is a series of commands that is executed by R to achieve author's goals.
 * In R, scripts are saved as .R files
 * You can open and save them like any other file on your computer
@@ -69,6 +67,3 @@ Google's R style guide is a good place to start, but there are also other blogs 
 Comment your code. Entire commented lines should begin with # and one space.
 Short comments can be placed after code preceded by two spaces, #, and then one space.
 Again, comment your code. This is essential to remember what a script does, especially when you have not used it in a year and to make your scripts interpretable to other people.
-
-### Comments
-### Help files / stackoverflow

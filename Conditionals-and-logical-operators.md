@@ -42,7 +42,7 @@ if(TRUE){
 print("End run of code.")
 ```
 
-A combination `else if()` lets you list multiple 
+A combination `else if()` lets you list multiple conditions.
 
 
 ### Exercise

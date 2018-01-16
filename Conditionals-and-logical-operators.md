@@ -33,14 +33,10 @@ Turn to a neighbor and discuss:
 * What happened?  Did it work?
 * What are some ways this can be improved on? (Try out some other approaches.)
 
+Next, find out `which` elements in the first column of the `iris` dataset are greater than 7.
+
 ## Best practices
 
 Whenever you are trying to evaluate something, **always go back and check that it's working**.  You can do this by:
 * using dummy data, especially to test the extremes
-* using subsets of your real data, so you can go back and look
-
-### Exercise
-
-Find out `which` elements in the first column of the `iris` dataset are greater than 7.
-
-* What do 
+* using subsets of your real data, so you can go back and verify the output

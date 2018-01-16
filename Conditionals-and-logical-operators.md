@@ -16,3 +16,13 @@ if(FALSE){
 }
 print("End run of code.")
 ```
+
+# Exercise
+
+We want to find out if any number in a vector (the first columns of the R dataset `iris`) is greater than 7.
+
+```R
+if(iris[, 1] > 7){
+  print("Found sepal length greater than 7.")
+}
+```

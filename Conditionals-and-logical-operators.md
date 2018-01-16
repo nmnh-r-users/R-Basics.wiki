@@ -1,6 +1,14 @@
 ## Logical operators
 
+We discussed logical operators previously.  As a reminder, these allow you to create statements that result in TRUE or FALSE.
 
+Common Logical Operators
+<table>
+<tr><td><</td><td>less than</td><td><=</td><td>less than or equal to</td></tr>
+<tr><td>></td><td>greater than</td><td>>=</td><td>greater than or equal to</td></tr>
+<tr><td>==</td><td>equals</td><td>!=</td><td>does not equal</td></tr>
+<tr><td>|</td><td>or</td><td>&</td><td>and</td></tr>
+</table>
 
 ## if... else...
 
@@ -16,6 +24,11 @@ if(FALSE){
 }
 print("End run of code.")
 ```
+
+The `else` statement 
+
+A combination `else if()` lets you list multiple 
+
 
 ### Exercise
 

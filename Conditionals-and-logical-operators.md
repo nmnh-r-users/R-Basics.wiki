@@ -24,6 +24,8 @@ We want to find out if any number in a vector (the first column of the R dataset
 ```R
 if(iris[, 1] > 7){
   print("Found sepal length greater than 7.")
+}else{
+  print("Did NOT find sepal length greater than 7.")
 }
 ```
 

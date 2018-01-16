@@ -12,7 +12,7 @@ Common Logical Operators
 
 ## if... else...
 
-The function `if()` evaluates a condition - whatever is inside the parentheses.  If it is `TRUE`, it then continues to perform the actions following it in curly brackets.
+The function `if()` evaluates a condition - whatever statement is inside the parentheses.  If it is `TRUE`, it then continues to perform the actions following it in curly brackets.
 
 ```R
 print("Start run of code.")

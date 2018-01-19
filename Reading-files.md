@@ -8,3 +8,9 @@ Once your dataset is ready,
 ```
 
 The same way we used the function `list()` to create a list of objects, we can use `data.frame()` to create a data frame.  Remember, a data frame is essentially a bunch of vectors (which contain one type of data) stitched together vertically.
+
+``` R
+> data.frame(1:6, letters, "hey")
+> data.frame(1:26, letters, "hey")
+> data.frame(1:26, letters, c("hey", "you"))
+```

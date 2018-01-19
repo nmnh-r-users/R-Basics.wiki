@@ -1,7 +1,9 @@
-str()
+We've talked about indexing previously.  Here we'll cover other ways to explore the structure and contents of your object (particularly, data frames).
 
-head() and tail()
+## str()
 
-names(), rownames()
+## head() and tail()
 
-View()
+## names(), rownames()
+
+## View()

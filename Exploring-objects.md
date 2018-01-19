@@ -24,13 +24,3 @@ str(stuff)
 ## `names()` and `rownames()`
 
 ## View()
-
-## Best practices
-
-The less you hard-code, the better.  
-
-mtcars[, 2]
-
-mtcars$cyl
-
-The latter means, however, that if you rearrange your columns or delete certain columns, you will always recover the number of cylinders.

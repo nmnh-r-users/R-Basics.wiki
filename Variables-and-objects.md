@@ -201,8 +201,6 @@ Lists are collections of objects.  These objects can be anything.  The point of 
 
 ## Indexing
 
-The function `str()` is great for exploring the structure and dimensions of your variables.
-
 ### `[ ]`
 
 Vectors are 1-dimensional - you need one piece of information (index) to locate an element.  You can build a vector with the function `c()`.

@@ -13,4 +13,5 @@ The same way we used the function `list()` to create a list of objects, we can u
 > data.frame(1:6, letters, "hey")
 > data.frame(1:26, letters, "hey")
 > data.frame(1:26, letters, c("hey", "you"))
+> data.frame(1:26, letters, words = c("hey", "you"))
 ```

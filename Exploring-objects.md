@@ -2,7 +2,9 @@ We've talked about [indexing](https://github.com/nmnh-r-users/R-Basics/wiki/Vari
 
 ## `str()`
 
-The function `str()` is great for exploring the structure and dimensions of your variables.
+Objects, particularly outputs from functions that perform a number of tasks, can be complex - they can be incredibly large and/or contain nested lists and/or consist of multiple dimensions.
+
+The function `str()` is great for exploring the structure and dimensions of your objects.
 
 ## `head()` and `tail()`
 

@@ -8,6 +8,15 @@ Objects, particularly outputs from functions that perform a number of tasks, can
 
 The function `str()` is great for exploring the structure and dimensions of your objects.
 
+Let's go back to our list called `stuff`:
+
+``` R
+stuff <- list(c(66:101), "second", mtcars)
+
+# try this:
+str(stuff)
+```
+
 ## `head()` and `tail()`
 
 ## `names()` and `rownames()`

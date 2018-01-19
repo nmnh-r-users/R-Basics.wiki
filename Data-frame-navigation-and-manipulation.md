@@ -15,7 +15,9 @@ If you were interested in the "number of cylinders" column in the `mtcars` datas
 
 ```R
 mtcars[, 2]
-# and
+
+# or
+
 mtcars$cyl
 ```
 

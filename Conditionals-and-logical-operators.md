@@ -81,7 +81,7 @@ if(x < 50){ # WILL THIS BE TRUE OR FALSE?
 }
 ```
 
-## !
+## ! (exclamation point)
 
 The exclamation point ahead of a statement is a useful thing to know.  It turns `TRUE` to `FALSE` and vice versa.
 

@@ -14,6 +14,8 @@ Common Logical Operators
 
 The function `if()` evaluates a condition - whatever statement is inside the parentheses.  If it is `TRUE`, it then continues to perform the actions following it in curly brackets.
 
+Essentially it asks the following:
+
 ```R
 print("Start run of code.")
 
@@ -27,6 +29,10 @@ if(FALSE){
 
 print("End run of code.")
 ```
+
+### Practice
+
+
 
 The `else` statement.  If the conditional is `FALSE`, then it performs the code following the curly bracket.  We can rewrite the above code block to:
 
@@ -43,6 +49,29 @@ print("End run of code.")
 ```
 
 A combination `else if()` lets you list multiple conditions.
+
+## !
+
+The exclamation point ahead of a statement is a useful thing to know.  It turns `TRUE` to `FALSE` and vice versa.
+
+``` R
+1:10
+
+1:10 > 7
+
+!(1:10 > 7)
+
+# the statement "1 < 7" returns a TRUE
+if(1 < 7){
+  print("One is less than seven.")
+}
+
+# we flip that TRUE
+if(!(1 < 7)){
+  print("The conditional is FALSE, so this statement should not print.")
+}
+
+```
 
 
 ### Exercise

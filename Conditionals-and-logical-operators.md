@@ -64,14 +64,17 @@ print("End run of code.")
 
 ## if... else if...
 
-A combination `else if()` lets you list multiple conditions.  Note, it evaluates all the statements sequentially a.k.a. line by line.
+A combination `else if()` lets you list multiple conditions.
+
+Note, all the statements are evaluated sequentially a.k.a. line by line.
 
 ```R
 x <- 42
 
-if(x < 50){
+# before you run the following code, answer the questions in the comments
+if(x < 50){ # WILL THIS BE TRUE OR FALSE?
   print("Yes, x is less than 50.")
-}else if(x > 35){
+}else if(x > 35){ # WILL THIS BE TRUE OR FALSE?
   print("Yes, x is greater than 35.")
 }else{
   print("None of our criteria were met.")

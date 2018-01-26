@@ -38,6 +38,14 @@ Write a few lines of code, where if `x` is a number (any number), return that nu
 x <- 7
 ```
 
+Make sure it works!
+
+```R
+x <- 1000000000
+x <- -4
+x <- "word"
+```
+
 ## ... else
 
 The `else` statement.  If the conditional is `FALSE`, then it performs the code following the curly bracket.  We can rewrite the above code block to:

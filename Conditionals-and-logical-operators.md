@@ -59,7 +59,7 @@ The exclamation point ahead of a statement is a useful thing to know.  It turns 
 
 1:10 > 7
 
-!(1:10 > 7)
+!(1:10 > 7) # what are the parentheses for?
 
 # the statement "1 < 7" returns a TRUE
 if(1 < 7){

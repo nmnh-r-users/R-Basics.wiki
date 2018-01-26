@@ -11,4 +11,4 @@ Day 2
 * [Reading files](https://github.com/nmnh-r-users/R-Basics/wiki/Reading-files)
 * [Exploring objects](https://github.com/nmnh-r-users/R-Basics/wiki/Exploring-objects)
 * Troubleshooting
-* Data frame navigation and manipulation
+* [Data frame navigation and manipulation](https://github.com/nmnh-r-users/R-Basics/wiki/Data-frame-navigation-and-manipulation)

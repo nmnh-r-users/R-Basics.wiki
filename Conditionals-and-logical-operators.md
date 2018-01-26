@@ -70,11 +70,11 @@ A combination `else if()` lets you list multiple conditions.  Note, it evaluates
 x <- 42
 
 if(x < 50){
-
+  print("Yes, x is less than 50.")
 }else if(x > 35){
-  
+  print("Yes, x is greater than 35.")
 }else{
-
+  print("None of our criteria were met.")
 }
 ```
 

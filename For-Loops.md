@@ -1,6 +1,6 @@
 Loops are useful for repetitive code.
  
-##‘for loop’
+## ‘for loop’
 Let’s say you want to repeat some sequence, such as:
  
 ```R
@@ -50,7 +50,7 @@ for(i in 1:length(data)){ #length of a df gives # of columns
 rowSums(data)
 ```
 
-##Next
+## Next
 ‘next’ is useful if you want to omit certain data, like NAs or rainy days, to inspect/visualize data, subset data, or control flow.
              	
 e.g., you only want results for species with more than one observation
@@ -64,7 +64,7 @@ for (i in 1:length(data)) {
 }
 ```
 
-##While
+## While
 Similarly, ‘while’ is useful for evaluating specific parts of your data. As long as the condition is fulfilled, the loop continues.
  
 ```R
@@ -84,8 +84,8 @@ Columns: j
 #call a cell from your dataframe, e.g., data[i,j]
 data[1,2]
 >> 0
- 
-# for(i in 1:length(data)){
+
+for(i in 1:length(data)){
   print(sum(data[i,])) #gives row sums
   for(j in 1:length(species)){
   print(sum(data[,j])) #gives column sums

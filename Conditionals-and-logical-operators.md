@@ -34,6 +34,10 @@ print("End run of code.")
 
 Write a few lines of code, where if `x` is a number (any number), return that number plus 3.
 
+```R
+x <- 7
+```
+
 ## ... else
 
 The `else` statement.  If the conditional is `FALSE`, then it performs the code following the curly bracket.  We can rewrite the above code block to:
@@ -49,6 +53,7 @@ if(TRUE){
 
 print("End run of code.")
 ```
+
 ## if... else if...
 
 A combination `else if()` lets you list multiple conditions.
@@ -57,7 +62,7 @@ A combination `else if()` lets you list multiple conditions.
 
 The exclamation point ahead of a statement is a useful thing to know.  It turns `TRUE` to `FALSE` and vice versa.
 
-``` R
+```R
 1:10
 
 1:10 > 7

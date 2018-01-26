@@ -10,7 +10,7 @@ Common Logical Operators
 <tr><td>|</td><td>or</td><td>&</td><td>and</td></tr>
 </table>
 
-## if... else...
+## if...
 
 The function `if()` evaluates a condition - whatever statement is inside the parentheses.  If it is `TRUE`, it then continues to perform the actions following it in curly brackets.
 
@@ -32,7 +32,9 @@ print("End run of code.")
 
 ### Practice
 
+Write a few lines of code, where if `x` is a number (any number), return that number plus 3.
 
+## ... else
 
 The `else` statement.  If the conditional is `FALSE`, then it performs the code following the curly bracket.  We can rewrite the above code block to:
 
@@ -47,6 +49,7 @@ if(TRUE){
 
 print("End run of code.")
 ```
+## if... else if...
 
 A combination `else if()` lets you list multiple conditions.
 

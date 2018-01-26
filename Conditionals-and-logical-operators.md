@@ -32,7 +32,7 @@ print("End run of code.")
 
 ### Practice
 
-Write a few lines of code, where if `x` is a number (any number), return that number plus 3.
+Write a few lines of code, where if `x` is a number (any number), return that number plus 3.  Let's get you started...
 
 ```R
 x <- 7

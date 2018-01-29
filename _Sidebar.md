@@ -19,3 +19,4 @@ Day 3
 * [Apply functions](https://github.com/nmnh-r-users/R-Basics/wiki/Apply-functions)
 
 Day 4
+* [Plyr functions](https://github.com/nmnh-r-users/R-Basics/wiki/Plyr-functions)

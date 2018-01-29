@@ -16,10 +16,10 @@ Day 2
 Day 3
 * [Loops](https://github.com/nmnh-r-users/R-Basics/wiki/Loops)
 * [Building functions](https://github.com/nmnh-r-users/R-Basics/wiki/Building-Functions)
-* [Apply functions](https://github.com/nmnh-r-users/R-Basics/wiki/Apply-functions)
+* [Apply functions](https://github.com/nmnh-r-users/R-Basics/wiki/Apply-functions) **
 
 Day 4
 * [Plyr functions](https://github.com/nmnh-r-users/R-Basics/wiki/Plyr-functions)
-* [Reshape](https://github.com/nmnh-r-users/R-Basics/wiki/Reshape)
+* [Reshape](https://github.com/nmnh-r-users/R-Basics/wiki/Reshape) ** also, call TIDR?
 * [Plotting basics](https://github.com/nmnh-r-users/R-Basics/wiki/Plotting-Basics)
-* [ggplot](https://github.com/nmnh-r-users/R-Basics/wiki/ggplot)
+* [ggplot](https://github.com/nmnh-r-users/R-Basics/wiki/ggplot) **

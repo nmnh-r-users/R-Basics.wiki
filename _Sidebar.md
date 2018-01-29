@@ -22,3 +22,4 @@ Day 4
 * [Plyr functions](https://github.com/nmnh-r-users/R-Basics/wiki/Plyr-functions)
 * [Reshape](https://github.com/nmnh-r-users/R-Basics/wiki/Reshape)
 * [Plotting basics](https://github.com/nmnh-r-users/R-Basics/wiki/Plotting-Basics)
+* [ggplot](https://github.com/nmnh-r-users/R-Basics/wiki/ggplot)

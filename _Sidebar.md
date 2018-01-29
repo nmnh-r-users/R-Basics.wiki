@@ -14,6 +14,6 @@ Day 2
 * [Data frame navigation and manipulation](https://github.com/nmnh-r-users/R-Basics/wiki/Data-frame-navigation-and-manipulation)
 
 Day 3
-* [Loops] (https://github.com/nmnh-r-users/R-Basics/wiki/Loops)
+* [Loops](https://github.com/nmnh-r-users/R-Basics/wiki/Loops)
 
 Day 4

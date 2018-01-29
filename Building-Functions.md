@@ -1,7 +1,6 @@
 ## Building a function
 
-NOTE refer back to Day 2 conditionals and logical operators (if...else…)
- https://github.com/nmnh-r-users/R-Basics/wiki/Conditionals-and-logical-operators#practice
+Refer back to Day 2 * [conditionals and logical operators](https://github.com/nmnh-r-users/R-Basics/wiki/Conditionals-and-logical-operators#practice)
 
 Naming a function: NameName
  

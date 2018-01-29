@@ -15,5 +15,6 @@ Day 2
 
 Day 3
 * [Loops](https://github.com/nmnh-r-users/R-Basics/wiki/Loops)
+* [Building functions](https://github.com/nmnh-r-users/R-Basics/wiki/Building-Functions)
 
 Day 4

@@ -84,6 +84,8 @@ if(x < 50){ # WILL THIS BE TRUE OR FALSE?
 }else{
   print("None of our criteria were met.")
 }
+
+# what statement do you expect will print out in the console?
 ```
 
 ## ! (exclamation point)

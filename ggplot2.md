@@ -2,7 +2,7 @@ ggplot2 is a widely used package for data visualization.
 
 You can create in highly customizable plots with aesthetically pleasing defaults.
 
-ggplot2 syntax functions much the same way as Adobe Illustrator - you build your plots layer by layer.
+The syntax for ggplot2 is different than what we've encountered before.  Think of it, however, as function much in the same way as Adobe Illustrator - you build your plots layer by layer.
 
 First, initialize a new plot with the function `ggplot()`.  Often, this function is used to define shared defaults for all the other layers - for example, what dataset to reference or what should be used as your x and y coordinates.
 
@@ -30,3 +30,9 @@ ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width, colour = Species)) +
   geom_smooth(method = lm)
 ```
 There's two kinds of objects you can add to a plot: "geom" and layers that affect the overall look.
+
+# Guides
+
+[Reference page linking to worked examples](http://ggplot2.tidyverse.org/reference/)
+
+[Cheat sheet](https://www.rstudio.com/wp-content/uploads/2015/03/ggplot2-cheatsheet.pdf)

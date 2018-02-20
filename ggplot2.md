@@ -19,7 +19,7 @@ ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width)) +
   geom_point() +
   geom_smooth(method = lm)
 
-# color points by Species
+# color points by groups defined by Species
 ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width)) +
   geom_point(aes(colour = Species)) +
   geom_smooth(method = lm)

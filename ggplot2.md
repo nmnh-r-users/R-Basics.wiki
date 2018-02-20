@@ -29,6 +29,8 @@ The function `aes()` defines the link between data and visuals, controlling data
 * x and y axis scales (should x go from -2 to 10 or from 0 to 500?)
 * points (what coordinates should points be drawn at?)
 
+These types of questions are answered by your data.
+
 Visual features that do not depend on the data should be listed outside of `aes()`.  For example, if points in our iris plot should be colored by Species, then we add the argument "color" inside `aes()`:
 
 ``` R

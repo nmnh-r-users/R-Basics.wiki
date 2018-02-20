@@ -35,6 +35,11 @@ There's two kinds of objects you can add to a plot: "geom" and layers that affec
 
 # Changing cosmetic details
 
+### Labels
+
+### Legends
+
+### Themes
 
 
 # Guides

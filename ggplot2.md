@@ -25,9 +25,7 @@ class(g)
 
 ## Aesthetic mappings (`aes()`)
 
-It defines data-dependent aspects of the plot.  Where points are, how they should be grouped.
-
-Links data to visuals.
+The function `aes()` defines the link between data and visuals, controlling data-dependent aspects of the plot.
 
 Visual features that do not depend on the data should be listed outside of `aes()`.  For example, if points in our iris plot should be colored by Species, then we add the argument "color" inside `aes()`:
 

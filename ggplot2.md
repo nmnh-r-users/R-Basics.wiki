@@ -2,7 +2,7 @@ ggplot2 is a widely used package for data visualization, allowing you to create 
 
 The syntax for ggplot2 is different than what we've encountered before.  Think of it, however, as functioning much in the same way as Adobe Illustrator - you build your plots layer by layer, adjusting either each layer or the entire workspace until the final image looks the way you want it to.
 
-# Initialize a plot
+# Initialize a plot (`ggplot()`)
 
 First, initialize a new plot with the function `ggplot()`.  Often, this function is used to define shared defaults for all the other layers - for example, what dataset to reference or what should be used as your x and y coordinates.
 
@@ -23,6 +23,7 @@ g
 class(g)
 ```
 
+# Aesthetic mappings (`aes()`)
 
 # Add layers
 

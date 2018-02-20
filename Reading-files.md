@@ -15,10 +15,10 @@ The same way we used the function `list()` to create a list of objects, we can u
 
 ### Practice
 
-Turn to a neighbor and discuss the differences between these four lines of code and their outputs:
+Turn to a neighbor and discuss the **differences** between these four lines of code and their outputs:
 
 ``` R
-> data.frame(1:6, letters, "hey")
+> data.frame(1:5, letters, "hey")
 > data.frame(1:26, letters, "hey")
 > data.frame(1:26, letters, c("hey", "you"))
 > data.frame(1:26, letters, words = c("hey", "you"))

@@ -13,6 +13,17 @@ ggplot()
 ggplot(data = iris)
 ```
 
+Just like numbers and data frames, this plot is an object that we can save to a variable to recall later.
+
+``` R
+g <- ggplot(data = iris)
+
+g
+
+class(g)
+```
+
+
 # Add layers
 
 ``` R

@@ -4,6 +4,8 @@ You can create in highly customizable plots with aesthetically pleasing defaults
 
 The syntax for ggplot2 is different than what we've encountered before.  Think of it, however, as function much in the same way as Adobe Illustrator - you build your plots layer by layer.
 
+# Initialize a plot
+
 First, initialize a new plot with the function `ggplot()`.  Often, this function is used to define shared defaults for all the other layers - for example, what dataset to reference or what should be used as your x and y coordinates.
 
 ``` R
@@ -12,6 +14,8 @@ ggplot()
 # let's use the iris dataset for our plot
 ggplot(data = iris)
 ```
+
+# Add layers
 
 ``` R
 # no color grouping
@@ -30,6 +34,10 @@ ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width, colour = Species)) +
   geom_smooth(method = lm)
 ```
 There's two kinds of objects you can add to a plot: "geom" and layers that affect the overall look.
+
+# Changing cosmetic details
+
+
 
 # Guides
 

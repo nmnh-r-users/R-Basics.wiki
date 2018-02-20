@@ -10,8 +10,8 @@ Day 2
 * [Conditionals and logical operators](https://github.com/nmnh-r-users/R-Basics/wiki/Conditionals-and-logical-operators)
 * [Reading files](https://github.com/nmnh-r-users/R-Basics/wiki/Reading-files)
 * [Exploring objects](https://github.com/nmnh-r-users/R-Basics/wiki/Exploring-objects)
-* Troubleshooting
 * [Data frame navigation and manipulation](https://github.com/nmnh-r-users/R-Basics/wiki/Data-frame-navigation-and-manipulation)
+* Troubleshooting
 
 Day 3
 * [Loops](https://github.com/nmnh-r-users/R-Basics/wiki/Loops)

@@ -29,18 +29,18 @@ It defines data-dependent aspects of the plot.  Where points are, how they shoul
 
 Links data to visuals.
 
-For example, if points in our iris plot should be colored by Species, then we define 
+Visual features that do not depend on the data should be listed outside of `aes()`.  For example, if points in our iris plot should be colored by Species, then we define 
 
 ``` R
-ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width)) +
-  geom_point(aes(color = Species))
+ggplot(data = iris) +
+  geom_point(aes(x = Sepal.Length, y = Sepal.Width, color = Species))
 ```
 
-However, if all points should be magenta, then
+However, if **all** points should be magenta, then
 
 ``` R
-ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width)) +
-  geom_point(color = "magenta")
+ggplot(data = iris) +
+  geom_point(aes(x = Sepal.Length, y = Sepal.Width), color = "magenta")
 ```
 
 ## Add layers

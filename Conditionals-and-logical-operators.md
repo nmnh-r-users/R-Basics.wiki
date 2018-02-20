@@ -36,9 +36,14 @@ Write a few lines of code, where if `x` is a number (any number), return that nu
 
 ```R
 x <- 7
+
+if(  ){
+
+}
+
 ```
 
-Make sure it works!
+Test to make sure your code works. (Try different values for `x`.)
 
 ```R
 x <- 1000000000

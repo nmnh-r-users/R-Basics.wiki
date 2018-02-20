@@ -1,6 +1,6 @@
 ggplot2 is a widely used package for data visualization, allowing you to create highly customizable plots with aesthetically pleasing defaults.
 
-The syntax for ggplot2 is different than what we've encountered before.  Think of it, however, as function much in the same way as Adobe Illustrator - you build your plots layer by layer, adjusting little details along the way.
+The syntax for ggplot2 is different than what we've encountered before.  Think of it, however, as function much in the same way as Adobe Illustrator - you build your plots layer by layer, adjusting either each layer or the entire workspace until the final image looks the way you want it to.
 
 # Initialize a plot
 

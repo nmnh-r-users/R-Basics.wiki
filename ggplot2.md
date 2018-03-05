@@ -37,6 +37,19 @@ ggplot(data = iris)
 ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width))
 ```
 
+## Layers
+
+It is impossible to fully outline the purpose of `aes()` without first getting the hang of layers.
+
+There's two kinds of objects you can add to a plot: "geom" and layers that affect the overall look.
+
+Let's add a layer of points:
+
+``` R
+ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width)) +
+  geom_point()
+```
+
 Visual features that do not depend on the data should be listed outside of `aes()`.  For example, if points in our iris plot should be colored by Species, then we add the argument "color" inside `aes()`:
 
 ``` R
@@ -69,7 +82,6 @@ ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width, colour = Species)) +
   geom_point() +
   geom_smooth(method = lm)
 ```
-There's two kinds of objects you can add to a plot: "geom" and layers that affect the overall look.
 
 ## Changing cosmetic details
 

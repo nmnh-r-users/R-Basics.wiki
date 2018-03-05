@@ -73,6 +73,8 @@ There's two kinds of objects you can add to a plot: "geom" and layers that affec
 
 ### Themes
 
+## Facets (`facet_wrap()` and `facet_grid()`)
+
 ## More
 
 You can plot multiple datasets on the same plot by defining the "data = " argument for each layer that does not match the default.

@@ -31,6 +31,12 @@ The function `aes()` defines the link between data and visuals, controlling data
 
 These types of questions are answered by your data.
 
+``` R
+ggplot(data = iris)
+
+ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width))
+```
+
 Visual features that do not depend on the data should be listed outside of `aes()`.  For example, if points in our iris plot should be colored by Species, then we add the argument "color" inside `aes()`:
 
 ``` R

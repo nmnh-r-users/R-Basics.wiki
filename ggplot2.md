@@ -29,11 +29,12 @@ The function `aes()` defines the link between data and visuals, controlling data
 * x and y axis scales (should x go from -2 to 10 or from 0 to 500?)
 * points (what coordinates should points be drawn at?)
 
-These types of questions are answered by your data.
+The plot refers to your data in order to learn how items should be displayed.
 
 ``` R
 ggplot(data = iris)
 
+# we'll add a default location for the plot to find x and y values
 ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width))
 ```
 

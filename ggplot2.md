@@ -43,8 +43,7 @@ It is impossible to fully outline the purpose of `aes()` without first getting t
 
 There's two kinds of objects you can add to a plot: "geom" and layers that affect the overall look.  Add a layer using the plus sign (`+`).  "geom"s
 
-* Full list of geoms: http://ggplot2.tidyverse.org/reference/#section-layer-geoms
-* Some examples of geoms: http://sape.inf.usi.ch/quick-reference/ggplot2/geom
+Full list of geoms: http://ggplot2.tidyverse.org/reference/#section-layer-geoms
 
 Let's add a layer of points:
 

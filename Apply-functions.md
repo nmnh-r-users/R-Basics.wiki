@@ -1,3 +1,6 @@
+The `apply()` family of functions
+Rather than iterating 
+
 Apply functions are highly efficient for loops.  
 
 There are lots of different variations of apply functions.  Pick which one fits the format of the object your are attempting to analyze (e.g., `apply()` works across rows or columns in a data frame, `lapply()` works across each element in a list).

@@ -27,7 +27,7 @@ for(age in x){
   print(paste(“I have lived in DC for”, x, “years)) 
 }
 ```
-Practical example:
+### Practical example
 ```R
 #dataframe with species and occurrences
 species <- letters[1:4]

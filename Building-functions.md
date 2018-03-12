@@ -42,9 +42,9 @@ test.1 <- c(1, 2, 3, 1, 3, 4)
 test.2 <- c(“one”, “two”, “three”, “one”, “three”, “four”)
 test.3 <- matrix(c(1, 2, 3, 1, 3, 4), ncol = 2, nrow = 4)
 ```
-now try it removing the following: vector error check, numeric error check, return line)
- 
-Exercise: Create a function to get the mean for each row of data
+###Exercise: 
+Now try it removing the following: vector error check, numeric error check, return line
+Create a function to get the mean for each row of data
  
 ## Turning a loop into a function: 
 ```R

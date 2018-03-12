@@ -37,7 +37,7 @@ You can manipulate variables.
 [1] 10
 ```
 
-**Namespace Violations** Because certain variables in base R already have meaning assigned to them, you need to be careful what you choose as variable names.  If you are unsure, try printing the object first.  Examples include: `c`, `T`, `F`, and `NA`.
+**Namespace Violations** Because certain variables in base R already have meanings assigned to them, you need to be careful what you choose as variable names.  If you are unsure, try printing the object first.  Examples include: `c`, `T`, `F`, and `NA`.
 
 ## What is an object?
 
@@ -51,7 +51,7 @@ There are a certain number of types of data that R recognizes.  These modes capt
 * *factor*: categories, which R keeps a lookup table for
 * *logical*: `TRUE`, `FALSE`, and `NA`, these words have special meaning to R and are returned after evaluations of the data
 
-In the simplest cases, an object's mode is also its class.  Other classes can exist however, like `phylo` which is a phylogenetic tree, which add additional properties on top of the mode.  For now we will stick with the simplest cases and so explore class properties.
+In the simplest cases, an object's mode is also its class.  Other classes can exist, however, like `phylo` which is a phylogenetic tree, which adds additional properties on top of the mode.  For now, we will stick with the simplest cases and so explore class properties.
 
 The type of object you are working with affects what functions can be performed on them. `2 + 2` means something to R, but `2 + "2"` does not. You can always use the function `class()` to discover what type of data you are working with.
 
@@ -64,6 +64,9 @@ Try these functions:
 > class("two")
 > class(is.numeric("two")) # a function inside of another function!
 ```
+### Exercise
+Assign a variable or an array to "X", which you already created.
+What type of array is "X"? How do you know?
 
 ### Numeric
 
@@ -147,7 +150,7 @@ grape == "red" | grape == 2
 
 ### Vectors
 
-Vectors are one-dimensional collection of objects - just a line of values (each one called an element). You can create vectors using the concatenate function `c()`.
+Vectors are a one-dimensional collection of objects - just a line of values (each one called an element). You can create vectors using the concatenate function `c()`.
 
 ```R
 > a <- c(3, 6, 15, 20)

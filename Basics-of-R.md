@@ -43,7 +43,7 @@ A script is a series of commands that is executed by R to achieve author's goals
 
 There are two ways to run lines of script you've written: using the "run" button in the menu or pressing Ctrl+Enter (Cmd+Enter). If nothing is highlighted, doing either action will automatically run only the line of code your cursor is on. You can also highlight any amount of code and it will run only what is highlighted.
 
-###Exercise
+### Exercise
 Open your R script in R Studio.
 Set your working directory to where the script is saved.
 Write "X" in your code. Hit shift + return.

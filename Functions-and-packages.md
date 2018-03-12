@@ -16,6 +16,10 @@ You run the function using parentheses
 > log()
 ```
 
+###Exercise
+Try it: run log() on some number.
+Now assign the number to a variable, and run log(). What happens?
+
 ### Arguments
 
 Functions take _arguments_, which you write inside the parentheses. Arguments designate what information to perform the function's action on and any other settings the function has.

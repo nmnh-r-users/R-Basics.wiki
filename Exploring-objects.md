@@ -2,9 +2,9 @@ We've talked about [indexing](https://github.com/nmnh-r-users/R-Basics/wiki/Vari
 
 ## `str()`
 
-Objects, particularly outputs from functions that perform a number of tasks, can be complex - they can be incredibly large and/or contain nested lists and/or consist of multiple dimensions.
+Objects, especially outputs from functions that perform a number of tasks, can be complex - they can be incredibly large and/or contain nested lists and/or consist of multiple dimensions.
 
-(For example, objects with the class `multiPhylo` may contain a list of multiple phylogenetic trees, where each one of those trees is in turn a list containing data frames of taxon names, topology, branch lengths, etc.)
+(For example, objects with the class `multiPhylo` may contain a list of multiple phylogenetic trees, where each one of those trees is, in turn, a list containing data frames of taxon names, topology, branch lengths, etc.)
 
 The function `str()` is great for exploring the structure and dimensions of your objects.
 
@@ -20,6 +20,9 @@ str(stuff)
 ## `head()` and `tail()`
 
 `head()` and `tail()` are functions that let you view the beginning and the end of your objects (most types excepts lists).  Perhaps you are unsure if a dataset loaded in properly without formatting issues or if the transformation on your data frame or on a column worked - these functions are great for making sure your data look the way you want them to look.
+
+###Exercise
+What are the first 10 and last 10 elements of the list "stuff"?
 
 ## `names()` and `rownames()`
 

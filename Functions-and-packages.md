@@ -16,7 +16,7 @@ You run the function using parentheses
 > log()
 ```
 
-###Exercise
+### Exercise
 Try it: run log() on some number.
 Now assign the number to a variable, and run log(). What happens?
 
@@ -143,7 +143,7 @@ Examples are great.  If you still are unsure how to use a function, run through 
 People who have coded for years still Google everything all the time.  Even little simple things.  Community-driven resources, like StackOverflow, are your friends.
 
 
-### Exercise:
+### Exercise
 Using `seq()`, make a variable `every.other` such that when I run
 
     > every.other

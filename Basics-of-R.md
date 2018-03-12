@@ -21,6 +21,9 @@ Choosing "File > New Document" opens up the script editor.
 
 * Script editor (right): allows you to edit scripts (".R" files).  Scripts are a set of instructions - a recipe - that you give R to execute.
 
+### Exercise
+Create a new file in R.
+
 ### RStudio
 ![](http://rprogramming.net/wp-content/uploads/2012/10/RStudio-Screenshot.png)
 
@@ -39,6 +42,11 @@ A script is a series of commands that is executed by R to achieve author's goals
 ### Running your script
 
 There are two ways to run lines of script you've written: using the "run" button in the menu or pressing Ctrl+Enter (Cmd+Enter). If nothing is highlighted, doing either action will automatically run only the line of code your cursor is on. You can also highlight any amount of code and it will run only what is highlighted.
+
+###Exercise
+Open your R script in R Studio.
+Set your working directory to where the script is saved.
+Write "X" in your code. Hit shift + return.
 
 ### ANNOTATE, ANNOTATE, ANNOTATE
 

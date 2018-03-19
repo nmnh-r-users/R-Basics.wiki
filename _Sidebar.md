@@ -14,12 +14,12 @@ Day 3
 * Troubleshooting
 
 Day 4
-* [Loops](https://github.com/nmnh-r-users/R-Basics/wiki/Loops)
-* [Building functions](https://github.com/nmnh-r-users/R-Basics/wiki/Building-Functions)
-* [Apply functions](https://github.com/nmnh-r-users/R-Basics/wiki/Apply-functions) **
-
-Day 5
-* [Efficient data analysis (plyr package)](https://github.com/nmnh-r-users/R-Basics/wiki/Plyr-functions) **
-* [Data reorganization (reshape and tidyr packages)](https://github.com/nmnh-r-users/R-Basics/wiki/Reshape) ** also, call TIDR?
 * [Plotting basics](https://github.com/nmnh-r-users/R-Basics/wiki/Plotting-Basics)
 * [Advanced plotting (ggplot2 package)](https://github.com/nmnh-r-users/R-Basics/wiki/ggplot2) **
+* [Loops](https://github.com/nmnh-r-users/R-Basics/wiki/Loops)
+
+Day 5
+* [Building functions](https://github.com/nmnh-r-users/R-Basics/wiki/Building-Functions)
+* [Apply functions](https://github.com/nmnh-r-users/R-Basics/wiki/Apply-functions) **
+* [Efficient data analysis (plyr package)](https://github.com/nmnh-r-users/R-Basics/wiki/Plyr-functions) **
+* [Data reorganization (reshape and tidyr packages)](https://github.com/nmnh-r-users/R-Basics/wiki/Reshape) ** also, call TIDR?

@@ -19,7 +19,7 @@ Day 4
 * [Apply functions](https://github.com/nmnh-r-users/R-Basics/wiki/Apply-functions) **
 
 Day 5
-* [Efficient data analysis (plyr package)](https://github.com/nmnh-r-users/R-Basics/wiki/Plyr-functions)
+* [Efficient data analysis (plyr package)](https://github.com/nmnh-r-users/R-Basics/wiki/Plyr-functions) **
 * [Data reorganization (reshape and tidyr packages)](https://github.com/nmnh-r-users/R-Basics/wiki/Reshape) ** also, call TIDR?
 * [Plotting basics](https://github.com/nmnh-r-users/R-Basics/wiki/Plotting-Basics)
 * [Advanced plotting (ggplot2 package)](https://github.com/nmnh-r-users/R-Basics/wiki/ggplot2) **

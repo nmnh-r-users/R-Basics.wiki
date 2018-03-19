@@ -1,6 +1,6 @@
 [Home](https://github.com/nmnh-r-users/R-Basics/wiki)
 
-Day 1 and 2
+Day 1 or 2
 * [Basics of R](https://github.com/nmnh-r-users/R-Basics/wiki/Basics-of-R)
 * [Variables and objects](https://github.com/nmnh-r-users/R-Basics/wiki/Variables-and-objects)
 * [Functions and packages](https://github.com/nmnh-r-users/R-Basics/wiki/Functions-and-packages)

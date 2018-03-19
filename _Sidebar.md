@@ -21,5 +21,5 @@ Day 4
 Day 5
 * [Building functions](https://github.com/nmnh-r-users/R-Basics/wiki/Building-Functions)
 * [Apply functions](https://github.com/nmnh-r-users/R-Basics/wiki/Apply-functions) **
-* [Efficient data analysis (plyr package)](https://github.com/nmnh-r-users/R-Basics/wiki/Plyr-functions) **
-* [Data reorganization (reshape and tidyr packages)](https://github.com/nmnh-r-users/R-Basics/wiki/Reshape) ** also, call TIDR?
+* [Efficient data analysis (dplyr package)](https://github.com/nmnh-r-users/R-Basics/wiki/Efficient-data-analysis) **
+* [Data reorganization (tidyr packages)](https://github.com/nmnh-r-users/R-Basics/wiki/Data-reorganization) **

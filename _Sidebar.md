@@ -11,15 +11,17 @@ Day 3
 * [Reading files](https://github.com/nmnh-r-users/R-Basics/wiki/Reading-files)
 * [Exploring objects](https://github.com/nmnh-r-users/R-Basics/wiki/Exploring-objects)
 * [Data frame navigation and manipulation](https://github.com/nmnh-r-users/R-Basics/wiki/Data-frame-navigation-and-manipulation)
-* Troubleshooting
+* Practice
 
 Day 4
 * [Plotting basics](https://github.com/nmnh-r-users/R-Basics/wiki/Plotting-Basics)
 * [Advanced plotting (ggplot2 package)](https://github.com/nmnh-r-users/R-Basics/wiki/ggplot2) **
 * [Loops](https://github.com/nmnh-r-users/R-Basics/wiki/Loops)
+* Practice
 
 Day 5
 * [Building functions](https://github.com/nmnh-r-users/R-Basics/wiki/Building-Functions)
 * [Apply functions](https://github.com/nmnh-r-users/R-Basics/wiki/Apply-functions) **
 * [Efficient data analysis (dplyr package)](https://github.com/nmnh-r-users/R-Basics/wiki/Efficient-data-analysis) **
 * [Data reorganization (tidyr packages)](https://github.com/nmnh-r-users/R-Basics/wiki/Data-reorganization) **
+* Wrap up

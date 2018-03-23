@@ -15,7 +15,7 @@ Day 3
 
 Day 4
 * [Plotting basics](https://github.com/nmnh-r-users/R-Basics/wiki/Plotting-Basics)
-* [Advanced plotting (ggplot2 package)](https://github.com/nmnh-r-users/R-Basics/wiki/ggplot2) **
+* [Advanced plotting (ggplot2 package)](https://github.com/nmnh-r-users/R-Basics/wiki/Advanced-plotting) **
 * [Loops](https://github.com/nmnh-r-users/R-Basics/wiki/Loops)
 * Practice
 

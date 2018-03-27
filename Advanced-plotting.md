@@ -2,6 +2,8 @@ ggplot2 is a widely used package for data visualization, allowing you to create 
 
 The syntax for ggplot2 is different than what we've encountered before.  Think of it, however, as functioning much in the same way as Adobe Illustrator - you build your plots layer by layer, adjusting either each layer or the entire workspace until the final image looks the way you want it to.
 
+Check out http://www.cookbook-r.com/Graphs/ for worked examples and explanations of how to make minor modifications to plots.
+
 ## Install and load ggplot2
 
 Remember how?
@@ -125,6 +127,8 @@ http://ggplot2.tidyverse.org/articles/ggplot2-specs.html
 You can plot multiple datasets on the same plot by defining the "data = " argument for each layer that does not match the default.
 
 ## Guides
+
+[Cookbook for R's ggplot2 resource](http://www.cookbook-r.com/Graphs/)
 
 [Reference page linking to worked examples](http://ggplot2.tidyverse.org/reference/)
 

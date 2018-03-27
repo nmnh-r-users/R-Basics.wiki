@@ -8,7 +8,7 @@ Remember how?
 
 ## Initialize a plot (`ggplot()`)
 
-First, initialize a new plot with the function `ggplot()`.  Often, this function is used to define shared defaults for all the other layers - for example, what dataset to reference or what should be used as your x and y coordinates.
+First, initialize a new plot with the function `ggplot()`.  Often, this function is used to define shared defaults for all the other layers - for example, what dataset to reference or what should be used as your x and y coordinates.  We will get to this in the next step.
 
 ``` R
 ggplot()

@@ -88,19 +88,20 @@ ggplot(data = iris) +
 Turn to the person next to you and chat about:
 1) what is different between the code in the following three plots
 2) what effect do the changes have on how the plot is rendered
+3) why??
 
 ``` R
-# no color grouping
+# plot 1
 ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width)) +
   geom_point() +
   geom_smooth(method = lm)
 
-# color points by Species
+# plot 2
 ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width)) +
   geom_point(aes(colour = Species)) +
   geom_smooth(method = lm)
 
-# apply color groupings by Species to all layers that can do it
+# plot 3
 ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width, colour = Species)) +
   geom_point() +
   geom_smooth(method = lm)

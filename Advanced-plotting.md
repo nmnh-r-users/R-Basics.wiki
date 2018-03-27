@@ -122,6 +122,29 @@ http://ggplot2.tidyverse.org/articles/ggplot2-specs.html
 
 ## Facets (`facet_wrap()` and `facet_grid()`)
 
+If you need convincing that ggplot2 is a powerful graphics tool and that you should use it, here it is.
+
+Facets (facet wrap and facet grid)
+
+Take a look at the dataset `mtcars`.
+
+```R
+ggplot(data = CO2, aes(x = conc, y = uptake)) +
+  geom_point(aes(colour = Plant))
+
+ggplot(data = CO2, aes(x = conc, y = uptake)) +
+  geom_point(aes(colour = Plant)) +
+  facet_wrap(~ Plant)
+
+ggplot(data = CO2, aes(x = conc, y = uptake)) +
+  geom_point(aes(colour = Plant)) +
+  facet_wrap(~ Type)
+
+ggplot(data = CO2, aes(x = conc, y = uptake)) +
+  geom_point(aes(colour = Plant)) +
+  facet_grid(Treatment ~ Type)
+```
+
 ## More
 
 You can plot multiple datasets on the same plot by defining the "data = " argument for each layer that does not match the default.

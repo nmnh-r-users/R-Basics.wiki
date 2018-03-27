@@ -59,7 +59,7 @@ Let's add a layer of points:
 ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width)) +
   geom_point()
 ```
-Let's add a linear regression line.
+And also a linear regression line:
 
 ```R
 ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width)) +

@@ -137,7 +137,7 @@ ggplot(data = CO2, aes(x = conc, y = uptake)) +
   geom_smooth(aes(lty = Type))
 ```
 
-That's tough to figure out.  `facet_wrap()` explodes the plot out "as a function of (~)" some variable.
+That's tough to figure out.  `facet_wrap()` explodes the original plot out "as a function of (~)" some variable.  Each sub-plot is then presented one after the other.
 
 ```R
 # here, the facet wrap variable is Plant
@@ -150,6 +150,8 @@ ggplot(data = CO2, aes(x = conc, y = uptake)) +
   geom_point(aes(colour = Plant)) +
   facet_wrap(~ Type)
 ```
+
+`facet_grid()` does the same kind of subsetting that `facet_wrap()` does, except it makes a table using a combination of variables (2 dimensions instead of 1).
 
 ```R
 ggplot(data = CO2, aes(x = conc, y = uptake)) +

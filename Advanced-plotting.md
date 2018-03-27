@@ -141,6 +141,7 @@ That's tough to figure out.  `facet_wrap()` explodes the original plot out "as a
 
 ```R
 # here, the facet wrap variable is Plant
+# you can see that every color (representing each Plant) has it's own sub-plot
 ggplot(data = CO2, aes(x = conc, y = uptake)) +
   geom_point(aes(colour = Plant)) +
   facet_wrap(~ Plant)

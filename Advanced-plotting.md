@@ -126,14 +126,14 @@ If you need convincing that ggplot2 is a powerful graphics tool and that you sho
 
 Facets (facet wrap and facet grid)
 
-Take a look at the dataset `mtcars`.
+Take a look at the dataset `CO2`.
 
 ```R
 ggplot(data = CO2, aes(x = conc, y = uptake)) +
   geom_point(aes(colour = Plant))
 
 ggplot(data = CO2, aes(x = conc, y = uptake)) +
-  geom_point(aes(colour = Plant)) +
+  geom_point(aes(colour = Plant, shape = Type)) +
   geom_smooth(aes(lty = Type))
 ```
 

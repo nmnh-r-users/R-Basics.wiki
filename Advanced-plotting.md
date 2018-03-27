@@ -108,7 +108,7 @@ ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width, colour = Species)) +
 
 # plot 4
 ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width, colour = Species)) +
-  geom_point() +
+  geom_point(colour = "peachpuff3") +
   geom_smooth(method = lm)
 ```
 

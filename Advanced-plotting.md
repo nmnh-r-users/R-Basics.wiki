@@ -135,7 +135,11 @@ ggplot(data = CO2, aes(x = conc, y = uptake)) +
 ggplot(data = CO2, aes(x = conc, y = uptake)) +
   geom_point(aes(colour = Plant)) +
   geom_smooth(aes(lty = Treatment))
+```
 
+That's tough to figure out.  
+
+```R
 # facet wrap explodes the plot out "as a function of (~)" some variable - here it's Plant
 ggplot(data = CO2, aes(x = conc, y = uptake)) +
   geom_point(aes(colour = Plant)) +
@@ -144,7 +148,9 @@ ggplot(data = CO2, aes(x = conc, y = uptake)) +
 ggplot(data = CO2, aes(x = conc, y = uptake)) +
   geom_point(aes(colour = Plant)) +
   facet_wrap(~ Type)
+```
 
+```R
 ggplot(data = CO2, aes(x = conc, y = uptake)) +
   geom_point(aes(colour = Plant)) +
   facet_grid(Treatment ~ Type)

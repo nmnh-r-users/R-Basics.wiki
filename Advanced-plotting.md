@@ -91,23 +91,19 @@ Turn to the person next to you and chat about:
 3) why is it doing these things?
 
 ``` R
-# plot 1
-ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width)) +
+plot1 <- ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width)) +
   geom_point() +
   geom_smooth(method = lm)
 
-# plot 2
-ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width)) +
+plot2 <- ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width)) +
   geom_point(aes(colour = Species)) +
   geom_smooth(method = lm)
 
-# plot 3
-ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width, colour = Species)) +
+plot3 <- ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width, colour = Species)) +
   geom_point() +
   geom_smooth(method = lm)
 
-# plot 4
-ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width, colour = Species)) +
+plot4 <- ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width, colour = Species)) +
   geom_point(colour = "peachpuff3") +
   geom_smooth(method = lm)
 ```

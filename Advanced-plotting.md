@@ -46,7 +46,10 @@ ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width))
 
 It is impossible to fully outline the purpose of `aes()` without first getting the hang of how one builds up components of a plot layer by layer.
 
-There's two kinds of objects you can add to a plot: `geom_xxx()`, `stat_xxx()`,  and layers that affect the overall look.  Add a layer using the plus sign (`+`).
+We add layers using the plus sign (`+`).  There's several kinds of objects you can add to a plot:
+* `geom_xxx()`
+* `stat_xxx()`
+* layers that adjust the overall look (kind of like settings or preferences)
 
 Full list of geoms: http://ggplot2.tidyverse.org/reference/#section-layer-geoms
 

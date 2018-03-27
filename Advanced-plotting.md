@@ -81,7 +81,13 @@ ggplot(data = iris) +
   geom_point(aes(x = Sepal.Length, y = Sepal.Width), color = "magenta")
 ```
 
-## Add layers
+## How defaults are set
+
+### Exercise
+
+Turn to the person next to you and chat about:
+1) what is different between the code in the following three plots
+2) what effect do the changes have on how the plot is rendered
 
 ``` R
 # no color grouping

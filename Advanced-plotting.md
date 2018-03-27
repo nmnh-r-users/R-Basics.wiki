@@ -4,10 +4,7 @@ The syntax for ggplot2 is different than what we've encountered before.  Think o
 
 ## Install and load ggplot2
 
-```R
-install.packages("ggplot2")
-library(ggplot2
-```
+Practice this.
 
 ## Initialize a plot (`ggplot()`)
 

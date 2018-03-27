@@ -86,9 +86,9 @@ ggplot(data = iris) +
 ### Exercise
 
 Turn to the person next to you and chat about:
-1) what is different between the code in the following three plots
-2) what effect do the changes have on how the plot is rendered
-3) why??
+1) what is different between the code in the following four plots
+2) what effect do the changes have on how the plot is rendered (use the little arrows in the plot window of RStudio to flip back and forth between the plots)
+3) why is it doing these things?
 
 ``` R
 # plot 1
@@ -102,6 +102,11 @@ ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width)) +
   geom_smooth(method = lm)
 
 # plot 3
+ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width, colour = Species)) +
+  geom_point() +
+  geom_smooth(method = lm)
+
+# plot 4
 ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width, colour = Species)) +
   geom_point() +
   geom_smooth(method = lm)

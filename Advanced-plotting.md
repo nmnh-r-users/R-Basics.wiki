@@ -4,7 +4,7 @@ The syntax for ggplot2 is different than what we've encountered before.  Think o
 
 ## Install and load ggplot2
 
-Practice this.
+Remember how?
 
 ## Initialize a plot (`ggplot()`)
 

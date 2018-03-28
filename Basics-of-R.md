@@ -5,11 +5,11 @@ TOC
 * Help files
 * Comments
 
-## What is R?
+# What is R?
 
 R is a free open-source computer language and environment for statistics and visualizations. It is a higher level language, meaning it makes assumptions and has intuitions to make the user experience simpler, however this is at the cost of computational speed.
 
-## The Program
+# The Program
 
 ### R
 ![](http://www.indiana.edu/~phonlab/R/WebsiteImages/With%20scripting%20window%20open.PNG)
@@ -31,7 +31,7 @@ R Studio is a user interface for R that provides more graphical features.  When 
 * Environment and History (top right): an easy way to see all the R objects you've created and stored
 * Plots and Help (bottom right): where you can view plots and help screens that you generate
 
-## The Script
+# The Script
 
 A script is a series of commands that is executed by R to achieve author's goals.
 * In R, scripts are saved as .R files
@@ -66,7 +66,7 @@ You can add comments using the `#` symbol.  R does not run anything in a line th
 > 2. Write a comment at the top explaining what this file is.
 > 3. Save your file to a folder on your Desktop called "RCourse"
 
-## Scripting best practices
+# Scripting best practices
 Scripts are the foundation of R, and you want them to be interpretable to yourself and others. This will make your results easily reproducible and interpretable. Like any language, it is important to learn the "grammar" and establish good habits early.
 
 Google's R style guide is a good place to start, but there are also other blogs and websites to give you tips.

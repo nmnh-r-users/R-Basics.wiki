@@ -5,9 +5,17 @@ R should *not* be used for data entry.  Most people use a spreadsheet tool (e.g.
 Once your dataset is ready, you can use `read.xxx()` to load it into the R environment.
 
 ``` R
-> read.csv("example.csv")
-> read.table("example.txt", sep = "\t")
+> read.csv("/some/path/example.csv")
+> read.table("/some/path/example.txt", sep = "\t")
 ```
+
+You'll notice all we need to give it is any old path.  So this works too:
+
+```R
+> read.csv("https://people.sc.fsu.edu/~jburkardt/data/csv/letter_frequency.csv")
+```
+
+This is how you can access APIs for large online databases.
 
 # Getting to know data frames
 

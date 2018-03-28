@@ -10,7 +10,7 @@ Day 3
 * [Conditionals and logical operators](https://github.com/nmnh-r-users/R-Basics/wiki/Conditionals-and-logical-operators)
 * [Reading files](https://github.com/nmnh-r-users/R-Basics/wiki/Reading-files) **
 * [Exploring objects](https://github.com/nmnh-r-users/R-Basics/wiki/Exploring-objects) **
-* [Data frame navigation and manipulation](https://github.com/nmnh-r-users/R-Basics/wiki/Data-frame-navigation-and-manipulation)
+* [Data frame navigation and manipulation](https://github.com/nmnh-r-users/R-Basics/wiki/Data-frame-navigation-and-manipulation) **
 * Practice
 
 Day 4

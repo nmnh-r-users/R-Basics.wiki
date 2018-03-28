@@ -41,3 +41,5 @@ Turn to a neighbor and discuss the **differences** between these four lines of c
 ```
 
 # Altering data frames
+
+## cbind(), rbind(), data.frame(), t()

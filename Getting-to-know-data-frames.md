@@ -1,4 +1,4 @@
-Save [seed_production.csv]() and [seed_production.txt]() into a folder in your "RCourse" folder called "datasets"
+Save [seed_production.csv]() into a folder in your "RCourse" folder called "datasets"
 
 # Loading a data frame
 

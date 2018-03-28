@@ -52,6 +52,14 @@ Let's save this last one as an object called `hey.you`, so we can call it up eas
 
 ### `data.frame()`
 
+As you've just seen, we can use the function `data.frame()` to build new data frames.  Before, we had done this by "data-framing" three vectors together.  You can also `data.frame()` data frames together.
+
+```R
+> data.frame(hey.you, hey.you)
+
+# what did this do to the column names?
+```
+
 ### `cbind()` and `rbind()`
 
 `cbind()` and `rbind()` are two functions that let you easily stick two data frames together.

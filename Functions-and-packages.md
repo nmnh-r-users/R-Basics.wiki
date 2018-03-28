@@ -59,26 +59,27 @@ There are two steps to being able to actually use any function that is bundled i
 You need to download and install the package.  Once this is done, it's on your computer and you don't have to do this step again.  We'll need a package called `ggplot2` later on in this workshop.  You can install it using:
 
 ```R
-> install.packages("ggplot2")
+> install.packages("dplyr")
 ```
 
 Notice our use of quotation marks.  What's the difference between running this and:
 
 ```R
-> install.packages(ggplot2)
+> install.packages(dplyr)
 ```
 
 We'll actually need a few packages for the rest of this workshop: `plyr` and `reshape2`.
 
-    > install.packages(c("plyr","reshape2"))
-
+```R
+> install.packages(c("ggplot2","tidyr"))
+```
 
 ### 2. *Load* the package
 
 To save on memory, R doesn't keep around every function from every package you've ever downloaded ready for you to use.  Every time you want to use a function in a package, you have to tell R you need it.
 
 ```R
-> library(ggplot2)
+> library(dplyr)
 ```
 
 Since you only need to do this once, it's best to put it at the very top of your script, run it once at the start of your session, and move on.

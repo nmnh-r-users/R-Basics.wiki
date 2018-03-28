@@ -21,9 +21,6 @@ Choosing "File > New Document" opens up the script editor.
 
 * Script editor (right): allows you to edit scripts (".R" files).  Scripts are a set of instructions - a recipe - that you give R to execute.
 
-### Exercise
-Create a new file in R.
-
 ### RStudio
 ![](http://rprogramming.net/wp-content/uploads/2012/10/RStudio-Screenshot.png)
 

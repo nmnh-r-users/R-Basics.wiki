@@ -1,4 +1,4 @@
-## Anatomy of a function
+# Anatomy of a function
 
 ### Function
 
@@ -39,7 +39,7 @@ The output of a function is its _value_.
 [1] 1.098612
 ```
 
-## Packages
+# Packages
 
 Packages are thematically bundled functions.  The functions in a package are often written to perform very specialized actions.  These packages are a result of R's open-source, and usually if you need to do something, someone has written a package for it.
 
@@ -88,7 +88,7 @@ library(plyr)
 library(reshape2)
 ```
 
-## Help files or `?`*function* or `help(`*function*`)`
+# Help files or `?`*function* or `help(`*function*`)`
 
 Documentation in R is really quite good once you know how to read it.  If you need to find out more about a function (what arguments it takes, what value it returns) you can run:
 ```R
@@ -135,7 +135,7 @@ The output of the function is its _value_.  This bit of documentation should tel
 ### Examples
 Examples are great.  If you still are unsure how to use a function, run through the examples on the help page.  You can also automatically run the examples for a function using `example(`_functionName_`)`
 
-## When you're lost
+# When you're lost
 
 People who have coded for years still Google everything all the time.  Even little simple things.  Community-driven resources, like StackOverflow, are your friends.
 
@@ -153,7 +153,7 @@ People who have coded for years still Google everything all the time.  Even litt
 > "1.1" "1.6" "2.1" "2.6" "3.1" "3.6" "4.1" "4.6" "apple"
 > ```
 
-## Working directory and workspace
+# Working directory and workspace
 
 ### Working directory
 When importing or exporting data into R, it needs to know where to find files on your computer, this is called the working directory. Any thing that you want to import/export outside your working directory needs the entire pathway specified, or you need to change the working directory first.

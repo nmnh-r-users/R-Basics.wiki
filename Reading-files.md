@@ -7,11 +7,11 @@ R should *not* be used for data entry.  Most people use a spreadsheet tool (e.g.
 Once your dataset is ready, you can use `read.xxx()` to load it into the R environment.
 
 ``` R
-> read.csv("/some/path/example.csv")
-> read.table("/some/path/example.txt", sep = "\t")
+> read.table("/some/path/example.txt", sep = ",")
+> read.csv("/some/path/example.csv") # this is a shortcut function for the above
 ```
 
-You'll notice all we need to give it is any old path.  So this works too:
+You'll notice all we need to give it is _any_ old path.  So this works too:
 
 ```R
 > read.csv("https://people.sc.fsu.edu/~jburkardt/data/csv/letter_frequency.csv")
@@ -20,7 +20,7 @@ You'll notice all we need to give it is any old path.  So this works too:
 As does this:
 
 ```R
-> read.csv
+> read.csv("https://paleobiodb.org/data1.2/occs/list.txt?base_name=Cetacea&interval=Miocene&show=loc,class")
 ```
 
 This is how you can access APIs for large online databases.

@@ -43,11 +43,6 @@ A script is a series of commands that is executed by R to achieve author's goals
 
 There are two ways to run lines of script you've written: using the "run" button in the menu or pressing Ctrl+Enter (Cmd+Enter). If nothing is highlighted, doing either action will automatically run only the line of code your cursor is on. You can also highlight any amount of code and it will run only what is highlighted.
 
-### Exercise
-Open your R script in R Studio.
-Set your working directory to where the script is saved.
-Write "X" in your code. Hit shift + return.
-
 ### ANNOTATE, ANNOTATE, ANNOTATE
 
 > Your biggest collaborator is you six months ago, and you no longer answer emails.
@@ -64,6 +59,12 @@ You can add comments using the `#` symbol.  R does not run anything in a line th
 2 + 2 # will all this text mess up R's arithmetic?
 
 ```
+
+> ### Exercise
+> 
+> 1. Open a new R script in RStudio.
+> 2. Write a comment at the top explaining what this file is.
+> 3. Save your file to a folder on your Desktop called "RCourse"
 
 ## Scripting best practices
 Scripts are the foundation of R, and you want them to be interpretable to yourself and others. This will make your results easily reproducible and interpretable. Like any language, it is important to learn the "grammar" and establish good habits early.

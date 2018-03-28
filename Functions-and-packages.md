@@ -167,7 +167,8 @@ setwd("/directory/you/want/to/be/in")
 ```
 
 > ### Exercise
-> Set the folder "RCourse" on your desktop (where your script file should be saved) to be your working directory.
+> 1. Set the folder "RCourse" on your desktop (where your script file should be saved) to be your working directory.
+> 2. Check to make sure you did it right.
 
 ### Workspace
 

@@ -6,6 +6,6 @@ ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width)) +
   geom_smooth(method = lm)
 ```
 
-And make it as ugly as you can possibly make it.  Think: garish colors, terrible shape choices, not so useful axis markings.  Nothing about the above code can change, though - it still needs to show all the same information.
+And make it as ugly as you can possibly make it.  Think: garish colors, terrible shape choices, not so useful axis markings.  You can't remove anything already written, though - everyone's plots still need to show all the same information.
 
 We'll vote on who successfully made the ugliest plot at the start of Friday.  Winner gets a bunch of on sale Easter candy.

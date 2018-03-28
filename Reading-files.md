@@ -27,19 +27,30 @@ This is how you can access APIs for large online databases.
 
 # Getting to know data frames
 
-The same way we used the function `list()` to create a list of objects, we can use `data.frame()` to create a data frame.  Remember, a data frame is essentially a bunch of vectors (which contain one type of data) stitched together into columns.
+The same way we used the function `list()` to create a list of objects, we can use `data.frame()` to create a data frame.  Remember, a data frame is essentially a bunch of vectors (which contain one type of data) stitched together into columns.  This means R has some 
 
-### Practice
+> ### Exercise
 
-Turn to a neighbor and discuss the **differences** between these four lines of code and their outputs:
+> Turn to a neighbor and discuss the **differences** between these four lines of code and their outputs:
 
-``` R
-> data.frame(1:5, letters, "hey")
-> data.frame(1:26, letters, "hey")
-> data.frame(1:26, letters, c("hey", "you"))
-> data.frame(1:26, letters, words = c("hey", "you"))
-```
+> ``` R
+> > data.frame(1:5, letters, "hey")
+> > data.frame(1:26, letters, "hey")
+> > data.frame(1:26, letters, c("hey", "you"))
+> > data.frame(1:26, letters, words = c("hey", "you"))
+> 
+> # let's save this last one as an object, so we can call on it and mess with it
+> > hey.you <- data.frame(1:26, letters, words = c("hey", "you"))
+> ```
 
 # Altering data frames
 
 ## cbind(), rbind(), data.frame(), t()
+
+# Saving a data frame
+
+Saving a data frame works the same way as reading one - this time with the functions `write.table()` and `write.csv()`.
+
+NEVER OVERWRITE YOUR ORIGINAL DATASET.
+
+Word of caution though!  If this is part of your code, 

@@ -241,8 +241,7 @@ Use double brackets for lists the way that you use single brackets for vectors.
 > 2. Return a vector of TRUE and FALSE corresponding to which numbers in the numeric vector are less than 70 and greater than 80
 
 
-
-## Scripting best practices
+# Scripting best practices
 
 **Naming variables**
 Don't use underscores ( _ ) or hyphens ( - ) in identifiers. Identifiers should be named according to the following conventions. The preferred form for variable names is all lower case letters and words separated with dots

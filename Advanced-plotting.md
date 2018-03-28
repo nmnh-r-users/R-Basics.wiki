@@ -71,9 +71,9 @@ ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width)) +
 
 NOTE: Order matters!  ggplot2 will render the plot as it reads it.  That means each added layer gets placed on top of the previous one.
 
-### Exercise
-
-Switch the order of `geom_point()` and `geom_smooth()`.  Notice the difference?
+>### Exercise
+>
+> Switch the order of `geom_point()` and `geom_smooth()`.  Notice the difference?
 
 Visual features that do not depend on the data should be listed outside of `aes()`.  For example, if points in our iris plot should be colored by Species, then we add the argument "color" inside `aes()`:
 

@@ -163,8 +163,11 @@ When importing or exporting data into R, it needs to know where to find files on
 getwd()
 
 # To change your working directory
-setwd("/Users/Lucy/RWorkshop2017")
+setwd("/directory/you/want/to/be/in")
 ```
+
+> ### Exercise
+> Set your working directory to the folder on your desktop "RCourse" that you saved your script file in.
 
 ### Workspace
 

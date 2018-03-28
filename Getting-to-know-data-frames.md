@@ -46,7 +46,13 @@ The same way we used the function `list()` to create a list of objects, we can u
 
 # Altering data frames
 
-## cbind(), rbind(), data.frame(), t()
+### `data.frame()`
+
+### `cbind()` and `rbind()`
+
+`cbind()` and `rbind()` are two functions that let you easily stick two data frames together.
+
+
 
 # Saving a data frame
 

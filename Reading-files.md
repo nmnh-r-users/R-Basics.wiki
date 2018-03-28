@@ -38,8 +38,9 @@ The same way we used the function `list()` to create a list of objects, we can u
 > > data.frame(1:26, letters, "hey")
 > > data.frame(1:26, letters, c("hey", "you"))
 > > data.frame(1:26, letters, words = c("hey", "you"))
-> 
-> # let's save this last one as an object, so we can call on it and mess with it
+> ```
+> Let's save this last one as an object, so we can call on it and mess with it.
+> ```R
 > > hey.you <- data.frame(1:26, letters, words = c("hey", "you"))
 > ```
 

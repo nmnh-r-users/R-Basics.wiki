@@ -12,7 +12,7 @@ Remember how?
 
 First, initialize a new plot with the function `ggplot()`.  Often, this function is used to define shared defaults for all the other layers - for example, what dataset to reference or what should be used as your x and y coordinates.  We will get to this in the next step.
 
-``` R
+```R
 ggplot()
 
 # let's use the iris dataset for our plot
@@ -95,22 +95,22 @@ ggplot(data = iris) +
 
 ## Defaults and overrides
 
-Placement and order are key.
+Placement and order are key.  I mentioned earlier that arguments in the initial function `ggplot()` are used, if applicable, as default for all other layers in the plot.
 
-### Exercise
-
-Turn to the person next to you and chat about:
-1) what is different between the code in the following four plots
-2) what effect do the changes have on how the plot is rendered (use the little arrows in the plot window of RStudio to flip back and forth between the plots)
-3) why is it doing these things?
-
-``` R
-plot1 <- ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width)) +
-  geom_point() +
-  geom_smooth(method = lm)
-
+> ### Exercise
+> 
+> Turn to the person next to you and chat about:
+> 1) what is different between the code in the following four plots
+> 2) what effect do the changes have on how the plot is rendered (use the little arrows in the plot window of RStudio to flip back and forth between the plots)
+> 3) why is it doing these things?
+> 
+> ``` R
+> plot1 <- ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width)) +
+>   geom_point() +
+>   geom_smooth(method = lm)
+> ```
 ###
-
+```R
 plot2 <- ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width)) +
   geom_point(aes(colour = Species)) +
   geom_smooth(method = lm)

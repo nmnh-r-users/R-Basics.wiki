@@ -8,7 +8,7 @@ Day 1 or 2
 
 Day 3
 * [Conditionals and logical operators](https://github.com/nmnh-r-users/R-Basics/wiki/Conditionals-and-logical-operators)
-* [Reading files](https://github.com/nmnh-r-users/R-Basics/wiki/Reading-files) **
+* [Getting to know data frames](https://github.com/nmnh-r-users/R-Basics/wiki/Getting-to-know-data-frames) **
 * [Exploring objects](https://github.com/nmnh-r-users/R-Basics/wiki/Exploring-objects) **
 * [Data frame navigation and manipulation](https://github.com/nmnh-r-users/R-Basics/wiki/Data-frame-navigation-and-manipulation) **
 * Practice

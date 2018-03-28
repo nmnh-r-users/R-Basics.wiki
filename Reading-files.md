@@ -40,5 +40,4 @@ Turn to a neighbor and discuss the **differences** between these four lines of c
 > data.frame(1:26, letters, words = c("hey", "you"))
 ```
 
-# Building data frames
-
+# Altering data frames

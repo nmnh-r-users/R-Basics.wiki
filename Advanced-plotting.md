@@ -123,11 +123,10 @@ plot4 <- ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width, colour = Spe
   geom_point(colour = "peachpuff3") +
   geom_smooth(method = lm)
 ```
+
 ## Facets (`facet_wrap()` and `facet_grid()`)
 
-If you need convincing that ggplot2 is a powerful graphics tool and that you should use it, here it is.
-
-Facets (facet wrap and facet grid)
+If you need more convincing that ggplot2 is a powerful graphics tool and that you should use it, here it is.  Facets (facet wrap and facet grid) allow for easy organizing of plots.
 
 Take a look at the dataset `CO2`.
 

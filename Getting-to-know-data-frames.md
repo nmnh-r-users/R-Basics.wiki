@@ -57,12 +57,12 @@ As you've just seen, we can use the function `data.frame()` to build new data fr
 ```R
 > data.frame(hey.you, hey.you)
 
-# what did this do to the column names?
+# what's up with those column names?
 ```
 
 ### `cbind()` and `rbind()`
 
-`cbind()` and `rbind()` are two functions that let you easily stick two data frames together.
+`cbind()` and `rbind()` are two functions that let you easily bind two data frames or vectors together to create new columns (`cbind()`) or new rows (`rbind()`).
 
 
 

@@ -123,22 +123,6 @@ plot4 <- ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width, colour = Spe
   geom_point(colour = "peachpuff3") +
   geom_smooth(method = lm)
 ```
-
-## Changing cosmetic details
-
-http://ggplot2.tidyverse.org/articles/ggplot2-specs.html
-
-### Labels
-
-### Legends
-
-### Themes
-
-"Theme" refers broadly to cosmetic details - font size, spacing, tick marks, etc.
-
-
-http://ggplot2.tidyverse.org/reference/ggtheme.html
-
 ## Facets (`facet_wrap()` and `facet_grid()`)
 
 If you need convincing that ggplot2 is a powerful graphics tool and that you should use it, here it is.
@@ -178,6 +162,24 @@ ggplot(data = CO2, aes(x = conc, y = uptake)) +
   geom_point(aes(colour = Plant)) +
   facet_grid(Treatment ~ Type)
 ```
+
+## Changing cosmetic details
+
+Every aspect of the plot you see can be turned on or off and adjusted.  We'll cover just a few major modification you can make.
+
+http://ggplot2.tidyverse.org/articles/ggplot2-specs.html
+
+### Labels
+
+### Legends
+
+### Themes
+
+"Theme" refers broadly to cosmetic details - font size, spacing, tick marks, etc.
+
+
+http://ggplot2.tidyverse.org/reference/ggtheme.html
+
 
 ## More
 

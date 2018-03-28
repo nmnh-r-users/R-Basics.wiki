@@ -23,7 +23,7 @@ As does this:
 > read.csv("https://paleobiodb.org/data1.2/occs/list.txt?base_name=Cetacea&interval=Miocene&show=loc,class")
 ```
 
-This is how you can access APIs for large online databases.
+This is your gateway into APIs for large online databases!
 
 # Data frame behavior
 

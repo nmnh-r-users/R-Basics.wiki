@@ -50,8 +50,12 @@ The same way we used the function `list()` to create a list of objects, we can u
 
 # Saving a data frame
 
-Saving a data frame works the same way as reading one - this time with the functions `write.table()` and `write.csv()`.
+First things first:
 
-NEVER OVERWRITE YOUR ORIGINAL DATASET.
+**NEVER OVERWRITE YOUR ORIGINAL DATASET.**
 
-Word of caution though!  If this is part of your code, 
+The great thing about having all of your dataset modifications and analyses in a script is that you have a record of all the alterations you've made to the original.  That means you can run your code and get the same resulting dataset at the end.  So, saving data frames should not be your top priority, until you need it for a table or publication.
+
+That said, saving a data frame works the same way as reading one - this time with the functions `write.table()` and `write.csv()`.
+
+Be careful including this in your script file - you likely will be running parts of your code over and over again, potentially overwriting a version you didn't mean to overwrite.  There are no confirmation dialog boxes or anything asking you if you are sure you want to write a table.

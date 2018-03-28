@@ -167,15 +167,10 @@ setwd("/directory/you/want/to/be/in")
 ```
 
 > ### Exercise
-> Set your working directory to the folder on your desktop "RCourse" that you saved your script file in.
+> Set the folder "RCourse" on your desktop (where your script file should be saved) to be your working directory.
 
 ### Workspace
 
-Your workspace is the collection of all the variables you've defined.  You can easily see what those are in R Studio's "Environment" window.  You have the option to save all your variables using `save.image()` or specific objects using `save()`.  Remember, unless you tell it otherwise, anything you save will go into your current working directory.
+Your workspace is the collection of all the variables you've defined.  You can easily see what those are in R Studio's "Environment" window.
 
-
-### Exercise
-
-1. Make a folder somewhere on your computer for this workshop.
-
-2. Set that folder as your working directory.
+You have the option to save all your variables using `save.image()` or specific objects using `save()`.  Remember, unless you tell it otherwise, anything you save will go into your current working directory.

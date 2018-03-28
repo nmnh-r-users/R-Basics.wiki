@@ -4,7 +4,7 @@
 
 [To continue with the basics, you need to know that _functions_ perform actions. Function names can be recognized by the parentheses that follow them: `functionName()`.  We will go into much more detail over functions in a little bit.]
 
-## What is a variable?
+# What is a variable?
 
 Variables are the names you assign objects to.  They hold information and, just like variables in formulas (ex: the `x` and `y` in `x = 2*y`), they are nicknames for some to-be-determined value. In R, variable names have no meaning until you assign a value to them and can be recognized as words with no quotation marks around them.
 
@@ -39,11 +39,11 @@ You can manipulate variables.
 
 **Namespace Violations** Because certain variables in base R already have meanings assigned to them, you need to be careful what you choose as variable names.  If you are unsure, try printing the object first.  Examples include: `c`, `T`, `F`, and `NA`.
 
-## What is an object?
+# What is an object?
 
 > The entities that R creates and manipulates are known as objects. These may be variables, arrays of numbers, character strings, functions, or more general structures built from such components.
 
-## Modes and classes
+# Modes and classes
 
 There are a certain number of types of data that R recognizes.  These modes capture the fundamental properties of an object.  Common modes:
 * *numeric*: numbers, which R can perform arithmetic on among other things
@@ -141,7 +141,7 @@ grape == "red"
 grape == "red" | grape == 2
 ```
 
-## Data structures
+# Data structures
 
 ![](http://image.slidesharecdn.com/3-r-tutorial-data-structure-151030161143-lva1-app6892/95/3-r-tutorial-data-structure-2-638.jpg?cb=1446222296)
 
@@ -199,7 +199,7 @@ mtcars
 
 Lists are collections of objects.  These objects can be anything.  The point of a list is that it can store together a bunch of different kinds of objects - strings, data frames, more lists, weird specialized objects like model outputs.  If variables are the labeled cardboard boxes you use to find your objects, lists are the garages that store those.
 
-## Indexing
+# Indexing
 
 ### `[ ]`
 
@@ -228,21 +228,18 @@ Arrays can have more than 2 dimensions.
 
 Use double brackets for lists the way that you use single brackets for vectors.
 
-### Exercise:
-```R
-# the following creates a list called "stuff", containing:
-#   a vector containing numbers 66 through 101
-#   the word "second"
-#   the data frame stored in mtcars that is built into R
+> ### Exercise:
+> ```R
+> # the following creates a list called "stuff", containing:
+> #   a vector containing numbers 66 through 101
+> #   the word "second"
+> #   the data frame stored in mtcars that is built into R
+> 
+> stuff <- list(c(66:101),"second",mtcars)
+> ```
+> 1. What is the 18th element of the numeric vector?
+> 2. Return a vector of TRUE and FALSE corresponding to which numbers in the numeric vector are less than 70 and greater than 80
 
-stuff <- list(c(66:101),"second",mtcars)
-
-# 1) what is the 18th element of the numeric vector?
-
-# 2) return a vector of TRUE and FALSE corresponding to which numbers
-#    in the numeric vector are less than 70 and greater than 80
-
-```
 
 
 ## Scripting best practices

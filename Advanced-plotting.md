@@ -69,6 +69,12 @@ ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width)) +
   geom_smooth(method = lm)
 ```
 
+NOTE: Order matters!  ggplot2 will render the plot as it reads it.  That means each added layer gets placed on top of the previous one.
+
+### Exercise
+
+Switch the order of `geom_point()` and `geom_smooth()`.  Notice the difference?
+
 Visual features that do not depend on the data should be listed outside of `aes()`.  For example, if points in our iris plot should be colored by Species, then we add the argument "color" inside `aes()`:
 
 ``` R
@@ -83,7 +89,9 @@ ggplot(data = iris) +
   geom_point(aes(x = Sepal.Length, y = Sepal.Width), color = "magenta")
 ```
 
-## How defaults are set
+## Defaults and overrides
+
+Placement and order are key.
 
 ### Exercise
 
@@ -97,13 +105,19 @@ plot1 <- ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width)) +
   geom_point() +
   geom_smooth(method = lm)
 
+###
+
 plot2 <- ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width)) +
   geom_point(aes(colour = Species)) +
   geom_smooth(method = lm)
 
+###
+
 plot3 <- ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width, colour = Species)) +
   geom_point() +
   geom_smooth(method = lm)
+
+###
 
 plot4 <- ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width, colour = Species)) +
   geom_point(colour = "peachpuff3") +
@@ -119,6 +133,11 @@ http://ggplot2.tidyverse.org/articles/ggplot2-specs.html
 ### Legends
 
 ### Themes
+
+"Theme" refers broadly to cosmetic details - font size, spacing, tick marks, etc.
+
+
+http://ggplot2.tidyverse.org/reference/ggtheme.html
 
 ## Facets (`facet_wrap()` and `facet_grid()`)
 

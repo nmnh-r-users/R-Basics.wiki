@@ -1,3 +1,5 @@
+Save [seed_production.csv]() and [seed_production.txt]() into a folder in your "RCourse" folder called "datasets"
+
 # Loading a data frame
 
 R should *not* be used for data entry.  Most people use a spreadsheet tool (e.g., Microsoft Excel, Google Sheets) to enter data.  R is best used for cleaning, manipulating, analyzing, and visualizing data.
@@ -13,6 +15,12 @@ You'll notice all we need to give it is any old path.  So this works too:
 
 ```R
 > read.csv("https://people.sc.fsu.edu/~jburkardt/data/csv/letter_frequency.csv")
+```
+
+As does this:
+
+```R
+> read.csv
 ```
 
 This is how you can access APIs for large online databases.

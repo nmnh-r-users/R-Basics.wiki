@@ -172,16 +172,28 @@ Every aspect of the plot you see can be turned on or off and adjusted.  We'll co
 
 http://ggplot2.tidyverse.org/articles/ggplot2-specs.html
 
+### Themes
+
+"Theme" refers broadly to cosmetic details - colors, font size, spacing, tick marks, etc.
+
+There are a number of built-in themes that are quite nice looking without much modification.  Examples of those can be found [here](http://ggplot2.tidyverse.org/reference/ggtheme.html).
+
+```R
+g +
+  theme_minimal()
+```
+
+The function `theme()` allows you to fine-tune things.
+
+```R
+g +
+  theme()
+```
+
 ### Labels
 
 ### Legends
 
-### Themes
-
-"Theme" refers broadly to cosmetic details - font size, spacing, tick marks, etc.
-
-
-http://ggplot2.tidyverse.org/reference/ggtheme.html
 
 
 ## More

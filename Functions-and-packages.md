@@ -118,10 +118,10 @@ Lists arguments, what format/data type they should each be.
 * **Ordering**. R picks up the arguments in order. If you are giving a function its arguments out of order or skipping certain arguments, you need to tell it what argument you're filling in.
 
 ```R
-log(x=3,base=10)
-log(3,10)
-log(10,3)
-log(10,x=3)
+log(x = 3, base = 10)
+log(3, 10)
+log(10, 3)
+log(10, x = 3)
 ```
 
 * **Defaults**.  Notice that some arguments are set ("=") in the definition of the function.  This is the default for that argument.  If you do not redefine it when you run your function, R uses that value.

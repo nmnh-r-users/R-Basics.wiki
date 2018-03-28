@@ -19,9 +19,6 @@ Merge lets you create one data frame out of more than one data frame based on co
 Looks at the datasets `mtcars` and `iris`.  Try to `merge()` them.  Turn to a neighbor and discuss: what happened and why?
 
 
-## cbind(), rbind(), data.frame(), t()
-
-
 ## Best practices
 
 **The less you hard-code, the better.**

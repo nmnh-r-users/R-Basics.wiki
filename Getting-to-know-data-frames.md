@@ -4,7 +4,7 @@ Save [seed_production.csv]() into a folder in your "RCourse" folder called "data
 
 R should *not* be used for data entry.  Most people use a spreadsheet tool (e.g., Microsoft Excel, Google Sheets) to enter data.  R is best used for cleaning, manipulating, analyzing, and visualizing data.
 
-Once your dataset is ready, you can use `read.xxx()` to load it into the R environment.
+Once your dataset is ready, you can use `read.xxx()` to read it into the R environment.
 
 ``` R
 > read.table("/some/path/example.txt", sep = ",")
@@ -39,10 +39,14 @@ The same way we used the function `list()` to create a list of objects, we can u
 > > data.frame(1:26, letters, c("hey", "you"))
 > > data.frame(1:26, letters, words = c("hey", "you"))
 > ```
-> Let's save this last one as an object, so we can call it up easily and do things with it.
-> ```R
-> > hey.you <- data.frame(1:26, letters, words = c("hey", "you"))
-> ```
+
+Seeing a data frame is great and all, but that doesn't let us _interact_ with it.
+
+Let's save this last one as an object called `hey.you`, so we can call it up easily later on.
+
+```R
+> hey.you <- data.frame(1:26, letters, words = c("hey", "you"))
+```
 
 # Altering data frames
 

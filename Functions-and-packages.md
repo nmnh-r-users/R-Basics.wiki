@@ -140,18 +140,18 @@ Examples are great.  If you still are unsure how to use a function, run through 
 People who have coded for years still Google everything all the time.  Even little simple things.  Community-driven resources, like StackOverflow, are your friends.
 
 
-### Exercise
-Using `seq()`, make a variable `every.other` such that when I run
-
-```R
-> every.other
-```
-
-it returns:
-
-```R
-"1.1" "1.6" "2.1" "2.6" "3.1" "3.6" "4.1" "4.6" "apple"
-```
+> ### Exercise
+> Using `seq()`, make a variable `every.other` such that when I run
+> 
+> ```R
+> > every.other
+> ```
+> 
+> it returns:
+> 
+> ```R
+> "1.1" "1.6" "2.1" "2.6" "3.1" "3.6" "4.1" "4.6" "apple"
+> ```
 
 ## Working directory and workspace
 

@@ -64,9 +64,6 @@ Try these functions:
 > class("two")
 > class(is.numeric("two")) # a function inside of another function!
 ```
-### Exercise
-Assign a variable or an array to "X", which you already created.
-What type of array is "X"? How do you know?
 
 ### Numeric
 

@@ -152,7 +152,7 @@ There are two things to consider about how your data are organized.
 2. Homogeneity
 
 <table>
-<tr><th></th><th>Homogeneous (all the same data type)</th><th>Heterogeneous (data types can be different)</th></tr>
+<tr><th>dimensions</th><th>Homogeneous<br />(all the same data type)</th><th>Heterogeneous<br />(data types can be different)</th></tr>
 <tr><td>1d</td><td>Atomic vector</td><td>List</td></tr>
 <tr><td>2d</td><td>Matrix</td><td>Data frame</td></tr>
 <tr><td>nd</td><td>Array</td><td></td></tr>

@@ -31,20 +31,20 @@ print("End run of code.")
 ```
 
 > ### Exercise
-
+> 
 > Write a few lines of code, where if `x` is a number (any number), return that number plus 3.  Let's get you started...
-
+> 
 > ```R
 > x <- 7
-
+> 
 > if(  ){
-
+> 
 > }
-
+> 
 > ```
-
+> 
 > Test to make sure your code works. (Try different values for `x`.)
-
+> 
 > ```R
 > x <- 1000000000
 > x <- -4
@@ -113,9 +113,9 @@ if(!(1 < 7)){
 
 
 > ### Exercise
-
+> 
 > We want to find out if any number in a vector (the first column of the R dataset `iris`) is greater than 7.  Here's my first attempt:
-
+> 
 > ```R
 > if(iris[, 1] > 7){
 >   print("Found sepal length greater than 7.")
@@ -123,11 +123,11 @@ if(!(1 < 7)){
 >   print("Did NOT find sepal length greater than 7.")
 > }
 > ```
-
+> 
 > Turn to a neighbor and discuss:
 > * What happened?  Did it work?
 > * What are some ways this can be improved on? (Try out some other approaches.)
-
+> 
 > Next, find out `which` elements in the first column of the `iris` dataset are greater than 7.
 
 ## Best practices

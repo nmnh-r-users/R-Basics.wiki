@@ -143,7 +143,20 @@ grape == "red" | grape == 2
 
 # Data structures
 
+There are two things to think about about how your data are organized.
+
+1. Dimensionality
+
 ![](http://image.slidesharecdn.com/3-r-tutorial-data-structure-151030161143-lva1-app6892/95/3-r-tutorial-data-structure-2-638.jpg?cb=1446222296)
+
+2. Homogeneity
+
+<table>
+<tr><th>dimensions</th><th>Homogeneous</th><th>Heterogeneous</th></tr>
+<tr><td>1d</td><td>Atomic vector</td><td>List</td></tr>
+<tr><td>2d</td><td>Matrix</td><td>Data frame</td></tr>
+<tr><td>nd</td><td>Array</td><td></td></tr>
+</table>
 
 ### Vectors
 

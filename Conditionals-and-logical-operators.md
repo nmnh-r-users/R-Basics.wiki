@@ -30,26 +30,26 @@ if(FALSE){
 print("End run of code.")
 ```
 
-### Practice
+> ### Exercise
 
-Write a few lines of code, where if `x` is a number (any number), return that number plus 3.  Let's get you started...
+> Write a few lines of code, where if `x` is a number (any number), return that number plus 3.  Let's get you started...
 
-```R
-x <- 7
+> ```R
+> x <- 7
 
-if(  ){
+> if(  ){
 
-}
+> }
 
-```
+> ```
 
-Test to make sure your code works. (Try different values for `x`.)
+> Test to make sure your code works. (Try different values for `x`.)
 
-```R
-x <- 1000000000
-x <- -4
-x <- "word"
-```
+> ```R
+> x <- 1000000000
+> x <- -4
+> x <- "word"
+> ```
 
 ## ... else
 
@@ -112,23 +112,23 @@ if(!(1 < 7)){
 ```
 
 
-### Exercise
+> ### Exercise
 
-We want to find out if any number in a vector (the first column of the R dataset `iris`) is greater than 7.  Here's my first attempt:
+> We want to find out if any number in a vector (the first column of the R dataset `iris`) is greater than 7.  Here's my first attempt:
 
-```R
-if(iris[, 1] > 7){
-  print("Found sepal length greater than 7.")
-} else {
-  print("Did NOT find sepal length greater than 7.")
-}
-```
+> ```R
+> if(iris[, 1] > 7){
+>   print("Found sepal length greater than 7.")
+> } else {
+>   print("Did NOT find sepal length greater than 7.")
+> }
+> ```
 
-Turn to a neighbor and discuss:
-* What happened?  Did it work?
-* What are some ways this can be improved on? (Try out some other approaches.)
+> Turn to a neighbor and discuss:
+> * What happened?  Did it work?
+> * What are some ways this can be improved on? (Try out some other approaches.)
 
-Next, find out `which` elements in the first column of the `iris` dataset are greater than 7.
+> Next, find out `which` elements in the first column of the `iris` dataset are greater than 7.
 
 ## Best practices
 

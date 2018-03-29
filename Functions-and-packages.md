@@ -82,10 +82,10 @@ Since you only need to do this once, it's best to put it at the very top of your
 
 ```R
 # Here's an R script that I'm writing that I need a few packages for
-# install.packages(c("ggplot2","plyr","reshape2"))
+# install.packages(c("ggplot2","dplyr","tidyr"))
 library(ggplot2)
-library(plyr)
-library(reshape2)
+library(dplyr)
+library(tidyr)
 ```
 
 # Help files or `?`*function* or `help(`*function*`)`

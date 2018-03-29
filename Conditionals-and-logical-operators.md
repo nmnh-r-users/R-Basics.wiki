@@ -114,7 +114,7 @@ if(!(1 < 7)){
 
 > ### Exercise
 > 
-> We want to find out if any number in a vector (the first column of the R dataset `iris`) is greater than 7.  Here's my first attempt:
+> We want to find out if **any** number in a vector (the first column of the R dataset `iris`) is greater than 7.  Here's my first attempt:
 > 
 > ```R
 > if(iris[, 1] > 7){

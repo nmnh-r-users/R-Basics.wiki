@@ -143,7 +143,7 @@ grape == "red" | grape == 2
 
 # Data structures
 
-There are two things to think about about how your data are organized.
+There are two things to consider about how your data are organized.
 
 1. Dimensionality
 
@@ -152,7 +152,7 @@ There are two things to think about about how your data are organized.
 2. Homogeneity
 
 <table>
-<tr><th>dimensions</th><th>Homogeneous</th><th>Heterogeneous</th></tr>
+<tr><th></th><th>Homogeneous (all the same data type)</th><th>Heterogeneous (data types can be different)</th></tr>
 <tr><td>1d</td><td>Atomic vector</td><td>List</td></tr>
 <tr><td>2d</td><td>Matrix</td><td>Data frame</td></tr>
 <tr><td>nd</td><td>Array</td><td></td></tr>

@@ -11,7 +11,7 @@ Day 3
 * [Getting to know data frames](https://github.com/nmnh-r-users/R-Basics/wiki/Getting-to-know-data-frames) **
 * [Exploring objects](https://github.com/nmnh-r-users/R-Basics/wiki/Exploring-objects) **
 * [Data frame navigation and manipulation](https://github.com/nmnh-r-users/R-Basics/wiki/Data-frame-navigation-and-manipulation) **
-* Practice
+* [Practice](https://github.com/nmnh-r-users/R-Basics/wiki/Day-3-Practice)
 
 Day 4
 * [Plotting basics](https://github.com/nmnh-r-users/R-Basics/wiki/Plotting-Basics)

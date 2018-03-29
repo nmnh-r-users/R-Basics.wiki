@@ -39,6 +39,7 @@ Discuss:
 - What do the arguments "axes" and "ann" do?
 
 ## Lattice
+```R
 data(quakes)
 
 depth.group <- equal.count(quakes$depth, number = 3, overlap = 0)

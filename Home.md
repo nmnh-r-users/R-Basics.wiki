@@ -15,6 +15,7 @@ Day 1 or 2:
 - Basics of R
 - Variables and objects
 - Functions and packages
+- Practice
 
 Day 3:
 - Conditionals and logical operators
@@ -22,6 +23,7 @@ Day 3:
 - Exploring objects
 - Data frame navigation and manipulation
 - Practice
+
 Day 4:
 - Plotting basics
 - Advanced plotting (ggplot 2 package)

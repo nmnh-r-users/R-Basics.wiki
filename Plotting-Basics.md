@@ -32,7 +32,7 @@ hline <- 0
 
 plot(yy ~ xx, type = "n", axes = FALSE, ann = FALSE)
 polygon(c(xx[1], xx, xx[n]), c(min(yy), yy, min (yy)),
-    col = "grey", border = NA)
+  col = "grey", border = NA)
 lines(xx, yy)
 ```
 Discuss:
@@ -48,7 +48,7 @@ xyplot(lat ~ long | depth.group, data = quakes, pch = ".")
 
 #change the layout
 xyplot(lat ~ long | depth.group, data = quakes, pch = ".",
-    layout = c(1, 3), aspect = 1, index.cond = list(3:1))
+  layout = c(1, 3), aspect = 1, index.cond = list(3:1))
 ```
 Explore:
 - What are the ranges of each depth group?

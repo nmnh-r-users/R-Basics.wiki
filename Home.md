@@ -3,8 +3,6 @@ Welcome to the R-Basics wiki!
 
 ## Outline for the week
 
-*** RSVP by Friday, March 16, 2018 if you intend to participate. ***
-
 GENERAL INFORMATION
 
 The NMNH R Crash Course is tentatively scheduled to take place April 2-6, 2018.  Instruction will be given from 9 to 11:30 am over the course of five days, location TBD (NMNH).  This course is designed for researchers with no prior knowledge of programming or of R.  Access to a personal laptop is required - let us know if this posses a problem.

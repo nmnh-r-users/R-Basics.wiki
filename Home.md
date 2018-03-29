@@ -11,29 +11,26 @@ If you have any questions, please feel free to contact balkm@si.edu and/or chang
 
 TENTATIVE SCHEDULE
 
-Day 1:
+Day 1 or 2:
 - Basics of R
 - Variables and objects
 - Functions and packages
 
-Day 2:
+Day 3:
 - Conditionals and logical operators
-- Reading files
+- Getting to know data frames
 - Exploring objects
 - Data frame navigation and manipulation
-
-Day 3:
-- Loops
-- Building functions
-- "Apply" functions
-
+- Practice
 Day 4:
-- Efficient data analysis (plyr package)
-- Data reorganization (reshape and tidyr packages)
 - Plotting basics
-- Advanced plotting (ggplot2 package)
+- Advanced plotting (ggplot 2 package)
+- Loops
+- Practice
 
 Day 5:
-- Troubleshooting and review
-- Extra practice
-- Working with your data
+- Building functions
+- "Apply" functions
+- Efficient data analysis (plyr package)
+- Data reorganization (reshape and tidyr packages)
+- Wrap Up

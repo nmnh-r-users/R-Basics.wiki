@@ -5,3 +5,5 @@
 5. How many cars are in this dataset? 
 6. What is the mean mpg of the cars with 8 cylinders? 
 7. How would you find the mean mpg of cars with 8 cylinders without creating a subsetted data frame?
+
+Be sure to annotate what you do as you go!

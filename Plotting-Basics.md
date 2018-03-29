@@ -40,6 +40,7 @@ Discuss:
 
 ## Lattice
 ```R
+require(lattice)
 data(quakes)
 
 depth.group <- equal.count(quakes$depth, number = 3, overlap = 0)

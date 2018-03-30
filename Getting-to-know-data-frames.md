@@ -67,6 +67,8 @@ As you've just seen, we can use the function `data.frame()` to build new data fr
 ```R
 cbind(iris, "hey")
 rbind(iris, "hey")
+
+# note the warning when you try the rbind() line.  what's the problem?
 ```
 
 > ### Example

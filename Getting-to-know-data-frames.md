@@ -64,7 +64,14 @@ As you've just seen, we can use the function `data.frame()` to build new data fr
 
 `cbind()` and `rbind()` are two functions that let you easily bind two data frames or vectors together to create new columns (`cbind()`) or new rows (`rbind()`).
 
+```R
+cbind(iris, "hey")
+rbind(iris, "hey")
+```
 
+> ### Example
+> 
+> Add a new column, called "sample", to the dataset `iris` assigning a random number between 1 and 3.
 
 # Saving a data frame
 

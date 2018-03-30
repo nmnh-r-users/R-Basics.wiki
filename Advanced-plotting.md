@@ -4,7 +4,7 @@ The syntax for ggplot2 is different than what we've encountered before.  Think o
 
 Check out [Cookbook for R](http://www.cookbook-r.com/Graphs/) for worked examples and explanations of how to make minor modifications to plots.
 
-## Install and load ggplot2
+## Load the ggplot2 package
 
 Remember how?
 

@@ -79,7 +79,7 @@ rbind(iris, "hey")
 
 > ### Example
 > 
-> Add a new column, called "sample", to the dataset `iris` assigning each row a random number between 1 and 3.
+> Add a new column, called "sample", to the dataset `iris` assigning each row a random number between 1 and 3.  Store this new dataset as an object called `iris.sample`.
 
 # Saving a data frame
 

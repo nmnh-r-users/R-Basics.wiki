@@ -76,6 +76,10 @@ if(TRUE){
 print("End run of code.")
 ```
 
+> ### Exercise
+> 
+> Modify your previous if-statement (the one that adds three if `x` is a number) so that, if `x` is **not** a number, return its *class*.
+
 # if... else if...
 
 A combination `else if()` lets you list multiple conditions.

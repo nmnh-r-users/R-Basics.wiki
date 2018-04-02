@@ -78,6 +78,15 @@ Examples: 2, 5, 100, 3e6, pi
 grape # this should still be the number 2
 grape*10
 ```
+### Integer
+```R
+x <- c(1:5)
+is.integer(x)
+y <- c(1.1, 2.2, 3.3, 4.4, 5.5)
+is.integer(y)
+```
+Create a new object, z, and combine x and z. What class is z?
+How would you make y an integer? What happens to then values in y?
 
 ### Character
 

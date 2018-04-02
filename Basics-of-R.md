@@ -1,15 +1,13 @@
-TOC
-* R environment
-* Workspace and working directory
-* Scripts (using them, saving them, loading them)
-* Help files
-* Comments
+* [What is R?](https://github.com/nmnh-r-users/R-Basics/wiki/Basics-of-R/_edit#what-is-r)
+* [The program](https://github.com/nmnh-r-users/R-Basics/wiki/Basics-of-R/_edit#the-program)
+* [The script](https://github.com/nmnh-r-users/R-Basics/wiki/Basics-of-R/_edit#the-script)
+* [Scripting best practices](https://github.com/nmnh-r-users/R-Basics/wiki/Basics-of-R/_edit#scripting-best-practices)
 
 # What is R?
 
 R is a free open-source computer language and environment for statistics and visualizations. It is a higher level language, meaning it makes assumptions and has intuitions to make the user experience simpler, however this is at the cost of computational speed.
 
-# The Program
+# The program
 
 ### R
 ![](http://www.indiana.edu/~phonlab/R/WebsiteImages/With%20scripting%20window%20open.PNG)
@@ -28,7 +26,7 @@ R Studio is a user interface for R that provides more graphical features.  When 
 * Environment and History (top right): an easy way to see all the R objects you've created and stored
 * Plots and Help (bottom right): where you can view plots and help screens that you generate
 
-# The Script
+# The script
 
 A script is a series of commands that is executed by R to achieve author's goals.
 * In R, scripts are saved as .R files

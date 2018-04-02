@@ -8,7 +8,7 @@ Day 1 or 2
 * [Practice](https://github.com/nmnh-r-users/R-Basics/wiki/Day-1-or-2-Practice)
 
 Day 3
-* [Getting to know data frames](https://github.com/nmnh-r-users/R-Basics/wiki/Getting-to-know-data-frames) **
+* [Getting to know data frames](https://github.com/nmnh-r-users/R-Basics/wiki/Getting-to-know-data-frames)
 * [Exploring objects](https://github.com/nmnh-r-users/R-Basics/wiki/Exploring-objects) **
 * [Data frame navigation and manipulation](https://github.com/nmnh-r-users/R-Basics/wiki/Data-frame-navigation-and-manipulation) **
 * [Practice](https://github.com/nmnh-r-users/R-Basics/wiki/Day-3-Practice)

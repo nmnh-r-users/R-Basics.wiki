@@ -254,6 +254,7 @@ Use double brackets for lists the way that you use single brackets for vectors.
 > ```
 > 1. What is the 18th element of the numeric vector?
 > 2. What is the fourth number in the third column of the mtcars dataset stored in your list?
+> 3. Return a vector of TRUE and FALSE corresponding to which numbers in the numeric vector are less than 70 and greater than 80.
 
 
 # Scripting best practices

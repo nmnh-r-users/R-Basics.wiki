@@ -1,4 +1,4 @@
-## Logical operators
+# Logical operators
 
 We discussed logical operators previously.  As a reminder, these allow you to create statements that result in TRUE or FALSE.
 
@@ -10,7 +10,7 @@ Common Logical Operators
 <tr><td>|</td><td>or</td><td>&</td><td>and</td></tr>
 </table>
 
-## if...
+# if...
 
 The function `if()` evaluates a condition - whatever statement is inside the parentheses.  If it is `TRUE`, it then continues to perform the actions following it in curly brackets.
 
@@ -20,10 +20,12 @@ Essentially it asks the following:
 print("Start run of code.")
 
 if(TRUE){
+  ### any code you want can be here ###
   print("Our 'if' statement is true.")
 }
 
 if(FALSE){
+  ### any code you want can be here ###
   print("Our 'if' statement is false.")
 }
 

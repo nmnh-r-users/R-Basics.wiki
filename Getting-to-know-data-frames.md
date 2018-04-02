@@ -1,4 +1,4 @@
-Save [seed_production.csv]() into a folder in your "RCourse" folder called "datasets"
+Save [fake.iris.csv](https://raw.githubusercontent.com/nmnh-r-users/R-Basics/master/fake.iris.csv) into a folder in your "RCourse" folder called "datasets"
 
 # Loading a data frame
 
@@ -24,6 +24,10 @@ As does this:
 ```
 
 This is your gateway into APIs for large online databases!
+
+> ### Exercise
+> 
+> Load the dataset fake.iris.csv into R.  Save it as an object called `fake.iris` for later recall.
 
 # Data frame behavior
 

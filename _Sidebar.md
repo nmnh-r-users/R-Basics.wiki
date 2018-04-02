@@ -15,12 +15,12 @@ Day 3
 * [Practice](https://github.com/nmnh-r-users/R-Basics/wiki/Day-3-Practice)
 
 Day 4
+* [Building functions](https://github.com/nmnh-r-users/R-Basics/wiki/Building-Functions)
 * [Plotting basics](https://github.com/nmnh-r-users/R-Basics/wiki/Plotting-Basics)
 * [Advanced plotting (ggplot2 package)](https://github.com/nmnh-r-users/R-Basics/wiki/Advanced-plotting) **
 * [Practice](https://github.com/nmnh-r-users/R-Basics/wiki/Day-4-Practice)
 
 Day 5
-* [Building functions](https://github.com/nmnh-r-users/R-Basics/wiki/Building-Functions)
 * [Apply functions](https://github.com/nmnh-r-users/R-Basics/wiki/Apply-functions) **
 * [Efficient data analysis (dplyr package)](https://github.com/nmnh-r-users/R-Basics/wiki/Efficient-data-analysis) **
 * [Data reorganization (tidyr packages)](https://github.com/nmnh-r-users/R-Basics/wiki/Data-reorganization) **

@@ -10,6 +10,8 @@ Common Logical Operators
 <tr><td>|</td><td>or</td><td>&</td><td>and</td></tr>
 </table>
 
+2. Return a vector of TRUE and FALSE corresponding to which numbers in the numeric vector are less than 70 and greater than 80
+
 ## if...
 
 The function `if()` evaluates a condition - whatever statement is inside the parentheses.  If it is `TRUE`, it then continues to perform the actions following it in curly brackets.

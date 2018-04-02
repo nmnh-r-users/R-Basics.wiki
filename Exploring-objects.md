@@ -23,7 +23,16 @@ str(stuff)
 
 ### Exercise
 What are the first 10 and last 10 elements of the list "stuff"?
+Return the first 5 elements of the numeric vector in the list "stuff".
 
 ## `names()` and `rownames()`
+These functions are useful for two reasons: (1) calling on these functions gives you the names of the columns or rows of your data frame, which is useful to call upon a column by name rather than a number; (2) these functions are useful in renaming column names.
+
+```R
+rownames(iris)
+names(iris)
+```
+Exercise:
+Add more description, such as ".mm", to the ends of the first four columns.
 
 ## View()

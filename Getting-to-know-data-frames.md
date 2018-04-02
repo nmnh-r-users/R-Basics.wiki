@@ -31,7 +31,9 @@ This is your gateway into APIs for large online databases!
 
 # Data frame behavior
 
-The same way we used the function `list()` to create a list of objects, we can use `data.frame()` to create a data frame.  Remember, a data frame is essentially a bunch of vectors (which contain one type of data) stitched together into columns.  This means R has some 
+The same way we used the function `list()` to create a list of objects, we can use `data.frame()` to create a data frame.  Remember, a data frame is essentially a bunch of vectors (which contain one type of data) stitched together into columns.
+
+As a general note, R (being a high-level programming language) obscures a lot of the automatic decisions it makes.  The creation of data frames can illustrate this nicely.
 
 > ### Exercise
 > 

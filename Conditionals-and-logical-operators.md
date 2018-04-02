@@ -1,3 +1,10 @@
+* [Logical operators](https://github.com/nmnh-r-users/R-Basics/wiki/Conditionals-and-logical-operators/_edit#logical-operators)
+* [if...](https://github.com/nmnh-r-users/R-Basics/wiki/Conditionals-and-logical-operators/_edit#if)
+* [... else](https://github.com/nmnh-r-users/R-Basics/wiki/Conditionals-and-logical-operators/_edit#-else)
+* [if... else if...](https://github.com/nmnh-r-users/R-Basics/wiki/Conditionals-and-logical-operators/_edit#if-else-if)
+* [! (exclamation point)](https://github.com/nmnh-r-users/R-Basics/wiki/Conditionals-and-logical-operators/_edit#-exclamation-point)
+* [Scripting best practices](https://github.com/nmnh-r-users/R-Basics/wiki/Conditionals-and-logical-operators/_edit#scripting-best-practices)
+
 # Logical operators
 
 We discussed logical operators previously.  As a reminder, these allow you to create statements that result in TRUE or FALSE.
@@ -53,7 +60,7 @@ print("End run of code.")
 > x <- "word"
 > ```
 
-## ... else
+# ... else
 
 The `else` statement.  If the conditional is `FALSE`, then it performs the code following the curly bracket.  We can rewrite the above code block to:
 
@@ -69,7 +76,7 @@ if(TRUE){
 print("End run of code.")
 ```
 
-## if... else if...
+# if... else if...
 
 A combination `else if()` lets you list multiple conditions.
 
@@ -90,7 +97,7 @@ if(x < 50){ # WILL THIS BE TRUE OR FALSE?
 # what statement do you expect will print out in the console?
 ```
 
-## ! (exclamation point)
+# ! (exclamation point)
 
 The exclamation point ahead of a statement is a useful thing to know.  It turns `TRUE` to `FALSE` and vice versa.
 
@@ -133,7 +140,7 @@ if(!(1 < 7)){
 
 ![](http://d4t4.biz/wp-content/uploads/2018/01/irises.png)
 
-## Best practices
+# Scripting best practices
 
 Whenever you are trying to evaluate something, **always go back and check that it's working**.  You can do this by:
 * using dummy data, especially to test the extremes

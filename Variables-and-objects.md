@@ -1,8 +1,10 @@
-* Naming variables
-* Anatomy of a function
-* What is a package?
+* [What is a variable?](https://github.com/nmnh-r-users/R-Basics/wiki/Variables-and-objects/_edit#what-is-a-variable)
+* [What is an object?](https://github.com/nmnh-r-users/R-Basics/wiki/Variables-and-objects/_edit#what-is-an-object)
+* [Modes and classes of objects](https://github.com/nmnh-r-users/R-Basics/wiki/Variables-and-objects/_edit#modes-and-classes-of-objects)
+* [Data structures](https://github.com/nmnh-r-users/R-Basics/wiki/Variables-and-objects/_edit#data-structures)
+* [Indexing](https://github.com/nmnh-r-users/R-Basics/wiki/Variables-and-objects/_edit#indexing)
 
-[To continue with the basics, you need to know that _functions_ perform actions. Function names can be recognized by the parentheses that follow them: `functionName()`.  We will go into much more detail over functions in a little bit.]
+[To continue with the basics, you need to know that _functions_ perform actions. Function names can be recognized by the parentheses that follow them: `functionName()`.  We will go into much more detail about functions in a little bit.]
 
 # What is a variable?
 
@@ -43,7 +45,7 @@ You can manipulate variables.
 
 > The entities that R creates and manipulates are known as objects. These may be variables, arrays of numbers, character strings, functions, or more general structures built from such components.
 
-# Modes and classes
+# Modes and classes of objects
 
 There are a certain number of types of data that R recognizes.  These modes capture the fundamental properties of an object.  Common modes:
 * *numeric*: numbers, which R can perform arithmetic on among other things
@@ -251,7 +253,7 @@ Use double brackets for lists the way that you use single brackets for vectors.
 > stuff <- list(c(66:101),"second",mtcars)
 > ```
 > 1. What is the 18th element of the numeric vector?
-> 2. Return a vector of TRUE and FALSE corresponding to which numbers in the numeric vector are less than 70 and greater than 80
+> 2. What is the fourth number in the third column of the mtcars dataset stored in your list?
 
 
 # Scripting best practices

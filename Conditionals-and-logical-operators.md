@@ -78,7 +78,7 @@ print("End run of code.")
 
 > ### Exercise
 > 
-> Modify your previous if-statement (the one that adds three if `x` is a number) so that, if `x` is **not** a number, return its *class*.
+> Modify your previous if-statement (the one that adds three if `x` is a number) so that, if `x` is **not** a number, return its *class* instead
 
 # if... else if...
 

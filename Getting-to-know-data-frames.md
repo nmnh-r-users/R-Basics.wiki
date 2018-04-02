@@ -27,7 +27,7 @@ This is your gateway into APIs for large online databases!
 
 > ### Exercise
 > 
-> Load the dataset you downloaded earlier (fake.iris.csv) into R.  Save it as an object called `fake.iris` for later recall.
+> Load the dataset you downloaded earlier (fake.iris.csv) into R.  Store it as an object called `fake.iris` for later recall.
 
 # Data frame behavior
 

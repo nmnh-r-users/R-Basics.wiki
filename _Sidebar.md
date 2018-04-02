@@ -11,12 +11,12 @@ Day 3
 * [Getting to know data frames](https://github.com/nmnh-r-users/R-Basics/wiki/Getting-to-know-data-frames)
 * [Exploring objects](https://github.com/nmnh-r-users/R-Basics/wiki/Exploring-objects) **
 * [Data frame navigation and manipulation](https://github.com/nmnh-r-users/R-Basics/wiki/Data-frame-navigation-and-manipulation) **
+* [Loops](https://github.com/nmnh-r-users/R-Basics/wiki/Loops)
 * [Practice](https://github.com/nmnh-r-users/R-Basics/wiki/Day-3-Practice)
 
 Day 4
 * [Plotting basics](https://github.com/nmnh-r-users/R-Basics/wiki/Plotting-Basics)
 * [Advanced plotting (ggplot2 package)](https://github.com/nmnh-r-users/R-Basics/wiki/Advanced-plotting) **
-* [Loops](https://github.com/nmnh-r-users/R-Basics/wiki/Loops)
 * [Practice](https://github.com/nmnh-r-users/R-Basics/wiki/Day-4-Practice)
 
 Day 5

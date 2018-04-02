@@ -16,7 +16,7 @@ for(age in 2:4){
 To modify for later use:
 ```R
 x <- c(2:4)
-for(age in 1:lenght(x)){ 
+for(i in 1:length(x)){ 
   print(paste(“I have lived in DC for”, x[i], “years)) 
 }
 ```

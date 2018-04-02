@@ -24,7 +24,7 @@ or
 ```R
 x <- c(2:4)
 for(age in x){
-  print(paste(“I have lived in DC for”, x, “years)) 
+  print(paste(“I have lived in DC for”, age, “years)) 
 }
 ```
 ### Practical example

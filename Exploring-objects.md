@@ -23,7 +23,12 @@ dimnames(iris)
 Notice the output of the above mentioned family of functions outputs a *vector* of names for each dimension.  We can reverse this and assign the names using a vector!
 
 ```R
-names(iris.sample)
+names(hey.you)
+# should return a vector:
+# [1] "X1.26"   "letters" "words" 
+
+names(hey.you) <- c("numbers", "alphabet", "words")
+hey.you
 ```
 
 # `str()`

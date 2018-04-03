@@ -101,6 +101,9 @@ if(x < 50){ # WILL THIS BE TRUE OR FALSE?
 # what statement do you expect will print out in the console?
 ```
 
+How would you nest these if statements? What happens to the output?
+What happens if you put else on a new line?
+
 # ! (exclamation point)
 
 The exclamation point ahead of a statement is a useful thing to know.  It turns `TRUE` to `FALSE` and vice versa.

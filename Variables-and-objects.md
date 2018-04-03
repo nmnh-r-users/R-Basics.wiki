@@ -1,8 +1,8 @@
-* [What is a variable?](https://github.com/nmnh-r-users/R-Basics/wiki/Variables-and-objects/_edit#what-is-a-variable)
-* [What is an object?](https://github.com/nmnh-r-users/R-Basics/wiki/Variables-and-objects/_edit#what-is-an-object)
-* [Modes and classes of objects](https://github.com/nmnh-r-users/R-Basics/wiki/Variables-and-objects/_edit#modes-and-classes-of-objects)
-* [Data structures](https://github.com/nmnh-r-users/R-Basics/wiki/Variables-and-objects/_edit#data-structures)
-* [Indexing](https://github.com/nmnh-r-users/R-Basics/wiki/Variables-and-objects/_edit#indexing)
+* [What is a variable?](https://github.com/nmnh-r-users/R-Basics/wiki/Variables-and-objects#what-is-a-variable)
+* [What is an object?](https://github.com/nmnh-r-users/R-Basics/wiki/Variables-and-objects#what-is-an-object)
+* [Modes and classes of objects](https://github.com/nmnh-r-users/R-Basics/wiki/Variables-and-objects#modes-and-classes-of-objects)
+* [Data structures](https://github.com/nmnh-r-users/R-Basics/wiki/Variables-and-objects#data-structures)
+* [Indexing](https://github.com/nmnh-r-users/R-Basics/wiki/Variables-and-objects#indexing)
 * [Scripting best practices](https://github.com/nmnh-r-users/R-Basics/wiki/Variables-and-objects#scripting-best-practices)
 
 [To continue with the basics, you need to know that _functions_ perform actions. Function names can be recognized by the parentheses that follow them: `functionName()`.  We will go into much more detail about functions in a little bit.]

@@ -1,8 +1,8 @@
 # Indexing
 
-Remember we used brackets to find information previously, depending on the data structure, e.g. [ ], [ , ], [ , , ], [[ ]].
+Remember we used brackets to find information previously, with the number of brackets and commas reflecting the data structure, e.g. [ ], [ , ], [ , , ], [[ ]].
 
-Leaving information in the brackets empty returns all matches.  So, defining just the row number but not the column number, like in `df[3, ]`, returns only row three but all associated columns.
+Leaving information in the brackets empty returns all matches.  So, defining just the row number but not the column number, like in `df[3, ]`, returns only row three but all the columns.
 
 Range of values
 

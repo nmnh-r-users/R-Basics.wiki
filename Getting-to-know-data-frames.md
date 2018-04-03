@@ -1,6 +1,8 @@
-Save [fake.iris.csv](https://raw.githubusercontent.com/nmnh-r-users/R-Basics/master/fake.iris.csv) into a folder in your "RCourse" folder called "datasets".
+* [Loading a data frame](https://github.com/nmnh-r-users/R-Basics/wiki/Getting-to-know-data-frames/_edit#loading-a-data-frame)
 
 # Loading a data frame
+
+Save [fake.iris.csv](https://raw.githubusercontent.com/nmnh-r-users/R-Basics/master/fake.iris.csv) into a folder in your "RCourse" folder called "datasets".
 
 R should *not* be used for data entry.  Most people use a spreadsheet tool (e.g., Microsoft Excel, Google Sheets) to enter data.  R is best used for cleaning, manipulating, analyzing, and visualizing data.
 

@@ -1,12 +1,13 @@
 # Indexing
 
-[ ], [ , ], [ , , ], [[ ]]
+Remember we used brackets to find information previously, depending on the data structure, e.g. [ ], [ , ], [ , , ], [[ ]].
 
-If you 
+Leaving information in the brackets empty returns all matches.  So, defining just the row number but not the column number, like in `df[3, ]`, returns only row three but all associated columns.
 
 Range of values
 
-All values
+Similarly, you can recall multiple lines
+
 
 # Column names
 
@@ -22,19 +23,32 @@ is the same as
 mtcars$cyl
 ```
 
-## subset()
+You can also call columns by providing the name as a string in the brackets like
+```R
+mtcars[, "cyl"]
+```
+which is particularly useful if you are trying to pull multiple columns.
+```R
+mtcars[, c("cyl", "wt")]
+
+# why do we need to concatenate them?
+```
+
+# Subsetting
 
 Subset lets you define portions
 
-## merge()
+## Merging
 
 Merge lets you create one data frame out of more than one data frame based on columns they have in common.
+
+merge()
 
 ``` R
 
 ```
 
-### Practice
+### Exercise
 
 Looks at the datasets `mtcars` and `iris`.  Try to `merge()` them.  Turn to a neighbor and discuss: what happened and why?
 

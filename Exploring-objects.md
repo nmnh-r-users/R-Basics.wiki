@@ -20,7 +20,7 @@ dimnames(iris)
 
 ## Assigning names
 
-Notice the output of the above mentioned family of functions outputs a *vector* of names for each dimension.  We can reverse this and assign the names using a vector!
+Notice the output of the above mentioned family of functions outputs a *vector* of names for each dimension.  We can reverse this by replacing that function's value with another vector!
 
 ```R
 names(hey.you)

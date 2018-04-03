@@ -1,8 +1,8 @@
-* [Anatomy of a function](https://github.com/nmnh-r-users/R-Basics/wiki/Functions-and-packages/_edit#anatomy-of-a-function)
-* [Packages](https://github.com/nmnh-r-users/R-Basics/wiki/Functions-and-packages/_edit#packages)
-* [Help files (`?`function or `help(`function`)`)](https://github.com/nmnh-r-users/R-Basics/wiki/Functions-and-packages/_edit#help-files-or-function-or-helpfunction)
-* [When you're lost](https://github.com/nmnh-r-users/R-Basics/wiki/Functions-and-packages/_edit#when-youre-lost)
-* [Working directory and workspace](https://github.com/nmnh-r-users/R-Basics/wiki/Functions-and-packages/_edit#working-directory-and-workspace)
+* [Anatomy of a function](https://github.com/nmnh-r-users/R-Basics/wiki/Functions-and-packages#anatomy-of-a-function)
+* [Packages](https://github.com/nmnh-r-users/R-Basics/wiki/Functions-and-packages#packages)
+* [Help files (`?`function or `help(`function`)`)](https://github.com/nmnh-r-users/R-Basics/wiki/Functions-and-packages#help-files-or-function-or-helpfunction)
+* [When you're lost](https://github.com/nmnh-r-users/R-Basics/wiki/Functions-and-packages#when-youre-lost)
+* [Working directory and workspace](https://github.com/nmnh-r-users/R-Basics/wiki/Functions-and-packages#working-directory-and-workspace)
 
 # Anatomy of a function
 

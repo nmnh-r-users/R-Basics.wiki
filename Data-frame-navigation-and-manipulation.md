@@ -38,6 +38,13 @@ mtcars[, c("cyl", "wt")]
 
 Subset lets you define portions
 
+There are a number of different ways to do this.
+
+### T or F
+
+### subset()
+
+
 ## Merging
 
 Merge lets you create one data frame out of more than one data frame based on columns they have in common.
@@ -48,9 +55,11 @@ merge()
 
 ```
 
-### Exercise
-
-Looks at the datasets `mtcars` and `iris`.  Try to `merge()` them.  Turn to a neighbor and discuss: what happened and why?
+> ### Exercise
+> 
+> Looks at the datasets `mtcars` and `iris`.  Try to `merge()` them.
+> 
+> Turn to a neighbor and discuss: what happened and why?
 
 
 ## Best practices

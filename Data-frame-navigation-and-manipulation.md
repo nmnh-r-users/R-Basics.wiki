@@ -11,7 +11,7 @@ You can also return a range in some dimension, like rows 15 to 22.
 mtcars[15:22, ]
 
 # return the 5th and 9th columns of mtcars
-mtcars[, c(5,9)]
+mtcars[, c(5, 9)]
 ```
 
 

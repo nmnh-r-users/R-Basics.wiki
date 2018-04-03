@@ -45,7 +45,7 @@ There are a number of different ways to do this.
 ### subset()
 
 
-## Merging
+# Merging
 
 Merge lets you create one data frame out of more than one data frame based on columns they have in common.
 

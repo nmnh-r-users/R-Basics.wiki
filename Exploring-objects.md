@@ -37,3 +37,13 @@ Add more description, such as ".mm", to the ends of the first four columns.
 
 ## View()
 View is useful for visualizing your data (for those of us not good at exploring data in the console). 
+
+##Which
+Exercise: what does the which function do?
+
+```R
+#Find the location of the petals with width of 2.0.
+#Which species are these?
+
+#Find the maximum and minimum petal widths.
+```

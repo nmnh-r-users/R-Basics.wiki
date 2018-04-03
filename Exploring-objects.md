@@ -26,8 +26,8 @@ str(stuff)
 > lm(Sepal.Length ~ Sepal.Width, data = iris)
 > ```
 > 
-> 1. Check out the help file for `lm()` and look at its value a.k.a. what it returns back to you.
-> 2. Assign the output of the above line of code to a variable called `model.iris` and check out its structure.
+> 1. Open the help file for `lm()` and take a look at what this function returns back to you (a.k.a. its **value**).
+> 2. Assign the output of the above line of code to a variable called `model.iris` and check out the structure of that object.
 
 
 

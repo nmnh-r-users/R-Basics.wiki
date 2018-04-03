@@ -44,9 +44,13 @@ As a general note, R (being a high-level programming language) obscures a lot of
 > 
 > ``` R
 > > data.frame(1:5, letters, "hey")
+> 
 > > data.frame(1:26, letters, "hey")
+> 
 > > data.frame(1:26, letters, c("hey", "you"))
+> 
 > > data.frame(1:26, letters, words = c("hey", "you"))
+> 
 > ```
 
 Seeing a data frame is great and all, but that doesn't let us _interact_ with it.

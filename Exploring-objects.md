@@ -33,7 +33,7 @@ hey.you
 names(hey.you)
 ```
 
-# `str()`
+# Displaying an object's structure
 
 Objects, especially outputs from functions that perform a number of tasks, can be complex - they can be incredibly large and/or contain nested lists and/or consist of multiple dimensions.
 

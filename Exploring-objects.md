@@ -16,6 +16,14 @@ stuff <- list(c(66:101), "second", mtcars)
 # try this:
 str(stuff)
 ```
+Let's create a new version of `stuff` called `stuff.named` that includes names for each component.
+
+``` R
+stuff.named <- list(numbers = c(66:101), word = "second", dat = mtcars)
+
+# try this:
+str(stuff.named)
+```
 
 > ### Exercise
 > 

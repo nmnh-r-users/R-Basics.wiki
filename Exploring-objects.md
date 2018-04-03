@@ -1,6 +1,6 @@
 We've talked about [indexing](https://github.com/nmnh-r-users/R-Basics/wiki/Variables-and-objects#indexing) previously.  Here we'll cover other ways to explore the structure and contents of your object (particularly, data frames).
 
-## `names()` and `rownames()`
+# `names()` and `rownames()`
 These functions are useful for two reasons: (1) calling on these functions gives you the names of the columns or rows of your data frame, which is useful to call upon a column by name rather than a number; (2) these functions are useful in renaming column names.
 
 ```R

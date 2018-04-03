@@ -1,4 +1,4 @@
-## Loops are useful for repetitive code.
+## Loops are useful for sequential, repetitive code. Loops are also useful when calling other datasets when performing functions. They are also are easier to troubleshoot and build up (e.g., can modify the 'counter').
  
 ### For
 Let’s say you want to repeat some sequence, such as:
@@ -9,22 +9,28 @@ print(paste(“I have lived in DC for”, 4, “years”))
 ```
 We can streamline this code – and modify it for later use – using a ‘for loop’
 ```R
-for(age in 2:4){
-  print(paste(“I have lived in DC for”, age, “years))
+#Syntax: 
+for (val in sequence)
+{
+statement
+}
+
+for(time in 2:4){
+  print(paste(“I have lived in DC for”, time, “years))
 }
 ```
 To modify for later use:
 ```R
-x <- c(2:4)
+x <- c(2:4) #What happens when you change x?
 for(i in 1:length(x)){ 
   print(paste(“I have lived in DC for”, x[i], “years)) 
 }
 ```
 or
 ```R
-x <- c(2:4)
-for(age in x){
-  print(paste(“I have lived in DC for”, age, “years)) 
+x <- c(2:4) #What happens when you change x?
+for(time in x){
+  print(paste(“I have lived in DC for”, time, “years)) 
 }
 ```
 ### Practical example
@@ -43,11 +49,7 @@ b.occ <- sum(occ[2,])
 c.occ <- sum(occ[3,])
 d.occ <- sum(occ[4,])
  
-for(i in 1:length(occ)){ #length of a df gives # of columns
-  print(sum(occ[i,]))
-}
- 
-rowSums(occ)
+#How would you make this into a loop?
 ```
 ### Next
 'next' is useful if you want to omit certain data, like NAs or rainy days, to inspect/visualize data, subset data, or control flow. 

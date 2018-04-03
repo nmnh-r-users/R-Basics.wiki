@@ -32,6 +32,8 @@ rownames(iris)
 names(iris)
 ```
 Exercise:
+What is the 4th row name?
 Add more description, such as ".mm", to the ends of the first four columns.
 
 ## View()
+View is useful for visualizing your data (for those of us not good at exploring data in the console). 

@@ -62,7 +62,7 @@ merge()
 > Turn to a neighbor and discuss: what happened and why?
 
 
-## Best practices
+# Best practices
 
 **The less you hard-code, the better.**
 

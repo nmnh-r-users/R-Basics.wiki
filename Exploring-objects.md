@@ -12,7 +12,7 @@ What is the 4th row name?
 Add more description, such as ".mm", to the ends of the first four columns.
 
 
-## `str()`
+# `str()`
 
 Objects, especially outputs from functions that perform a number of tasks, can be complex - they can be incredibly large and/or contain nested lists and/or consist of multiple dimensions.
 
@@ -51,7 +51,7 @@ str(stuff.named)
 
 
 
-## `head()` and `tail()`
+# `head()` and `tail()`
 
 `head()` and `tail()` are functions that let you view the beginning and the end of your objects (most types excepts lists).  Perhaps you are unsure if a dataset loaded in properly without formatting issues or if the transformation on your data frame or on a column worked - these functions are great for making sure your data look the way you want them to look.
 
@@ -59,7 +59,7 @@ str(stuff.named)
 What are the first 10 and last 10 elements of the list "stuff"?
 
 
-## View()
+# View()
 View is useful for visualizing your data (for those of us not good at exploring data in the console). 
 
 ##Which

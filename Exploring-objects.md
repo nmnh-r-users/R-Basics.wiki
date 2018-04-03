@@ -28,7 +28,9 @@ names(hey.you)
 # [1] "X1.26"   "letters" "words" 
 
 names(hey.you) <- c("numbers", "alphabet", "words")
+
 hey.you
+names(hey.you)
 ```
 
 # `str()`

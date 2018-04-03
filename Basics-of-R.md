@@ -1,7 +1,7 @@
-* [What is R?](https://github.com/nmnh-r-users/R-Basics/wiki/Basics-of-R/#what-is-r)
-* [The program](https://github.com/nmnh-r-users/R-Basics/wiki/Basics-of-R/#the-program)
-* [The script](https://github.com/nmnh-r-users/R-Basics/wiki/Basics-of-R/#the-script)
-* [Scripting best practices](https://github.com/nmnh-r-users/R-Basics/wiki/Basics-of-R/#scripting-best-practices)
+* [What is R?](https://github.com/nmnh-r-users/R-Basics/wiki/Basics-of-R#what-is-r)
+* [The program](https://github.com/nmnh-r-users/R-Basics/wiki/Basics-of-R#the-program)
+* [The script](https://github.com/nmnh-r-users/R-Basics/wiki/Basics-of-R#the-script)
+* [Scripting best practices](https://github.com/nmnh-r-users/R-Basics/wiki/Basics-of-R#scripting-best-practices)
 
 # What is R?
 

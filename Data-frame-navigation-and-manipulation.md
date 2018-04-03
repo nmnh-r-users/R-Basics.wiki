@@ -1,5 +1,5 @@
 * [Advanced indexing](https://github.com/nmnh-r-users/R-Basics/wiki/Data-frame-navigation-and-manipulation#advanced-indexing)
-* [Column names](https://github.com/nmnh-r-users/R-Basics/wiki/Data-frame-navigation-and-manipulation#column-names)
+* [Advanced names](https://github.com/nmnh-r-users/R-Basics/wiki/Data-frame-navigation-and-manipulation#advanced-names)
 
 # Advanced indexing
 
@@ -21,7 +21,7 @@ mtcars[, c(5, 9)]
 Similarly, you can recall multiple lines
 
 
-# Column names
+# Advanced names
 
 The nice thing about data frames is that each column (which, remember, is a vector!) has a name.  You can isolate the column just by the name using the dollar sign (`$`).
 

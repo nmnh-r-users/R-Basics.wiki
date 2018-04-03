@@ -17,6 +17,20 @@ stuff <- list(c(66:101), "second", mtcars)
 str(stuff)
 ```
 
+> ### Exercise
+> 
+> The following line of code runs a linear regression of Sepal.Length and Sepal.Width in `iris`.
+> 
+> ```R
+> # lm stands for linear model, ~ stands for "as a function of"
+> lm(Sepal.Length ~ Sepal.Width, data = iris)
+> ```
+> 
+> 1. Check out the help file for `lm()` and look at its value a.k.a. what it returns back to you.
+> 2. Assign the output of the above line of code to a variable called `model.iris` and check out its structure.
+
+
+
 ## `head()` and `tail()`
 
 `head()` and `tail()` are functions that let you view the beginning and the end of your objects (most types excepts lists).  Perhaps you are unsure if a dataset loaded in properly without formatting issues or if the transformation on your data frame or on a column worked - these functions are great for making sure your data look the way you want them to look.

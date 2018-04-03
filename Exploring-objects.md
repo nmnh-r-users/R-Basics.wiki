@@ -74,10 +74,11 @@ str(stuff.named)
 
 # `head()` and `tail()`
 
-`head()` and `tail()` are functions that let you view the beginning and the end of your objects (most types excepts lists).  Perhaps you are unsure if a dataset loaded in properly without formatting issues or if the transformation on your data frame or on a column worked - these functions are great for making sure your data look the way you want them to look.
+`head()` and `tail()` are functions that let you view the beginning and the end of your objects.  Perhaps you are unsure if a dataset loaded in properly without formatting issues or if the transformation on your data frame or on a column worked - these functions are great for making sure your data look the way you want them to look.
 
-### Exercise
-What are the first 10 and last 10 elements of the list "stuff"?
+> ### Exercise
+> 1. What are the first 10 and last 10 rows of the dataset `mtcars`?
+> 2. What happens when you try to use `head()` and `tail()` on the list `stuff.named`?
 
 
 # View()

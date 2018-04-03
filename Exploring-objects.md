@@ -1,5 +1,17 @@
 We've talked about [indexing](https://github.com/nmnh-r-users/R-Basics/wiki/Variables-and-objects#indexing) previously.  Here we'll cover other ways to explore the structure and contents of your object (particularly, data frames).
 
+## `names()` and `rownames()`
+These functions are useful for two reasons: (1) calling on these functions gives you the names of the columns or rows of your data frame, which is useful to call upon a column by name rather than a number; (2) these functions are useful in renaming column names.
+
+```R
+rownames(iris)
+names(iris)
+```
+Exercise:
+What is the 4th row name?
+Add more description, such as ".mm", to the ends of the first four columns.
+
+
 ## `str()`
 
 Objects, especially outputs from functions that perform a number of tasks, can be complex - they can be incredibly large and/or contain nested lists and/or consist of multiple dimensions.
@@ -46,16 +58,6 @@ str(stuff.named)
 ### Exercise
 What are the first 10 and last 10 elements of the list "stuff"?
 
-## `names()` and `rownames()`
-These functions are useful for two reasons: (1) calling on these functions gives you the names of the columns or rows of your data frame, which is useful to call upon a column by name rather than a number; (2) these functions are useful in renaming column names.
-
-```R
-rownames(iris)
-names(iris)
-```
-Exercise:
-What is the 4th row name?
-Add more description, such as ".mm", to the ends of the first four columns.
 
 ## View()
 View is useful for visualizing your data (for those of us not good at exploring data in the console). 

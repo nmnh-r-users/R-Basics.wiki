@@ -1,7 +1,7 @@
-* [Loading a data frame](https://github.com/nmnh-r-users/R-Basics/wiki/Getting-to-know-data-frames/_edit#loading-a-data-frame)
-* [Data frame behavior](https://github.com/nmnh-r-users/R-Basics/wiki/Getting-to-know-data-frames/_edit#data-frame-behavior)
-* [Altering data frames](https://github.com/nmnh-r-users/R-Basics/wiki/Getting-to-know-data-frames/_edit#altering-data-frames)
-* [Saving a data frame](https://github.com/nmnh-r-users/R-Basics/wiki/Getting-to-know-data-frames/_edit#saving-a-data-frame)
+* [Loading a data frame](https://github.com/nmnh-r-users/R-Basics/wiki/Getting-to-know-data-frames#loading-a-data-frame)
+* [Data frame behavior](https://github.com/nmnh-r-users/R-Basics/wiki/Getting-to-know-data-frames#data-frame-behavior)
+* [Altering data frames](https://github.com/nmnh-r-users/R-Basics/wiki/Getting-to-know-data-frames#altering-data-frames)
+* [Saving a data frame](https://github.com/nmnh-r-users/R-Basics/wiki/Getting-to-know-data-frames#saving-a-data-frame)
 
 # Loading a data frame
 

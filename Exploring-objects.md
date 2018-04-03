@@ -13,9 +13,9 @@ Several functions exist that allow you to (1) view the names associated with the
 By simply running the function on the object, you can see what names are already assigned to it.
 
 ```R
-rownames(iris.sample)
-names(iris.sample)
-dimnames(iris.sample)
+rownames(iris)
+names(iris)
+dimnames(iris)
 ```
 
 ## Assigning names

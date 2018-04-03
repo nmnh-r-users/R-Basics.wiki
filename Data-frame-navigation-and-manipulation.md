@@ -69,9 +69,8 @@ merge()
 
 > ### Exercise
 > 
-> Looks at the datasets `mtcars` and `iris`.  Try to `merge()` them.
-> 
-> Turn to a neighbor and discuss: what happened and why?
+> 1. Looks at the datasets `mtcars` and `iris`.  Try to `merge()` them. Turn to a neighbor and discuss: what happened and why?
+> 2. Try to merge `iris` and `fake.iris`. Turn to a neighbor and discuss: what happened and why?
 
 
 # Best practices

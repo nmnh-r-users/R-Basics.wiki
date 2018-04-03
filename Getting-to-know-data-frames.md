@@ -2,8 +2,6 @@
 
 # Loading a data frame
 
-Save [fake.iris.csv](https://raw.githubusercontent.com/nmnh-r-users/R-Basics/master/fake.iris.csv) into a folder in your "RCourse" folder called "datasets".
-
 R should *not* be used for data entry.  Most people use a spreadsheet tool (e.g., Microsoft Excel, Google Sheets) to enter data.  R is best used for cleaning, manipulating, analyzing, and visualizing data.
 
 Once your dataset is ready, you can use `read.xxx()` to read it into the R environment.
@@ -29,7 +27,7 @@ This is your gateway into APIs for large online databases!
 
 > ### Exercise
 > 
-> Load the dataset you downloaded earlier (fake.iris.csv) into R.  Store it as an object called `fake.iris` for later recall.
+> Save the dataset [fake.iris.csv](https://raw.githubusercontent.com/nmnh-r-users/R-Basics/master/fake.iris.csv) into a folder in your "RCourse" folder called "datasets". Load it into R and store it as an object called `fake.iris` for later recall.
 
 # Data frame behavior
 

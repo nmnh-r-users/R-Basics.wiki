@@ -1,8 +1,8 @@
-* [Logical operators](https://github.com/nmnh-r-users/R-Basics/wiki/Conditionals-and-logical-operators/_edit#logical-operators)
-* [if...](https://github.com/nmnh-r-users/R-Basics/wiki/Conditionals-and-logical-operators/_edit#if)
-* [... else](https://github.com/nmnh-r-users/R-Basics/wiki/Conditionals-and-logical-operators/_edit#-else)
-* [if... else if...](https://github.com/nmnh-r-users/R-Basics/wiki/Conditionals-and-logical-operators/_edit#if-else-if)
-* [! (exclamation point)](https://github.com/nmnh-r-users/R-Basics/wiki/Conditionals-and-logical-operators/_edit#-exclamation-point)
+* [Logical operators](https://github.com/nmnh-r-users/R-Basics/wiki/Conditionals-and-logical-operators#logical-operators)
+* [if...](https://github.com/nmnh-r-users/R-Basics/wiki/Conditionals-and-logical-operators#if)
+* [... else](https://github.com/nmnh-r-users/R-Basics/wiki/Conditionals-and-logical-operators#-else)
+* [if... else if...](https://github.com/nmnh-r-users/R-Basics/wiki/Conditionals-and-logical-operators#if-else-if)
+* [! (exclamation point)](https://github.com/nmnh-r-users/R-Basics/wiki/Conditionals-and-logical-operators#-exclamation-point)
 * [Scripting best practices](https://github.com/nmnh-r-users/R-Basics/wiki/Conditionals-and-logical-operators/_edit#scripting-best-practices)
 
 # Logical operators

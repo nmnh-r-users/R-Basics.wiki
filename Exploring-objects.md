@@ -15,13 +15,13 @@ By simply running the function on the object, you can see what names are already
 ```R
 rownames(iris)
 names(iris)
+dimnames(iris)
 ```
 
-Exercise:
-What is the 4th row name?
-Add more description, such as ".mm", to the ends of the first four columns.
-
 ## Assigning names
+
+Notice the output of the above mentioned family of functions outputs a *vector* of names for each dimension.
+
 
 
 # `str()`

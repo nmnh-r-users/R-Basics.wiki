@@ -233,6 +233,9 @@ ten[6]
 
 # try: return both the 8th and 9th values stored in the vector "ten"
 ```
+Exercise:
+What class is ten? 
+Add 1.2 to the end of the vector "ten". What class is it now?
 
 ### `[ , ]`, `[ , , ]` and beyond
 

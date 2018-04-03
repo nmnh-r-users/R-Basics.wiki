@@ -1,6 +1,26 @@
-Indexing - [ ], [ , ], [ , , ], [[ ]]
+# Indexing
 
+[ ], [ , ], [ , , ], [[ ]]
 
+If you 
+
+Range of values
+
+All values
+
+# Column names
+
+The nice thing about data frames is that each column (which, remember, is a vector!) has a name.  You can isolate the column just by the name using 
+
+So
+
+```R
+mtcars[, 2]
+```
+is the same as
+```R
+mtcars$cyl
+```
 
 ## subset()
 

@@ -13,16 +13,18 @@ Several functions exist that allow you to (1) view the names associated with the
 By simply running the function on the object, you can see what names are already assigned to it.
 
 ```R
-rownames(iris)
-names(iris)
-dimnames(iris)
+rownames(iris.sample)
+names(iris.sample)
+dimnames(iris.sample)
 ```
 
 ## Assigning names
 
-Notice the output of the above mentioned family of functions outputs a *vector* of names for each dimension.
+Notice the output of the above mentioned family of functions outputs a *vector* of names for each dimension.  We can reverse this and assign the names using a vector!
 
-
+```R
+names(iris.sample)
+```
 
 # `str()`
 

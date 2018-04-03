@@ -1,5 +1,5 @@
-* [Advanced indexing](https://github.com/nmnh-r-users/R-Basics/wiki/Data-frame-navigation-and-manipulation/_edit#advanced-indexing)
-* [Column names](https://github.com/nmnh-r-users/R-Basics/wiki/Data-frame-navigation-and-manipulation/_edit#column-names)
+* [Advanced indexing](https://github.com/nmnh-r-users/R-Basics/wiki/Data-frame-navigation-and-manipulation#advanced-indexing)
+* [Column names](https://github.com/nmnh-r-users/R-Basics/wiki/Data-frame-navigation-and-manipulation#column-names)
 
 # Advanced indexing
 

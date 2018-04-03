@@ -63,7 +63,7 @@ Let's save this last one as an object called `hey.you`, so we can call it up eas
 
 # Altering data frames
 
-### `data.frame()`
+## `data.frame()`
 
 As you've just seen, we can use the function `data.frame()` to build new data frames.  Before, we had done this by "data-framing" three vectors together.  You can also `data.frame()` data frames together.
 
@@ -73,7 +73,7 @@ As you've just seen, we can use the function `data.frame()` to build new data fr
 # what's up with those column names?
 ```
 
-### `cbind()` and `rbind()`
+## `cbind()` and `rbind()`
 
 `cbind()` and `rbind()` are two functions that let you easily bind two data frames or vectors together to create new columns (`cbind()`) or new rows (`rbind()`).
 

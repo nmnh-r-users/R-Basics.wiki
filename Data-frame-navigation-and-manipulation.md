@@ -4,7 +4,16 @@ Remember we used brackets to find information previously, with the number of bra
 
 Leaving information in the brackets empty returns all matches.  So, defining just the row number but not the column number, like in `df[3, ]`, returns only row three but all the columns.
 
-Range of values
+You can also return a range in some dimension, like rows 15 to 22.
+
+```R
+# return rows 15 through 22 of mtcars
+mtcars[15:22, ]
+
+# return the 5th and 9th columns of mtcars
+mtcars[, c(5,9)]
+```
+
 
 Similarly, you can recall multiple lines
 

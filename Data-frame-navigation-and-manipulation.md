@@ -10,7 +10,7 @@ All values
 
 # Column names
 
-The nice thing about data frames is that each column (which, remember, is a vector!) has a name.  You can isolate the column just by the name using 
+The nice thing about data frames is that each column (which, remember, is a vector!) has a name.  You can isolate the column just by the name using the dollar sign (`$`).
 
 So
 

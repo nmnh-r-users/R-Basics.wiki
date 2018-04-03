@@ -78,4 +78,4 @@ mtcars$cyl
 # aka the column called cyl of the mtcars dataset
 ```
 
-The latter means, however, that if you rearrange your columns or delete certain columns, you will always recover the number of cylinders.
+The latter means, however, that if you rearrange your columns or delete certain columns, you will always recover the number of cylinders.  In other words, it's way more flexible to changes you make in your code minutes, hours, months down the line that may rearrange your data structure.

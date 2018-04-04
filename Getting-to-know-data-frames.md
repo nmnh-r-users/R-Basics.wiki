@@ -78,8 +78,8 @@ As you've just seen, we can use the function `data.frame()` to build new data fr
 `cbind()` and `rbind()` are two functions that let you easily bind two data frames or vectors together to create new columns (`cbind()`) or new rows (`rbind()`).
 
 ```R
-cbind(iris, "hey")
-rbind(iris, "hey")
+> cbind(iris, "hey")
+> rbind(iris, "hey")
 
 # note the warning when you try the rbind() line.  what's the problem?
 ```

@@ -11,7 +11,7 @@ MyFunction <- function(name = "Joe Shmoe"){
 }
 ```
 
-So now `MyFunction()` runs just like any other function already built in.
+So now `MyFunction()` runs just like any other function already built in.  Notice we had set a default value for the argument called "name".
 
 ```R
 MyFunction()

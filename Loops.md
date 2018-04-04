@@ -73,7 +73,8 @@ Similarly, ‘while’ is useful for evaluating specific parts of your data. As 
 > }
 ```
 > Discuss: how would you create a while loop that goes on forever?
-> Make one that repeats "hippo". How do you get out of it?
+> 
+> Exercise: Make one that repeats "hippo". How do you get out of it?
 
 Nested loops: allow you to go cell by cell (rows: i; columns: j)
 ```R

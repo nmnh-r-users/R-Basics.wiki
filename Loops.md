@@ -21,7 +21,7 @@ We can streamline this code – and modify it for later use – using a ‘for l
 ```
 To modify for later use:
 ```R
-> x <- c(2:4) #What happens when you change x?
+> x <- c(2:4) #x is the 'counter'. What happens when you change x?
 > for(i in 1:length(x)){ 
 >   print(paste(“I have lived in DC for”, x[i], “years")) 
 > }

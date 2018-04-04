@@ -3,34 +3,34 @@ Loops are useful for sequential, repetitive code. Loops are also useful when cal
 ## For
 Let’s say you want to repeat some sequence, such as:
 ```R
-print(paste(“I have lived in DC for”, 2, “years”))
-print(paste(“I have lived in DC for”, 3, “years”))
-print(paste(“I have lived in DC for”, 4, “years”))
+> print(paste(“I have lived in DC for”, 2, “years”))
+> print(paste(“I have lived in DC for”, 3, “years”))
+> print(paste(“I have lived in DC for”, 4, “years”))
 ```
 We can streamline this code – and modify it for later use – using a ‘for loop’
 ```R
 #Syntax: 
-for (val in sequence)
-{
-statement
-}
+> for (val in sequence)
+> {
+> statement
+> }
 
-for(time in 2:4){
-  print(paste(“I have lived in DC for”, time, “years))
-}
+> for(time in 2:4){
+>   print(paste(“I have lived in DC for”, time, “years))
+> }
 ```
 To modify for later use:
 ```R
-x <- c(2:4) #What happens when you change x?
-for(i in 1:length(x)){ 
-  print(paste(“I have lived in DC for”, x[i], “years)) 
-}
+> x <- c(2:4) #What happens when you change x?
+> for(i in 1:length(x)){ 
+>   print(paste(“I have lived in DC for”, x[i], “years)) 
+> }
 ```
 or
 ```R
-x <- c(2:4) #What happens when you change x?
-for(time in x){
-  print(paste(“I have lived in DC for”, time, “years)) 
+> x <- c(2:4) #What happens when you change x?
+> for(time in x){
+>   print(paste(“I have lived in DC for”, time, “years)) 
 }
 ```
 > ### Practical example
@@ -51,21 +51,21 @@ for(time in x){
 'next' is useful if you want to omit certain data, like NAs or rainy days, to inspect/visualize data, subset data, or control flow. 
 ```R
 #e.g., you only want results for species with more than one observation
-for (i in 1:length(data)) {
-  if (sum(occ[i,]) == 1){
-    next  #ends reading the loop & goes to the next [i] in the sequence
-  }
-  print(sum(occ[i,]))
-}
+> for (i in 1:length(data)) {
+>   if (sum(occ[i,]) == 1){
+>     next  #ends reading the loop & goes to the next [i] in the sequence
+>   }
+>   print(sum(occ[i,]))
+> }
 ```
 ## While
 Similarly, ‘while’ is useful for evaluating specific parts of your data. As long as the condition is fulfilled, the loop continues. ALWAYS WRITE A WAY TO END THE WHILE LOOP. OR ELSE. IT. GOES. ON. FOREVER.
 ```R
-i = 2 #initial value
-while(i < 1000) {
-  print(i)
-i = i^2 #squares i each iteration
-}
+> i = 2 #initial value
+> while(i < 1000) {
+>   print(i)
+> i = i^2 #squares i each iteration
+> }
 ```
 > Discuss: how would you create a while loop that goes on forever? 
 > Make one that repeats "hippo". How do you get out of it?
@@ -73,14 +73,14 @@ i = i^2 #squares i each iteration
 Nested loops: allow you to go cell by cell (rows: i; columns: j)
 ```R
 #call a cell from your dataframe, e.g., occ[i,j]
-occ[1,2]
+> occ[1,2]
 >> 0
  
-for(i in 1:length(occ)){
-  print(sum(occ[i,]))
-  for(j in 1:length(species)){
-    print(data[i,j])
-  }
-}	
+> for(i in 1:length(occ)){
+>   print(sum(occ[i,]))
+>   for(j in 1:length(species)){
+>     print(data[i,j])
+>   }
+> }	
 ```
 > What is the output?  Discuss.

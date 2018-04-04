@@ -54,6 +54,16 @@ There are a number of different ways to do this.
 
 ### T or F
 
+### Which
+Exercise: what does the which function do?
+
+```R
+#Find the location of the petals with width of 2.0.
+#Which species are these?
+
+#Find the maximum and minimum petal widths.
+```
+
 ### subset()
 
 

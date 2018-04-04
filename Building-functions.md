@@ -1,6 +1,23 @@
 ## Building a function
 
-Refer back to Day 2 * [conditionals and logical operators](https://github.com/nmnh-r-users/R-Basics/wiki/Conditionals-and-logical-operators#practice)
+So far, we've been using functions that are built in to either R or the packages we've loaded.  However, you can write your own functions to make code way easier to run.
+
+There is a function called `function()` that let's you do this.  You give the function a name by assigning it to a variable.
+
+```R
+MyFunction <- function(name = "Joe Shmoe"){
+  print(name)
+  print("That's my name.")
+}
+```
+
+So now `MyFunction()` runs just like any other function already built in.
+
+```R
+MyFunction()
+
+MyFunction("Mary")
+```
 
 Naming a function: NameName
  

@@ -36,13 +36,13 @@ or
 > ### Practical example
 > ```R
 > #dataframe with species and occurrences
-> species <- letters[1:4]
-> local.1 <- rep(1, 4)
-> local.2 <- c(0,0,1,0)
-> local.3 <- c(0,0,1,1)
-> local.4 <- c(0,1,1,0)
-> occ <- data.frame(local.1, local.2, local.3, local.4)
-> rownames(occ) <- species
+> > species <- letters[1:4]
+> > local.1 <- rep(1, 4)
+> > local.2 <- c(0,0,1,0)
+> > local.3 <- c(0,0,1,1)
+> > local.4 <- c(0,1,1,0)
+> > occ <- data.frame(local.1, local.2, local.3, local.4)
+> > rownames(occ) <- species
 > 
 > #How would you get the sum of the first row of occurrences? 
 > #How would you make this into a loop for all rows?

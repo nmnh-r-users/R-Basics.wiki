@@ -92,6 +92,8 @@ There are a number of different ways to cut it down in size based off of a set o
 
 We talked [earlier](https://github.com/nmnh-r-users/R-Basics/wiki/Data-frame-navigation-and-manipulation#advanced-indexing) about giving ranges of numbers.  You can use the function `which()` to come up with a series of numbers corresponding to the positions of `TRUE`s when a conditional statement in the parentheses is evaluated.
 
+While some other methods may seem more straightforward, having indices of `TRUE`s lets you further pick and choose which ones you want to keep by applying more criteria (see the exercise problem).
+
 ```R
 ten <- c(5, 1, 81, 9, 46, 17, 2, 5, 43, 23)
 

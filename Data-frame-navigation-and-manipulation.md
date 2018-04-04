@@ -124,6 +124,11 @@ Remember, `TRUE` and `FALSE` can essentially be used to turn on and off certain 
 
 The function `subset()` can be used directly to subset a data frame using logical statements and/or to select columns to keep.
 
+```R
+# notice you don't need to repeat the data frame name when you call up a column here
+versicolor <- subset(iris, Species == "versicolor")
+```
+
 > ### Exercise
 > 
 > Subset the data frame `iris` down to only those rows where the Sepal.Length is greater than 7 and Sepal.Width is less than or equal to 3.

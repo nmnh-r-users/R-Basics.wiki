@@ -84,19 +84,27 @@ stuff.named$dat$cyl
 
 # Subsetting
 
-Subset lets you define portions
+More often than not, you'll load in a dataset that is much larger than what you want to work with.
 
-There are a number of different ways to do this.  We talked [earlier](https://github.com/nmnh-r-users/R-Basics/wiki/Data-frame-navigation-and-manipulation#advanced-indexing) about giving ranges of numbers.
+There are a number of different ways to cut it down in size based off of a set of criteria you define.
 
 ### `which()`
-Exercise: what does the which function do?
+
+We talked [earlier](https://github.com/nmnh-r-users/R-Basics/wiki/Data-frame-navigation-and-manipulation#advanced-indexing) about giving ranges of numbers.  You can use the function `which()` to come up with a series of numbers corresponding to the positions of `TRUE`s when a conditional statement in the parentheses is evaluated.
 
 ```R
-#Find the location of the petals with width of 2.0.
-#Which species are these?
+ten <- c(5, 1, 81, 9, 46, 17, 2, 5, 43, 23)
 
-#Find the maximum and minimum petal widths.
+#return the positions that match
+which(ten < 10)
+
+# return what those values are
+ten[which(ten < 10)]
 ```
+
+> ### Exercise
+> 
+> Subset `iris` down to the first 3 rows that have Sepal.Length greater than 7.  Yeah, there's a couple of steps here.  Give it a shot.  Talk to your neighbor.
 
 ### `T` or `F`
 

@@ -1,4 +1,4 @@
-#Day 1 or 2 exercises
+# Day 1 or 2 exercises
 ```R
 #this file is for day 1
 
@@ -200,7 +200,7 @@ if(sum(iris[, 1] > 7) >= 1){
 sum(iris[, 1] > 7) >= 1
 sum(iris[, 1] > 7)
 ```
-#Day 1 or 2 Practice problems
+# Day 1 or 2 practice problems
 ```R
 #set working directory
 #import dataset

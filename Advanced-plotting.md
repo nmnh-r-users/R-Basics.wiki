@@ -108,25 +108,25 @@ Placement and order are key.  I mentioned earlier that arguments in the initial 
 > plot1 <- ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width)) +
 >   geom_point() +
 >   geom_smooth(method = lm)
+> 
+> ###
+> 
+> plot2 <- ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width)) +
+>   geom_point(aes(colour = Species)) +
+>   geom_smooth(method = lm)
+> 
+> ###
+> 
+> plot3 <- ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width, colour = Species)) +
+>   geom_point() +
+>   geom_smooth(method = lm)
+> 
+> ###
+> 
+> plot4 <- ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width, colour = Species)) +
+>   geom_point(colour = "peachpuff3") +
+>   geom_smooth(method = lm)
 > ```
-###
-```R
-plot2 <- ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width)) +
-  geom_point(aes(colour = Species)) +
-  geom_smooth(method = lm)
-
-###
-
-plot3 <- ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width, colour = Species)) +
-  geom_point() +
-  geom_smooth(method = lm)
-
-###
-
-plot4 <- ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width, colour = Species)) +
-  geom_point(colour = "peachpuff3") +
-  geom_smooth(method = lm)
-```
 
 ## Facets (`facet_wrap()` and `facet_grid()`)
 

@@ -18,8 +18,6 @@ MyFunction()
 
 MyFunction("Mary")
 ```
-
-Naming a function: NameName
  
 Structure of a function:
 ```R

@@ -6,8 +6,11 @@ Every dimension in a data structure can have assigned names.  For a data frame, 
 
 You can assign names from the get-go when you create an object.
 
-data.frame
+```R
+data.frame(first = c("Amy", "Brian", "Chris"), last = c("Douglas", "Evans", "Farmer"), age = c(22, 29, 23))
 
+c(Amy = 22, Brian = 29, Chris = 23)
+```
 
 
 

@@ -1,5 +1,7 @@
 * [Advanced indexing](https://github.com/nmnh-r-users/R-Basics/wiki/Data-frame-navigation-and-manipulation#advanced-indexing)
 * [Advanced names](https://github.com/nmnh-r-users/R-Basics/wiki/Data-frame-navigation-and-manipulation#advanced-names)
+* [Subsetting](https://github.com/nmnh-r-users/R-Basics/wiki/Data-frame-navigation-and-manipulation#subsetting)
+* [Merging](https://github.com/nmnh-r-users/R-Basics/wiki/Data-frame-navigation-and-manipulation#merging)
 
 # Advanced indexing
 

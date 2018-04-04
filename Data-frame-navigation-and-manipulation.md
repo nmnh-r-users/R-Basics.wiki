@@ -65,11 +65,15 @@ mtcars[, c("cyl", "wt")]
 # why do we need to concatenate them?
 ```
 
+The ability to use the `$` does not apply just to column names - it applies to anything that has names, no matter how deeply nested.
+
+stuff$mtcars
+
 > ### Exercise
 > 
 > Let's go back to the output we saved from the linear regression of two variables in `iris`.  We called the output `model.iris`.
 > 
-> Extract the coefficients of the fitted model and save them as a variable called `model.iris.coeff`.
+> Extract the residuals of the fitted model and save them as a variable called `model.iris.resid`.
 
 
 # Subsetting

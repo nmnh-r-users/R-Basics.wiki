@@ -4,7 +4,7 @@ We've talked about [indexing](https://github.com/nmnh-r-users/R-Basics/wiki/Vari
 
 Every dimension in a data structure can have assigned names.  For a data frame, the columns usually have informative names (e.g., site) while the rows may have names (e.g., species) or simply numbers indicating the row number.
 
-You can assign names from the get-go when you create an object.
+You can assign names from the get-go using equals signs when you create an object.  It looks a little bit like an argument (and in a way it is) but you can have as many as you want.
 
 ```R
 # example in one dimension (vector)
@@ -15,6 +15,16 @@ people <- data.frame(first = c("Amy", "Brian", "Chris"),
                      last = c("Douglas", "Evans", "Farmer"),
                      age = c(22, 29, 23))
 ```
+
+> ### Exercise
+> 
+> Let's say I use the vector `ages`, which has a bunch of named elements, as my last column.  What differences do you see between this data frame and the one we defined earlier (`people`)?
+> 
+> ```R
+> data.frame(first = c("Amy", "Brian", "Chris"),
+>            last = c("Douglas", "Evans", "Farmer"),
+>            ages)
+> ```
 
 There are a number of functions that can be used to both (1) view the names associated with the dimensions of your data structure and (2) rename parts of your data frame:
 

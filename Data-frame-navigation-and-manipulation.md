@@ -68,7 +68,10 @@ mtcars[, c("cyl", "wt")]
 The ability to use the `$` does not apply just to column names - it applies to anything that has names, no matter how deeply nested.
 
 ```R
-# use the list we made in the previous page
+# using the list we made in the previous page
+
+stuff.named$dat
+
 stuff.named$dat$cyl
 ```
 

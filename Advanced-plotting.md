@@ -4,11 +4,11 @@ The syntax for ggplot2 is different than what we've encountered before.  Think o
 
 Check out [Cookbook for R](http://www.cookbook-r.com/Graphs/) for worked examples and explanations of how to make minor modifications to plots.
 
-## Load the ggplot2 package
+# Load the ggplot2 package
 
 Remember how?
 
-## Initialize a plot (`ggplot()`)
+# Initialize a plot (`ggplot()`)
 
 First, initialize a new plot with the function `ggplot()`.  Often, this function is used to define shared defaults for all the other layers - for example, what dataset to reference or what should be used as your x and y coordinates.  We will get to this in the next step.
 
@@ -29,7 +29,7 @@ g
 class(g)
 ```
 
-## Aesthetic mappings (`aes()`)
+# Aesthetic mappings (`aes()`)
 
 The function `aes()` defines the link between data and visuals, controlling data-dependent aspects of the plot.  Think things like:
 * x and y axis scales (should x go from -2 to 10 or from 0 to 500?)
@@ -44,7 +44,7 @@ ggplot(data = iris)
 ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width))
 ```
 
-## Adding components
+# Adding components
 
 It is impossible to fully outline the purpose of `aes()` without first getting the hang of how one builds up components of a plot layer by layer.
 
@@ -93,7 +93,7 @@ ggplot(data = iris) +
   geom_point(aes(x = Sepal.Length, y = Sepal.Width), color = "magenta")
 ```
 
-## Defaults and overrides
+# Defaults and overrides
 
 Placement and order are key.  I mentioned earlier that arguments in the initial function `ggplot()` are used, if applicable, as default for all other layers in the plot.
 
@@ -129,7 +129,7 @@ Placement and order are key.  I mentioned earlier that arguments in the initial 
 > ```
 
 
-## Facets (`facet_wrap()` and `facet_grid()`)
+# Facets (`facet_wrap()` and `facet_grid()`)
 
 If you need more convincing that ggplot2 is a powerful graphics tool and that you should use it, here it is.  Facets (facet wrap and facet grid) allow for easy organizing of plots.
 
@@ -167,7 +167,7 @@ ggplot(data = CO2, aes(x = conc, y = uptake)) +
   facet_grid(Treatment ~ Type)
 ```
 
-## Changing cosmetic details
+# Changing cosmetic details
 
 Every aspect of the plot you see can be turned on or off and adjusted.  We'll cover just a few major modification you can make.
 
@@ -214,11 +214,11 @@ plot3 +
 
 
 
-## More
+# More
 
 You can plot multiple datasets on the same plot by defining the "data = " argument for each layer that does not match the default.
 
-## Guides
+# Guides
 
 [Cookbook for R's ggplot2 resource](http://www.cookbook-r.com/Graphs/)
 

@@ -90,6 +90,11 @@ Exercise: what does the which function do?
 
 ### subset()
 
+The function `subset()` can be used directly to subset a data frame using logical statements and/or to select columns to keep.
+
+> ### Exercise
+> 
+> Subset the data frame `iris` down to only those rows where the Sepal.Length is greater than 7 and Sepal.Width is less than or equal to 3.
 
 # Merging
 

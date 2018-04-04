@@ -5,7 +5,7 @@
 
 # Advanced indexing
 
-Remember we used brackets to find information previously, with the number of brackets and commas reflecting the data structure, e.g. [ ], [ , ], [ , , ], [[ ]].
+Remember we used brackets to find information previously, with the number of brackets and commas reflecting the data structure, e.g. `[ ]`, `[ , ]`, `[ , , ]`, `[[ ]]`.
 
 ### Ranges
 

@@ -44,12 +44,8 @@ local.4 <- c(0,1,1,0)
 occ <- data.frame(local.1, local.2, local.3, local.4)
 rownames(occ) <- species
  
-a.occ <- sum(occ[1,])
-b.occ <- sum(occ[2,])
-c.occ <- sum(occ[3,])
-d.occ <- sum(occ[4,])
- 
-#How would you make this into a loop?
+#How would you get the sum of the first row of occurrences? 
+#How would you make this into a loop for all rows?
 ```
 ### Next
 'next' is useful if you want to omit certain data, like NAs or rainy days, to inspect/visualize data, subset data, or control flow. 

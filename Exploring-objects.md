@@ -18,7 +18,7 @@ people <- data.frame(first = c("Amy", "Brian", "Chris"),
 
 > ### Exercise
 > 
-> Let's say I use the vector `ages`, which has a bunch of named elements, as my last column.  What differences do you see between this data frame and the one we defined earlier (`people`)?
+> Let's say I use the vector `ages`, which has a bunch of named elements, as the last column in my data frame.  What differences do you see between this data frame and the one we defined earlier (`people`)?
 > 
 > ```R
 > data.frame(first = c("Amy", "Brian", "Chris"),
@@ -109,11 +109,11 @@ str(stuff.named)
 ```R
 head(iris)
 
-# what is the default number of rows returns to you?
+# what is the default number of rows that head() returns to you?
 ```
 
 > ### Exercise
-> 1. What are the first 10 and last 10 rows of the dataset `mtcars`?
+> 1. Return in the console the first 10 and last 10 rows of the dataset `mtcars`.
 > 2. What happens when you try to use `head()` and `tail()` on the list `stuff.named`?
 
 

@@ -42,7 +42,7 @@ mtcars[, -c(5, 9)]
 
 # Advanced names
 
-The nice thing about having (informative) names is that you can actually refer to something by its name.  For example, if the columns of a data frame (which, remember, are vectors!) have name, you can isolate any column by using the dollar sign (`$`) followed by the column name.
+The nice thing about having (informative) names is that you can actually refer to something by its name.  For example, if the columns of a data frame (which, remember, are vectors!) have names, you can isolate any column by using the dollar sign (`$`) followed by the column name.
 
 So
 

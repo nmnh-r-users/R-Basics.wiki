@@ -100,6 +100,11 @@ Exercise: what does the which function do?
 
 ### `T` or `F`
 
+Remember, `TRUE` and `FALSE` essentially turn on and off certain
+
+> ### Exercise
+> 
+> How do I subset `iris` to only rows representing Species that are not "versicolor"?
 
 ### `subset()`
 

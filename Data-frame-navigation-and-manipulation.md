@@ -98,7 +98,7 @@ ten <- c(5, 1, 81, 9, 46, 17, 2, 5, 43, 23)
 #return the positions that match
 which(ten < 10)
 
-# return what those values are
+# return what those values are by using those positions as indices
 ten[which(ten < 10)]
 ```
 

@@ -88,9 +88,7 @@ Subset lets you define portions
 
 There are a number of different ways to do this.  We talked [earlier](https://github.com/nmnh-r-users/R-Basics/wiki/Data-frame-navigation-and-manipulation#advanced-indexing) about giving ranges of numbers.
 
-### T or F
-
-### Which
+### `which()`
 Exercise: what does the which function do?
 
 ```R
@@ -100,7 +98,10 @@ Exercise: what does the which function do?
 #Find the maximum and minimum petal widths.
 ```
 
-### subset()
+### `T` or `F`
+
+
+### `subset()`
 
 The function `subset()` can be used directly to subset a data frame using logical statements and/or to select columns to keep.
 

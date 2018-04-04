@@ -6,6 +6,7 @@ Day 1 or 2
 * [Functions and packages](https://github.com/nmnh-r-users/R-Basics/wiki/Functions-and-packages)
 * [Conditionals and logical operators](https://github.com/nmnh-r-users/R-Basics/wiki/Conditionals-and-logical-operators)
 * [Practice](https://github.com/nmnh-r-users/R-Basics/wiki/Day-1-or-2-Practice)
+* [Recap](https://github.com/nmnh-r-users/R-Basics/wiki/Day-1-or-2-recap)
 
 Day 3
 * [Getting to know data frames](https://github.com/nmnh-r-users/R-Basics/wiki/Getting-to-know-data-frames)

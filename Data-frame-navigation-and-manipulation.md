@@ -27,14 +27,12 @@ You can use negatives to define an index or a series of indices you want to excl
 # return all but rows 15 through 22 of mtcars and all columns
 mtcars[-(15:22), ]
 
-# what happens if we try to run:
+# what happens if we try to run it without parentheses?
 mtcars[-15:22, ]
 
 # return all rows and all columns of mtcars except the 5th and 9th columns
 mtcars[, -c(5, 9)]
 ```
-
-
 
 # Advanced names
 

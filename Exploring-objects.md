@@ -64,6 +64,16 @@ hey.you
 names(hey.you)
 ```
 
+> ### Exercise
+> 
+> Assign names to the elements in the list `stuff` to "numbers", "word", and "dat" using two methods:
+> 1. Building it with those names (modifying the following line of code)
+> 2. Assigning names after you've made the list (adding a second line of code)
+> 
+> ```R
+> stuff <- list(c(66:101), "second", mtcars)
+> ```
+
 # Displaying an object's structure
 
 Objects, especially outputs from functions that perform a number of tasks, can be complex - they can be incredibly large and/or contain nested lists and/or consist of multiple dimensions.
@@ -75,20 +85,8 @@ The function `str()` is great for exploring the structure and dimensions of your
 Let's go back to our list called `stuff`:
 
 ``` R
-stuff <- list(c(66:101), "second", mtcars)
-
 # try this:
 str(stuff)
-```
-
-Now, let's create a new version of `stuff` called `stuff.named` that includes names for each component.
-
-``` R
-# give names to each list object using the equals sign
-stuff.named <- list(numbers = c(66:101), word = "second", dat = mtcars)
-
-# try this:
-str(stuff.named)
 ```
 
 > ### Exercise

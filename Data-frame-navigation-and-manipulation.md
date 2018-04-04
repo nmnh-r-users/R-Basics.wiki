@@ -76,7 +76,7 @@ mtcars[, c("cyl", "wt")]
 
 Subset lets you define portions
 
-There are a number of different ways to do this.
+There are a number of different ways to do this.  We talked [earlier](https://github.com/nmnh-r-users/R-Basics/wiki/Data-frame-navigation-and-manipulation#advanced-indexing) about giving ranges of numbers.
 
 ### T or F
 

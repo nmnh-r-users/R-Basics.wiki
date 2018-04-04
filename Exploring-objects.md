@@ -26,7 +26,7 @@ people <- data.frame(first = c("Amy", "Brian", "Chris"),
 >            ages)
 > ```
 
-There are a number of functions that can be used to both (1) view the names associated with the dimensions of your data structure and (2) rename parts of your data frame:
+There are a number of functions that can be used to both (1) view the names associated with the dimensions of your data structure and (2) rename those names:
 
 * `names()`
 * `rownames()`
@@ -49,9 +49,11 @@ iris.names
 
 ## Assigning names
 
-Notice the output of the above mentioned family of functions outputs a *vector* of names for each dimension.  We can reverse this by replacing that function's value with another vector!
+Notice the output of the above mentioned family of functions outputs a *vector* of names for each dimension.  We can change these names by reversing it - replacing that function's value with another vector!
 
 ```R
+# we made the data frame hey.you on the previous page
+
 names(hey.you)
 # should return a vector:
 # [1] "X1.26"   "letters" "words" 

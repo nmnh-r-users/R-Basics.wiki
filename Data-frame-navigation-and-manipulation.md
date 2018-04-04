@@ -5,6 +5,8 @@
 
 Remember we used brackets to find information previously, with the number of brackets and commas reflecting the data structure, e.g. [ ], [ , ], [ , , ], [[ ]].
 
+### Ranges
+
 Leaving information in the brackets empty returns all matches.  For example, defining just the row number but not the column number, like in `df[3, ]`, returns only the selected row (third row) but all the columns.
 
 You can also return a range in some dimension, like rows 15 to 22.
@@ -19,6 +21,8 @@ mtcars[, c(5, 9)]
 
 
 Similarly, you can recall multiple lines
+
+### Negatives
 
 
 # Advanced names

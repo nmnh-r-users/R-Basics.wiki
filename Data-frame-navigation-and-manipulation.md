@@ -1,58 +1,6 @@
 * [Advanced indexing](https://github.com/nmnh-r-users/R-Basics/wiki/Data-frame-navigation-and-manipulation#advanced-indexing)
 * [Advanced names](https://github.com/nmnh-r-users/R-Basics/wiki/Data-frame-navigation-and-manipulation#advanced-names)
 
-# Names
-
-Every dimension in a data structure can have assigned names.  For a data frame, the columns usually have informative names (e.g., site) while the rows may have names (e.g., species) or simply numbers indicating the row number.
-
-You can assign names from the get-go when you create an object.
-
-```R
-# example in one dimension (vector)
-ages <- c(Amy = 22, Brian = 29, Chris = 23)
-
-# example in two dimensions (data frame)
-people <- data.frame(first = c("Amy", "Brian", "Chris"),
-                     last = c("Douglas", "Evans", "Farmer"),
-                     age = c(22, 29, 23))
-```
-
-There are a number of functions that can be used to both (1) view the names associated with the dimensions of your data structure and (2) rename parts of your data frame:
-
-* `names()`
-* `rownames()`
-* `colnames()`
-* `dimnames()`
-* and there are probably more...
-
-## Viewing names
-
-By simply running the function on the object, you can see what names are already assigned to it.
-
-```R
-rownames(iris)
-names(iris)
-dimnames(iris)
-
-iris.names <- names(iris)
-iris.names
-```
-
-## Assigning names
-
-Notice the output of the above mentioned family of functions outputs a *vector* of names for each dimension.  We can reverse this by replacing that function's value with another vector!
-
-```R
-names(hey.you)
-# should return a vector:
-# [1] "X1.26"   "letters" "words" 
-
-names(hey.you) <- c("numbers", "alphabet", "words")
-
-hey.you
-names(hey.you)
-```
-
 # Advanced indexing
 
 Remember we used brackets to find information previously, with the number of brackets and commas reflecting the data structure, e.g. [ ], [ , ], [ , , ], [[ ]].

@@ -111,15 +111,20 @@ ten[which(ten < 10)]
 
 ### `T` or `F`
 
-Remember, `TRUE` and `FALSE` can essentially be used to turn on and off certain rows or columns.  If you supply a vector of
+Remember, `TRUE` and `FALSE` can essentially be used to turn on and off certain rows or columns.  If you supply a vector of instead of specific row or column numbers, it will return only those designated as `TRUE`.
 
 ```R
+# returns a vector of logicals
+mtcars$carb == 4
+
+# use that vector to turn on and off rows
+mtcars[mtcars$carb == 4, ]
 
 ```
 
 > ### Exercise
 > 
-> Subset `iris` to only rows representing Species that are not "versicolor".
+> Subset `iris` to only rows representing Species that are NOT "versicolor".
 
 ### `subset()`
 

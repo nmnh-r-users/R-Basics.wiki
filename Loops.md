@@ -1,5 +1,10 @@
 Loops are useful for sequential, repetitive code. Loops are also useful when calling other datasets when performing functions. They are also are easier to troubleshoot and build up (e.g., can modify the 'counter').
- 
+
+Types of Loops:
+*[For](https://github.com/nmnh-r-users/R-Basics/wiki/Loops#for)
+*[Next](https://github.com/nmnh-r-users/R-Basics/wiki/Loops#next)
+*[While](https://github.com/nmnh-r-users/R-Basics/wiki/Loops#while)
+
 ## For
 Let’s say you want to repeat some sequence, such as:
 ```R

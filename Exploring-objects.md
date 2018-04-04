@@ -18,7 +18,7 @@ data.frame(first = c("Amy", "Brian", "Chris"),
 
 
 
-Several functions exist that allow you to both (1) view the names associated with the dimensions of your data structure and (2) rename parts of your data frame.
+There are a number of functions that can be used to both (1) view the names associated with the dimensions of your data structure and (2) rename parts of your data frame:
 
 `names()`, `rownames()`, `colnames()`, `dimnames()`, and there are probably more...
 

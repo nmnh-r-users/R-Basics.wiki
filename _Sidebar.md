@@ -13,6 +13,7 @@ Day 3
 * [Exploring objects](https://github.com/nmnh-r-users/R-Basics/wiki/Exploring-objects)
 * [Data frame navigation and manipulation](https://github.com/nmnh-r-users/R-Basics/wiki/Data-frame-navigation-and-manipulation)
 * [Practice](https://github.com/nmnh-r-users/R-Basics/wiki/Day-3-Practice)
+* [Recap](https://github.com/nmnh-r-users/R-Basics/wiki/Day-3-Recap)
 
 Day 4
 * [Loops](https://github.com/nmnh-r-users/R-Basics/wiki/Loops)

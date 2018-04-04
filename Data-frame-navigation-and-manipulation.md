@@ -2,6 +2,7 @@
 * [Advanced names](https://github.com/nmnh-r-users/R-Basics/wiki/Data-frame-navigation-and-manipulation#advanced-names)
 * [Subsetting](https://github.com/nmnh-r-users/R-Basics/wiki/Data-frame-navigation-and-manipulation#subsetting)
 * [Merging](https://github.com/nmnh-r-users/R-Basics/wiki/Data-frame-navigation-and-manipulation#merging)
+* [Scripting best practices](https://github.com/nmnh-r-users/R-Basics/wiki/Data-frame-navigation-and-manipulation#scripting-best-practices)
 
 # Advanced indexing
 
@@ -151,7 +152,7 @@ merge(fakedat1, fakedat2, by.x = "Genus", by.y = "genus")
 > 2. Try to merge `iris` and `fake.iris`. Turn to a neighbor and discuss: what happened and why?
 
 
-# Best practices
+# Scripting best practices
 
 **The less you hard-code, the better.**
 

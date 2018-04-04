@@ -1,4 +1,9 @@
-### Basic Plot 
+* [xy Plot](https://github.com/nmnh-r-users/R-Basics/wiki/Plotting-Basics#xy-plot)
+* [Pairs](https://github.com/nmnh-r-users/R-Basics/wiki/Plotting-Basics#pairs)
+* [Histogram](https://github.com/nmnh-r-users/R-Basics/wiki/Plotting-Basics#histogram)
+* [Box Plot](https://github.com/nmnh-r-users/R-Basics/wiki/Plotting-Basics#box-plot)
+
+### xy Plot 
 The general formula is y ~ x. This is useful annotation as it is used in the lm() and anova() functions as well.
 
 ```R
@@ -19,14 +24,14 @@ The general formula is y ~ x. This is useful annotation as it is used in the lm(
 ```
 > Discuss: What is the output of this function?
 
-## Histograms
+## Histogram
 ```R
 > hist(iris$Petal.Length)
 ```
 > ### Exercise:
 > - Log transform the histogram
 
-## Box Plots
+## Box Plot
 This is where factors come in handy!
 ```R
 boxplot(Petal.Width ~ Species, data = iris)

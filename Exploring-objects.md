@@ -8,12 +8,12 @@ You can assign names from the get-go when you create an object.
 
 ```R
 # example in one dimension (vector)
-c(Amy = 22, Brian = 29, Chris = 23)
+ages <- c(Amy = 22, Brian = 29, Chris = 23)
 
 # example in two dimensions (data frame)
-data.frame(first = c("Amy", "Brian", "Chris"),
-           last = c("Douglas", "Evans", "Farmer"),
-           age = c(22, 29, 23))
+people <- data.frame(first = c("Amy", "Brian", "Chris"),
+                     last = c("Douglas", "Evans", "Farmer"),
+                     age = c(22, 29, 23))
 ```
 
 

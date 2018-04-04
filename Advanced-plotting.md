@@ -198,7 +198,15 @@ plot3 +
         plot.background = element_rect(fill = "violet"))
 ```
 
-For example, if I wanted to get rid of the axis markings
+You can also set an argument as `element_blank()` to remove it entirely.
+
+```R
+# remove tickmark text from both axis
+plot3 +
+  theme_bw() +
+  theme(axis.text = element_blank(),
+        plot.background = element_rect(fill = "violet"))
+```
 
 ### Labels
 

@@ -4,7 +4,7 @@ We've talked about [indexing](https://github.com/nmnh-r-users/R-Basics/wiki/Vari
 
 Every dimension in a data structure can have assigned names.  
 
-Several functions exist that allow you to (1) view the names associated with the dimensions of your data structure and (2) rename parts of your data frame.
+Several functions exist that allow you to both (1) view the names associated with the dimensions of your data structure and (2) rename parts of your data frame.
 
 `names()`, `rownames()`, `colnames()`, `dimnames()`, and there are probably more...
 
@@ -16,6 +16,9 @@ By simply running the function on the object, you can see what names are already
 rownames(iris)
 names(iris)
 dimnames(iris)
+
+iris.names <- names(iris)
+iris.names
 ```
 
 ## Assigning names
@@ -49,9 +52,11 @@ stuff <- list(c(66:101), "second", mtcars)
 # try this:
 str(stuff)
 ```
-Let's create a new version of `stuff` called `stuff.named` that includes names for each component.
+
+Now, let's create a new version of `stuff` called `stuff.named` that includes names for each component.
 
 ``` R
+# give names to each list object using the equals sign
 stuff.named <- list(numbers = c(66:101), word = "second", dat = mtcars)
 
 # try this:
@@ -71,10 +76,15 @@ str(stuff.named)
 > 2. Assign the output of the above line of code to a variable called `model.iris` and check out the structure of that object.
 
 
-
 # `head()` and `tail()`
 
 `head()` and `tail()` are functions that let you view the beginning and the end of your objects.  Perhaps you are unsure if a dataset loaded in properly without formatting issues or if the transformation on your data frame or on a column worked - these functions are great for making sure your data look the way you want them to look.
+
+```R
+head(iris)
+
+# what is the default number of rows returns to you?
+```
 
 > ### Exercise
 > 1. What are the first 10 and last 10 rows of the dataset `mtcars`?

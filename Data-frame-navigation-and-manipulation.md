@@ -7,7 +7,11 @@ Remember we used brackets to find information previously, with the number of bra
 
 ### Ranges
 
-Leaving information in the brackets empty returns all matches.  For example, defining just the row number but not the column number, like in `df[3, ]`, returns only the selected row (third row) but all the columns.
+Leaving information in the brackets empty returns all matches.  For example, defining just the row number of a data frame as 3 but leaving the column number blank like in
+```R
+mtcars[3, ]
+```
+returns only the third row but all the columns.
 
 You can also return a range in some dimension by indicating multiple positions.
 

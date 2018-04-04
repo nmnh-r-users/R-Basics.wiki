@@ -2,7 +2,14 @@ We've talked about [indexing](https://github.com/nmnh-r-users/R-Basics/wiki/Vari
 
 # Names
 
-Every dimension in a data structure can have assigned names.  
+Every dimension in a data structure can have assigned names.  For a data frame, the columns usually have informative names (e.g., site) while the rows may have names (e.g., species) or simply numbers indicating the row number.
+
+You can assign names from the get-go when you create an object.
+
+data.frame
+
+
+
 
 Several functions exist that allow you to both (1) view the names associated with the dimensions of your data structure and (2) rename parts of your data frame.
 
@@ -91,15 +98,10 @@ head(iris)
 > 2. What happens when you try to use `head()` and `tail()` on the list `stuff.named`?
 
 
-# View()
-View is useful for visualizing your data (for those of us not good at exploring data in the console). 
+# View
 
-##Which
-Exercise: what does the which function do?
+The function `View()` is useful for eyeballing your data.  This serves as an alternative to viewing your data in the console as outputs - however, it does not let you edit or move anything around.
 
 ```R
-#Find the location of the petals with width of 2.0.
-#Which species are these?
-
-#Find the maximum and minimum petal widths.
+View(iris)
 ```

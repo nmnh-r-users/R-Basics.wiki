@@ -67,12 +67,12 @@ names(hey.you)
 
 > ### Exercise
 > 
-> Assign names to the three elements in the list `stuff` to "numbers", "word", and "dat" using two methods:
+> Assign names to the three elements in the list `stuff.named` to "numbers", "word", and "dat" using two methods:
 > 1. Building it with those names (modifying the following line of code)
 > 2. Assigning names after you've made the list (adding a second line of code)
 > 
 > ```R
-> stuff <- list(c(66:101), "second", mtcars)
+> stuff.named <- list(c(66:101), "second", mtcars)
 > ```
 
 # Displaying an object's structure
@@ -83,11 +83,11 @@ Objects, especially outputs from functions that perform a number of tasks, can b
 
 The function `str()` is great for exploring the structure and dimensions of your objects.
 
-Let's go back to our list called `stuff`:
+Let's go back to our list called `stuff.named`:
 
 ``` R
 # try this:
-str(stuff)
+str(stuff.named)
 ```
 
 > ### Exercise
@@ -115,7 +115,7 @@ head(iris)
 
 > ### Exercise
 > 1. Return in the console the first 10 and last 10 rows of the dataset `mtcars`.
-> 2. What happens when you try to use `head()` and `tail()` on the list `stuff`?
+> 2. What happens when you try to use `head()` and `tail()` on the list `stuff.named`?
 
 
 # View

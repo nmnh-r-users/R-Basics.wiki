@@ -23,16 +23,16 @@ Similarly, you can recall multiple lines
 
 # Advanced names
 
-The nice thing about data frames is that each column (which, remember, is a vector!) has a name.  You can isolate the column just by the name using the dollar sign (`$`).
+The nice thing about having (informative) names is that you can actually refer to something by its name.  For example, if the columns of a data frame (which, remember, are vectors!) have name, you can isolate any column by using the dollar sign (`$`) followed by the column name
 
 So
 
 ```R
-mtcars[, 2]
-```
-is the same as
-```R
 mtcars$cyl
+```
+can actually be used to call up
+```R
+mtcars[, 2]
 ```
 
 You can also call columns by providing the name as a string in the brackets like

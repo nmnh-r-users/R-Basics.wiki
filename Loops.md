@@ -71,6 +71,9 @@ while(i < 1000) {
 i = i^2 #squares i each iteration
 }
 ```
+Discuss: how would you create a while loop that goes on forever? 
+Make one that repeats "hippo". How do you get out of it?
+
 Nested loops: allow you to go cell by cell (rows: i; columns: j)
 ```R
 #call a cell from your dataframe, e.g., occ[i,j]

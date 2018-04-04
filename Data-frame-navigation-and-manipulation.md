@@ -24,7 +24,7 @@ mtcars[, c(5, 9)]
 
 # Advanced names
 
-The nice thing about having (informative) names is that you can actually refer to something by its name.  For example, if the columns of a data frame (which, remember, are vectors!) have name, you can isolate any column by using the dollar sign (`$`) followed by the column name
+The nice thing about having (informative) names is that you can actually refer to something by its name.  For example, if the columns of a data frame (which, remember, are vectors!) have name, you can isolate any column by using the dollar sign (`$`) followed by the column name.
 
 So
 
@@ -46,6 +46,13 @@ mtcars[, c("cyl", "wt")]
 
 # why do we need to concatenate them?
 ```
+
+> ### Exercise
+> 
+> Let's go back to the output we saved from the linear regression of two variables in `iris`.  We called the output `model.iris`.
+> 
+> What are the coefficients of the fitted model?
+
 
 # Subsetting
 

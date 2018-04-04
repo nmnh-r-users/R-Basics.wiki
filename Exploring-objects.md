@@ -103,9 +103,9 @@ str(stuff)
 > 2. Assign the output of the above line of code to a variable called `model.iris` and check out the structure of that object.
 
 
-# `head()` and `tail()`
+# Checking the beginnings and ends of objects
 
-`head()` and `tail()` are functions that let you view the beginning and the end of your objects.  Perhaps you are unsure if a dataset loaded in properly without formatting issues or if the transformation on your data frame or on a column worked - these functions are great for making sure your data look the way you want them to look.
+`head()` and `tail()` are functions that let you view the beginning and the end of your objects.  Imagine you load or create a data frame with 2000 rows, but you are unsure if a dataset loaded in properly without formatting issues or if the transformation on your data frame or on a column worked - these functions are great for making sure your data look the way you want them to look.
 
 ```R
 head(iris)

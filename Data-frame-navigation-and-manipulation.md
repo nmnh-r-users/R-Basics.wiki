@@ -51,7 +51,7 @@ mtcars[, c("cyl", "wt")]
 > 
 > Let's go back to the output we saved from the linear regression of two variables in `iris`.  We called the output `model.iris`.
 > 
-> What are the coefficients of the fitted model?
+> Extract the coefficients of the fitted model and save them as a variable called `model.iris.coeff`.
 
 
 # Subsetting

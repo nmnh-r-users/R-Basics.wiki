@@ -128,6 +128,7 @@ Placement and order are key.  I mentioned earlier that arguments in the initial 
 >   geom_smooth(method = lm)
 > ```
 
+
 ## Facets (`facet_wrap()` and `facet_grid()`)
 
 If you need more convincing that ggplot2 is a powerful graphics tool and that you should use it, here it is.  Facets (facet wrap and facet grid) allow for easy organizing of plots.
@@ -176,19 +177,28 @@ http://ggplot2.tidyverse.org/articles/ggplot2-specs.html
 
 "Theme" refers broadly to cosmetic details - colors, font size, spacing, tick marks, etc.
 
-There are a number of built-in themes that are quite nice looking without much modification.  Examples of those can be found [here](http://ggplot2.tidyverse.org/reference/ggtheme.html).
+There are a number of built-in pre-packaged themes that are quite nice looking without much modification.  Examples of those can be found [here](http://ggplot2.tidyverse.org/reference/ggtheme.html).  You add them as layers as you would geoms and stats.
 
 ```R
-g +
+plot3 +
   theme_minimal()
 ```
 
-The function `theme()` allows you to fine-tune things.
+The function `theme()` allows you to really fine-tune things.  It can take a lot of arguments, which are listed [here](http://ggplot2.tidyverse.org/reference/theme.html).  Usually, the arguments take a special function called `element_xxx()` that describes what the specific shape or text looks like.
+
+For example, the background of a plot is in reality just a drawn rectangle with a fill of "white" and no observable border.  By defining the background as a rectangle with different properties (using the function `element_rect()`), we change the look of the plot.
 
 ```R
-g +
-  theme()
+plot3 +
+  theme_bw() # use the black and white theme
+
+plot3 +
+  theme_bw() +
+  theme(axis.text.y = element_text(size = 38, colour = "blue"),
+        plot.background = element_rect(fill = "violet"))
 ```
+
+For example, if I wanted to get rid of the axis markings
 
 ### Labels
 

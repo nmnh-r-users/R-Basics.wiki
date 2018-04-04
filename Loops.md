@@ -16,21 +16,21 @@ We can streamline this code – and modify it for later use – using a ‘for l
 > }
 
 > for(time in 2:4){
->   print(paste(“I have lived in DC for”, time, “years))
+>   print(paste(“I have lived in DC for”, time, “years"))
 > }
 ```
 To modify for later use:
 ```R
 > x <- c(2:4) #What happens when you change x?
 > for(i in 1:length(x)){ 
->   print(paste(“I have lived in DC for”, x[i], “years)) 
+>   print(paste(“I have lived in DC for”, x[i], “years")) 
 > }
 ```
 or
 ```R
 > x <- c(2:4) #What happens when you change x?
 > for(time in x){
->   print(paste(“I have lived in DC for”, time, “years)) 
+>   print(paste(“I have lived in DC for”, time, “years")) 
 }
 ```
 > ### Practical example

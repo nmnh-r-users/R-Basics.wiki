@@ -114,7 +114,7 @@ head(iris)
 
 > ### Exercise
 > 1. Return in the console the first 10 and last 10 rows of the dataset `mtcars`.
-> 2. What happens when you try to use `head()` and `tail()` on the list `stuff.named`?
+> 2. What happens when you try to use `head()` and `tail()` on the list `stuff`?
 
 
 # View

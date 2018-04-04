@@ -29,7 +29,7 @@ The general formula is y ~ x. This is useful annotation as it is used in the lm(
 > hist(iris$Petal.Length)
 ```
 > ### Exercise:
-> - Log transform the histogram
+> - Log-transform the histogram
 
 ## Box Plot
 This is where factors come in handy!

@@ -52,7 +52,8 @@ iris.names
 Notice the output of the above mentioned family of functions outputs a *vector* of names for each dimension.  We can change these names by reversing it - replacing that function's value with another vector!
 
 ```R
-# we made the data frame hey.you on the previous page
+# we first made the data frame hey.you on the previous page
+hey.you
 
 names(hey.you)
 # should return a vector:
@@ -66,7 +67,7 @@ names(hey.you)
 
 > ### Exercise
 > 
-> Assign names to the elements in the list `stuff` to "numbers", "word", and "dat" using two methods:
+> Assign names to the three elements in the list `stuff` to "numbers", "word", and "dat" using two methods:
 > 1. Building it with those names (modifying the following line of code)
 > 2. Assigning names after you've made the list (adding a second line of code)
 > 

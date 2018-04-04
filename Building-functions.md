@@ -1,6 +1,6 @@
 # Building a function
 
-So far, we've been using functions that are built in to either R or the packages we've loaded.  However, you can write your own functions to make code way easier to run.
+So far, we've been using functions that are built in to either R or the packages we've loaded.  However, you can write your own functions to make code way easier to run.  Remember that functions take *arguments* and return *values*.
 
 There is a function called `function()` that let's you do this.  You give the function a name by assigning it to a variable.
 

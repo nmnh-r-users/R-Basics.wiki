@@ -110,11 +110,15 @@ ten[which(ten < 10)]
 
 ### `T` or `F`
 
-Remember, `TRUE` and `FALSE` essentially turn on and off certain
+Remember, `TRUE` and `FALSE` can essentially be used to turn on and off certain rows or columns.  If you supply a vector of
+
+```R
+
+```
 
 > ### Exercise
 > 
-> How do I subset `iris` to only rows representing Species that are not "versicolor"?
+> Subset `iris` to only rows representing Species that are not "versicolor".
 
 ### `subset()`
 
@@ -126,12 +130,14 @@ The function `subset()` can be used directly to subset a data frame using logica
 
 # Merging
 
-Merge lets you create one data frame out of more than one data frame based on columns they have in common.
+Merge lets you create one data frame out of more than one data frame based on columns they have in common.  It will automatically detect columns two data frames (provided as arguments `x` and `y`) have in common.  However, you can tell it to only merge according to specific columns (provided as the argument `by`).  If columns have different names but you know you want to merge them, you can tell it which columns to use (provided as arguments `by.x` and `by.y`).
 
-merge()
+```R
+merge(fakedat1, fakedat2, by = "ColumnInCommon")
 
-``` R
-
+# columns with genus names are fakedat1$Genus and fakedat2$genus
+# but you know you want to merge them using genus name
+merge(fakedat1, fakedat2, by.x = "Genus", by.y = "genus")
 ```
 
 > ### Exercise

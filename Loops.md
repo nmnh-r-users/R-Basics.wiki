@@ -1,6 +1,6 @@
 Loops are useful for sequential, repetitive code. Loops are also useful when calling other datasets when performing functions. They are also are easier to troubleshoot and build up (e.g., can modify the 'counter').
  
-### For
+## For
 Let’s say you want to repeat some sequence, such as:
 ```R
 print(paste(“I have lived in DC for”, 2, “years”))
@@ -33,21 +33,21 @@ for(time in x){
   print(paste(“I have lived in DC for”, time, “years)) 
 }
 ```
-### Practical example
-```R
-#dataframe with species and occurrences
-species <- letters[1:4]
-local.1 <- rep(1, 4)
-local.2 <- c(0,0,1,0)
-local.3 <- c(0,0,1,1)
-local.4 <- c(0,1,1,0)
-occ <- data.frame(local.1, local.2, local.3, local.4)
-rownames(occ) <- species
- 
-#How would you get the sum of the first row of occurrences? 
-#How would you make this into a loop for all rows?
-```
-### Next
+> ### Practical example
+> ```R
+> #dataframe with species and occurrences
+> species <- letters[1:4]
+> local.1 <- rep(1, 4)
+> local.2 <- c(0,0,1,0)
+> local.3 <- c(0,0,1,1)
+> local.4 <- c(0,1,1,0)
+> occ <- data.frame(local.1, local.2, local.3, local.4)
+> rownames(occ) <- species
+> 
+> #How would you get the sum of the first row of occurrences? 
+> #How would you make this into a loop for all rows?
+> ```
+## Next
 'next' is useful if you want to omit certain data, like NAs or rainy days, to inspect/visualize data, subset data, or control flow. 
 ```R
 #e.g., you only want results for species with more than one observation
@@ -58,7 +58,7 @@ for (i in 1:length(data)) {
   print(sum(occ[i,]))
 }
 ```
-### While
+## While
 Similarly, ‘while’ is useful for evaluating specific parts of your data. As long as the condition is fulfilled, the loop continues. ALWAYS WRITE A WAY TO END THE WHILE LOOP. OR ELSE. IT. GOES. ON. FOREVER.
 ```R
 i = 2 #initial value
@@ -67,8 +67,8 @@ while(i < 1000) {
 i = i^2 #squares i each iteration
 }
 ```
-Discuss: how would you create a while loop that goes on forever? 
-Make one that repeats "hippo". How do you get out of it?
+> Discuss: how would you create a while loop that goes on forever? 
+> Make one that repeats "hippo". How do you get out of it?
 
 Nested loops: allow you to go cell by cell (rows: i; columns: j)
 ```R
@@ -83,4 +83,4 @@ for(i in 1:length(occ)){
   }
 }	
 ```
-What is the output?  Discuss.
+> What is the output?  Discuss.

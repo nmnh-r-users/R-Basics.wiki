@@ -17,7 +17,7 @@ Day 3
 
 Day 4
 * [Loops](https://github.com/nmnh-r-users/R-Basics/wiki/Loops)
-* [Building functions](https://github.com/nmnh-r-users/R-Basics/wiki/Building-Functions)
+* [Building functions](https://github.com/nmnh-r-users/R-Basics/wiki/Building-Functions) **
 * [Plotting basics](https://github.com/nmnh-r-users/R-Basics/wiki/Plotting-Basics)
 * [Advanced plotting (ggplot2 package)](https://github.com/nmnh-r-users/R-Basics/wiki/Advanced-plotting) **
 * [Practice](https://github.com/nmnh-r-users/R-Basics/wiki/Day-4-Practice)

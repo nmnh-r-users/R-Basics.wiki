@@ -1,4 +1,4 @@
-## Building a function
+# Building a function
 
 So far, we've been using functions that are built in to either R or the packages we've loaded.  However, you can write your own functions to make code way easier to run.
 

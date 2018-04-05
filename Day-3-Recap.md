@@ -173,5 +173,48 @@ iris[!(iris$Species == "versicolor"), ]
 # method 3
 iris[iris$Species == "virginica" | iris$Species == "setosa", ]
 
+?subset
+versicolor <- subset(iris, Species == "versicolor")
+versicolor
+
+# select a column to keep (only Sepal.Length)
+versicolor <- subset(iris, Species == "versicolor", select = "Sepal.Length")
+versicolor
+
+# subset iris so that Sepal.Length is greater than 7
+# and Sepal.Width is less than or equal to 3
+
+subset(iris, Sepal.Length > 7 & Sepal.Width <= 3)
+
+?merge
+merge(mtcars, iris)
+head(mtcars)
+head(iris)
+#what happens? For each row in mtcars, matches every line in iris. So, each line is unique.
+
+merge(iris, fake.iris)
+# what happens? Merges based on species
 ```
 # Day 3 practice problems
+```R
+#set working directory
+#import data
+data(mtcars)
+
+#number of cars with cylinders more or same 6
+mtcars$cyl >= 6
+length(which(mtcars$cyl >= 6))
+length(mtcars$cyl[mtcars$cyl >= 6])
+
+#subset dataframe to only car with 8 cylinders
+mtcars.2 <- mtcars[which(mtcars$cyl == 8), ]
+mtcars.2 <- subset(mtcars, mtcars$cyl == 8)
+mtcars.2
+
+str(mtcars.2)
+length(rownames(mtcars.2))
+nrow(mtcars.2)
+
+mean(mtcars.2$mpg)
+mean(mtcars$mpg[which(mtcars$cyl == 8)])
+```

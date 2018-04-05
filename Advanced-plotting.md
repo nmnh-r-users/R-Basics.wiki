@@ -219,7 +219,8 @@ plot3 +
 
 > ### Exercise
 > 
-> You see that grid of white lines in the background of plot3?  Change that grid to any color you'd like.
+> 1. You see that grid of white lines in the background of plot3?  Change that grid to any color you'd like.
+> 2. Re-position the legend in plot3 from the right hand side to the bottom.
 
 ### Scales
 

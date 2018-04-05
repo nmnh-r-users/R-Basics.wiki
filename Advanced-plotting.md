@@ -213,7 +213,9 @@ plot3 +
 `scale_xxx_yyy()` functions adjust anything having to do with data boundaries: how far apart tick marks are, what colors to use in a heatmap, 
 
 > ### Exercise
+> 
 > Reverse the x axis on plot3 from earlier.
+> 
 > Change the three colors used in plot3 to "olivedrab", "sienna", and "lawngreen".
 
 # More

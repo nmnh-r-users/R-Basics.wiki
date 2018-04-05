@@ -35,7 +35,7 @@ The function `aes()` defines the link between data and visuals, controlling data
 * x and y axis scales (should x go from -2 to 10 or from 0 to 500?)
 * positions of points (what coordinates should points be drawn at?)
 
-In these cases, the plot refers to your data in order to learn how items should be displayed.
+In these cases, the plot must refer to your data in order to learn how items should be displayed.
 
 ``` R
 ggplot(data = iris)

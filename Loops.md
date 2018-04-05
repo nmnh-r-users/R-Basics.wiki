@@ -1,6 +1,7 @@
 * [For](https://github.com/nmnh-r-users/R-Basics/wiki/Loops#for)
 * [Next](https://github.com/nmnh-r-users/R-Basics/wiki/Loops#next)
 * [While](https://github.com/nmnh-r-users/R-Basics/wiki/Loops#while)
+* [Nested loops](https://github.com/nmnh-r-users/R-Basics/wiki/Loops#nested-loops)
 
 Loops are useful for sequential, repetitive code. Loops are also useful when calling other datasets when performing functions. They are also are easier to troubleshoot and build up (e.g., can modify the 'counter').
 

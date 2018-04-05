@@ -8,30 +8,62 @@ To get an output, the objects within the function must be returned using return(
 
 The basic form of a function is:
 ```R
-myfunction <- function(arg1, arg2, ... ){
-statements #saved to an object
-return(object)
+> myfunction <- function(arg1, arg2, ... ){
+> statements #saved to an object
+> return(object)
 }
 ```
-All the things created inside of a function does not get saved (it all happens internally; temporary variables)
+All the things created inside of a function does not get saved (it all happens internally; temporary variables).
 
 Example:
 ```R
-square.it <- function(x) { #x is the argument
-    square <- x * x #square is the object
-    return(square) #return the object
-}
-# Try it!
-# Can you use a vector in this function? What would you need to change?
+> square.it <- function(x) { #x is the argument
+>     square <- x * x #square is the object
+>     return(square) #return the object
+> }
+> 
+> #What happens when you call square?
+> square
+```
+
+## Dummy data
+Use simple data to test your code. Also, try to *break* the function. That is, use extreme cases to make sure it still works properly.
+```R
+> # Try it!
+> square.it(5)
+> square.it(c(1, 4, 2))
+> square.it("hi")
+> 
+> matrix1 <- cbind(c(3, 10), c(4, 5))
+> square.it(matrix1)
+```
+
+## Checking functions
+We've seen print() before: it will return an error if a condition isn't met. Likewise, stop() will exit out of the function can return an error message.
+
+Example:
+```R
+> my.second.fun <- function(matrix, vector) {
+>     if (dim(matrix)[2] != length(vector)) {
+>         stop("Can't multiply matrix%*%vector because the dimensions are wrong")
+>     }
+>     product <- matrix %*% vector
+>     return(product)
+> }
 ```
 
 ### Exercise 
 > Turn the following loop into a function:
 > ```R
-> for(i in 1:length(occ)){
->   print(sum(occ[i,]))
->   for(j in 1:length(species)){
->     print(occ[i,j])
->   }
-> }
+> > for(i in 1:length(occ)){
+> >   print(sum(occ[i,])) #row
+> > }
 ```
+
+## Best practices
+1. Keep it short! Remember you can use them to call other functions!
+If it gets long, split it up! This helps with readability. 
+Cool fact: updating a single function will update in all other functions that call it.
+2. COMMENT!! Annotate what the inputs are for the function, what the function does, and its output. 
+3. Check for errors along the way using print() and stop().
+4. Use dummy data to test your function.

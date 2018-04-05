@@ -7,8 +7,7 @@
 The general formula is y ~ x. This is useful annotation as it is used in the lm() and anova() functions as well.
 
 ```R
-
-> plot(Sepal.Length ~ Sepal.Width, data = iris)
+plot(Sepal.Length ~ Sepal.Width, data = iris)
 ```
 > ### Exercise
 > Use the help file to:
@@ -20,29 +19,29 @@ The general formula is y ~ x. This is useful annotation as it is used in the lm(
 
 We can add on linear regressions too:
 ```R
-> model.iris <- lm(Sepal.Length ~ Sepal.Width, data = iris)
-> abline(model.iris)
+model.iris <- lm(Sepal.Length ~ Sepal.Width, data = iris)
+abline(model.iris)
 ```
 
-## Pairs
+# Pairs
 ```R
-> pairs(iris)
+pairs(iris)
 ```
 > Discuss: What is the output of this function?
 
-## Histogram
+# Histogram
 ```R
 > hist(iris$Petal.Length)
 ```
 > ### Exercise:
 > - Log-transform the histogram
 
-## Box Plot
+# Box plot
 This is where factors come in handy!
 ```R
 boxplot(Petal.Width ~ Species, data = iris)
 
-#reorder so that it the opposite way
+# reorder so that it the opposite way
 iris$Species <- factor(iris$Species, levels = c("virginica", "versicolor", "setosa"))
 ```
 > ### Exercise:

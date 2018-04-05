@@ -10,7 +10,8 @@ The general formula is y ~ x. This is useful annotation as it is used in the lm(
 
 > plot(Sepal.Length ~ Sepal.Width, data = iris)
 ```
-> ### Exercise: (using the help file)
+> ### Exercise
+> Use the help file to:
 > - Make the points triangles rather than circles.
 > - Make the lines dashed. 
 > - Create a title. Color it blue.

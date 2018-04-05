@@ -71,7 +71,7 @@ my.second.fun <- function(matrix, vector) {
 ```
 
 > ### Exercise 
-> Turn the following loop into a function:
+> Turn the following loop into a function that can take in any matrix, not just occ.
 > ```R
 > for(i in 1:length(occ)){
 >   print(sum(occ[i, ])) # row

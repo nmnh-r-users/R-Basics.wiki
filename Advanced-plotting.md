@@ -128,7 +128,6 @@ Placement and order are key.  I mentioned earlier that arguments in the initial 
 >   geom_smooth(method = lm)
 > ```
 
-
 # Facets (`facet_wrap()` and `facet_grid()`)
 
 If you need more convincing that ggplot2 is a powerful graphics tool and that you should use it, here it is.  Facets (facet wrap and facet grid) allow for easy organizing of plots.
@@ -139,12 +138,13 @@ Take a look at the dataset `CO2`.
 ggplot(data = CO2, aes(x = conc, y = uptake)) +
   geom_point(aes(colour = Plant))
 
+# compare the two types
 ggplot(data = CO2, aes(x = conc, y = uptake)) +
   geom_point(aes(colour = Plant, shape = Type)) +
   geom_smooth(aes(lty = Type))
 ```
 
-That's tough to figure out.  `facet_wrap()` explodes the original plot out "as a function of (~)" some variable.  Each sub-plot is then presented one after the other.
+That's tough to interpret.  `facet_wrap()` explodes the original plot out "as a function of (~)" some variable.  Each sub-plot is then presented one after the other.
 
 ```R
 # here, the facet wrap variable is Plant

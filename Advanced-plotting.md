@@ -69,6 +69,15 @@ ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width)) +
   geom_smooth(method = lm)
 ```
 
+Or maybe you want to use the x and y coordinates to plot text:
+
+```R
+ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width)) +
+  geom_text(aes(label = Species))
+```
+
+Notice each layer can have its own `aes()` function to define aspects that are unique to just that layer.
+
 ### Order matters
 
 ggplot2 will render the plot as it reads it.  That means each added layer gets placed on top of the previous one.

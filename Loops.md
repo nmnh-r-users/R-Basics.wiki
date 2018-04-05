@@ -71,9 +71,8 @@ while(i < 1000) {
   i = i^2 #squares i each iteration
 }
 ```
-> Discuss: how would you create a while loop that goes on forever?
-> 
 > ### Exercise
+> Turn to a neighbor and discuss: how would you create a while loop that goes on forever?
 > Make a while loop that repeats "hippo" indefinitely. How do you escape out of it?
 
 # Nested loops

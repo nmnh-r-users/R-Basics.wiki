@@ -58,7 +58,7 @@ Example:
 > > for(i in 1:length(occ)){
 > >   print(sum(occ[i,])) #row
 > > }
-```
+> ```
 
 ## Best practices
 1. Keep it short! Remember you can use them to call other functions!

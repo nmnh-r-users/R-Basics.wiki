@@ -246,15 +246,20 @@ You can plot multiple datasets on the same plot by defining the "data = " argume
 
 ```R
 text.corners <- data.frame(
-  x = c(1, 1, 2, 2, 1.5),
-  y = c(1, 2, 1, 2, 1.5),
-  text = c("bottom-left", "bottom-right", "top-left", "top-right", "center")
+  x = c(4, 4, 8, 6),
+  y = c(2, 4, 2, 3),
+  text = c("bottom-left", "bottom-right", "top-left", "center")
 )
 
 ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width)) +
   geom_point() +
-  geom_text(data = text.corners, aes(label = text))
+  geom_text(data = text.corners, aes(x = x, y = y, label = text))
 ```
+
+> ### Exercise
+> 
+> Add the text "top-right" to the top right of the plot above.
+
 
 # References
 

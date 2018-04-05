@@ -11,7 +11,7 @@ The basic form of a function is:
 > myfunction <- function(arg1, arg2, ... ){
 > statements #saved to an object
 > return(object)
-}
+> }
 ```
 All the things created inside of a function does not get saved (it all happens internally; temporary variables).
 

@@ -3,8 +3,6 @@
 So far, we've been using functions that are built into either R or the packages we've loaded.  However, you can write your own functions to make code way easier to run.  Remember that functions take *arguments* and return *values*.
 
 There is a function called `function()` that lets you do this.  You give the function a name by assigning it to a variable.
-Inside the function, you must define the arguments (just like in the functions you've already encountered). 
-To get an output, the objects within the function must be returned using return().
 
 The basic form of a function is:
 ```R
@@ -14,7 +12,9 @@ myfunction <- function(arg1, arg2, ... ){
 }
 ```
 
-Let's make a really simple function to print in the console whatever name you give it plus a statement about name ownership.
+Inside the function, you must define the arguments (just like in the functions you've already encountered).
+
+Let's make a really simple function to print in the console whatever name you give it as an argument plus a statement about name ownership.
 
 ```R
 printName <- function(name = "Joe Shmoe"){
@@ -30,16 +30,17 @@ printName()
 printName("Mary")
 ```
 
+By default, the value the function returns is whatever is given , but you can define a specific output using `return()`.
+
 All the things created inside of a function does not get saved (it all happens internally; temporary variables).
 
-Example:
 ```R
 square.it <- function(x) { #x is the argument
     square <- x * x #square is the object
     return(square) #return the object
 }
 
-# What happens when you call square?
+# What happens when you try to recall the variable square?
 square
 ```
 

@@ -13,7 +13,10 @@ myfunction <- function(arg1, arg2, ... ){
   return(object)
 }
 ```
-```
+
+Let's make a really simple function to print in the console whatever name you give it plus a statement about name ownership.
+
+```R
 printName <- function(name = "Joe Shmoe"){
   print(name)
   print("That's my name.")

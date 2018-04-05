@@ -57,7 +57,7 @@ square.it(matrix1)
 ```
 
 # Checking functions
-We've seen `print()` before: it will return an error if a condition isn't met. Likewise, stop() will exit out of the function can return an error message.
+We've seen `print()` before: it will return an error if a condition isn't met. Likewise, `stop()` will exit out of the function can return an error message.
 
 Example:
 ```R

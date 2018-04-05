@@ -9,10 +9,24 @@ To get an output, the objects within the function must be returned using return(
 The basic form of a function is:
 ```R
 myfunction <- function(arg1, arg2, ... ){
-  statements #saved to an object
+  object <- actions to perform #saved to an object
   return(object)
 }
 ```
+```
+MyFunction <- function(name = "Joe Shmoe"){
+  print(name)
+  print("That's my name.")
+}
+```
+So now MyFunction() runs just like any other function already built in. Notice we had set a default value for the argument called "name".
+
+```R
+MyFunction()
+
+MyFunction("Mary")
+```
+
 All the things created inside of a function does not get saved (it all happens internally; temporary variables).
 
 Example:

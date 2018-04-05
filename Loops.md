@@ -11,7 +11,7 @@ print(paste("I have lived in DC for", 2, "years"))
 print(paste("I have lived in DC for", 3, "years"))
 print(paste("I have lived in DC for", 4, "years"))
 ```
-We can streamline this code – and modify it for later use – using a "for loop".
+We can streamline this code – and modify it for later use – using a "for loop" (`for()`).
 ```R
 # Syntax: 
 for(val in sequence){
@@ -61,30 +61,34 @@ for (i in 1:length(species)) {
   print(sum(occ[i,]))
 }
 ```
-## While
-Similarly, ‘while’ is useful for evaluating specific parts of your data. As long as the condition is fulfilled, the loop continues. ALWAYS WRITE A WAY TO END THE WHILE LOOP. OR ELSE. IT. GOES. ON. FOREVER.
+# While
+Similarly, `while()` is useful for evaluating specific parts of your data. As long as the condition is fulfilled, the loop continues. ALWAYS WRITE A WAY TO END THE WHILE LOOP. OR ELSE. IT. GOES. ON. FOREVER.
 ```R
-> i = 2 #initial value
-> while(i < 1000) {
->   print(i)
-> i = i^2 #squares i each iteration
-> }
+i = 2 # initial value
+while(i < 1000) {
+  print(i)
+  i = i^2 #squares i each iteration
+}
 ```
 > Discuss: how would you create a while loop that goes on forever?
 > 
-> Exercise: Make a while loop that repeats "hippo". How do you get out of it?
+> ### Exercise
+> Make a while loop that repeats "hippo" indefinitely. How do you escape out of it?
 
-Nested loops: allow you to go cell by cell (rows: j; columns: i)
-```R
-> #call a cell from your dataframe, e.g., occ[i,j]
+# Nested loops
+
+You can nest loops inside of loops.  This may be useful if you wanted to, say, cell by cell.  One counter keeps track of what row you're on (j) and one counter keeps track of what column you're on (i).
+
+> ```R
+> # call a cell from your dataframe, e.g., occ[i, j]
 > occ[1,2]
->> 0
+> 0
 >  
 > #use a loop to get each cell:
-> for(i in 1:length(occ)){ #number of columns
->   print(sum(occ[i,]))
->   for(j in 1:length(species)){ #number of rows
->     print(occ[i,j])
+> for(i in 1:length(occ)){ # for each column...
+>   print(sum(occ[i, ]))
+>   for(j in 1:length(species)){ # for each row...
+>     print(occ[i, j])
 >   }
 > }	
-```
+> ```

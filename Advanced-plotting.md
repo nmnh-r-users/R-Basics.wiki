@@ -127,7 +127,6 @@ Placement and order are key.  I mentioned earlier that arguments in the initial 
 >   geom_point(colour = "peachpuff3") +
 >   geom_smooth(method = lm)
 > ```
-> 4) reverse the x axis on plot3
 
 # Facets (`facet_wrap()` and `facet_grid()`)
 
@@ -208,6 +207,14 @@ plot3 +
   theme(axis.text = element_blank(),
         plot.background = element_rect(fill = "violet"))
 ```
+
+### Scales
+
+`scale_xxx_yyy()` functions adjust anything having to do with data boundaries: how far apart tick marks are, what colors to use in a heatmap, 
+
+> ### Exercise
+> Reverse the x axis on plot3 from earlier.
+> Change the three colors used in plot3 to "olivedrab", "sienna", and "lawngreen".
 
 # More
 

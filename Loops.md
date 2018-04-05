@@ -1,67 +1,65 @@
-Loops are useful for sequential, repetitive code. Loops are also useful when calling other datasets when performing functions. They are also are easier to troubleshoot and build up (e.g., can modify the 'counter').
-
-### Types of Loops:
 * [For](https://github.com/nmnh-r-users/R-Basics/wiki/Loops#for)
 * [Next](https://github.com/nmnh-r-users/R-Basics/wiki/Loops#next)
 * [While](https://github.com/nmnh-r-users/R-Basics/wiki/Loops#while)
 
-## For
-Let’s say you want to repeat some sequence, such as:
-```R
-> print(paste(“I have lived in DC for”, 2, “years”))
-> print(paste(“I have lived in DC for”, 3, “years”))
-> print(paste(“I have lived in DC for”, 4, “years”))
-```
-We can streamline this code – and modify it for later use – using a ‘for loop’
-```R
-#Syntax: 
-> for (val in sequence)
-> {
-> statement
-> }
+Loops are useful for sequential, repetitive code. Loops are also useful when calling other datasets when performing functions. They are also are easier to troubleshoot and build up (e.g., can modify the 'counter').
 
-> for(time in 2:4){
->   print(paste(“I have lived in DC for”, time, “years"))
-> }
+# For
+Let's say you want to repeat some sequence, such as:
+```R
+print(paste("I have lived in DC for", 2, "years"))
+print(paste("I have lived in DC for", 3, "years"))
+print(paste("I have lived in DC for", 4, "years"))
+```
+We can streamline this code – and modify it for later use – using a "for loop".
+```R
+# Syntax: 
+for(val in sequence){
+  statement
+}
+
+for(time in 2:4){
+  print(paste("I have lived in DC for", time, "years"))
+}
 ```
 To modify for later use:
 ```R
-> x <- c(2:4) #x is the 'counter'. What happens when you change x?
-> for(i in 1:length(x)){ 
->   print(paste(“I have lived in DC for”, x[i], “years")) 
-> }
+x <- c(2:4) # x is the 'counter' - try different values for x
+for(i in 1:length(x)){ 
+  print(paste("I have lived in DC for", x[i], "years")) 
+}
 ```
 or
 ```R
-> x <- c(2:4) #What happens when you change x?
-> for(time in x){
->   print(paste(“I have lived in DC for”, time, “years")) 
+x <- c(2:4) # try different values for x
+for(time in x){
+  print(paste("I have lived in DC for", time, "years")) 
 }
 ```
-> ### Practical example
+> ### Exercise
 > ```R
-> #dataframe with species and occurrences
-> > species <- letters[1:4]
-> > local.1 <- rep(1, 4)
-> > local.2 <- c(0,0,1,0)
-> > local.3 <- c(0,0,1,1)
-> > local.4 <- c(0,1,1,0)
-> > occ <- data.frame(local.1, local.2, local.3, local.4)
-> > rownames(occ) <- species
+> # create a dataframe with species and occurrences
+> species <- letters[1:4]
+> local.1 <- rep(1, 4)
+> local.2 <- c(0, 0, 1, 0)
+> local.3 <- c(0, 0, 1, 1)
+> local.4 <- c(0, 1, 1, 0)
+> occ <- data.frame(local.1, local.2, local.3, local.4)
+> rownames(occ) <- species
 > 
-> #How would you get the sum of the first row of occurrences? 
-> #How would you make this into a loop for all rows?
+> # 1. How would you get the sum of the first row of occurrences? 
+> # 2. How would you make this into a loop for all rows?
 > ```
-## Next
-'next' is useful if you want to omit certain data, like NAs or rainy days, to inspect/visualize data, subset data, or control flow. 
+# Next
+`next()` is useful if you want to omit certain data, like NAs or rainy days, to inspect/visualize data, subset data, or control flow. 
 ```R
-#e.g., you only want results for species with more than one observation
-> for (i in 1:length(species)) {
->   if (sum(occ[i,]) == 1){
->     next  #ends reading the loop & goes to the next [i] in the sequence
->   }
->   print(sum(occ[i,]))
-> }
+# e.g., you only want results for species with more than one observation
+for (i in 1:length(species)) {
+  if (sum(occ[i,]) == 1){
+    next  #ends reading the loop & goes to the next [i] in the sequence
+  }
+  print(sum(occ[i,]))
+}
 ```
 ## While
 Similarly, ‘while’ is useful for evaluating specific parts of your data. As long as the condition is fulfilled, the loop continues. ALWAYS WRITE A WAY TO END THE WHILE LOOP. OR ELSE. IT. GOES. ON. FOREVER.

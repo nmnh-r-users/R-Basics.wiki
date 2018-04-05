@@ -19,11 +19,10 @@ Day 4
 * [Loops](https://github.com/nmnh-r-users/R-Basics/wiki/Loops)
 * [Building functions](https://github.com/nmnh-r-users/R-Basics/wiki/Building-Functions)
 * [Plotting basics](https://github.com/nmnh-r-users/R-Basics/wiki/Plotting-Basics)
-* [Advanced plotting (ggplot2 package)](https://github.com/nmnh-r-users/R-Basics/wiki/Advanced-plotting)
 * [Practice](https://github.com/nmnh-r-users/R-Basics/wiki/Day-4-Practice)
 
 Day 5
-* [Apply functions](https://github.com/nmnh-r-users/R-Basics/wiki/Apply-functions) **
+* [Apply functions](https://github.com/nmnh-r-users/R-Basics/wiki/Apply-functions
+* [Advanced plotting (ggplot2 package)](https://github.com/nmnh-r-users/R-Basics/wiki/Advanced-plotting)) **
 * [Efficient data analysis (dplyr package)](https://github.com/nmnh-r-users/R-Basics/wiki/Efficient-data-analysis) **
-* [Data reorganization (tidyr packages)](https://github.com/nmnh-r-users/R-Basics/wiki/Data-reorganization) **
 * Wrap up

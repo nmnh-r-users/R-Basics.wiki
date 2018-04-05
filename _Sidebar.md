@@ -22,7 +22,7 @@ Day 4
 * [Practice](https://github.com/nmnh-r-users/R-Basics/wiki/Day-4-Practice)
 
 Day 5
-* [Apply functions](https://github.com/nmnh-r-users/R-Basics/wiki/Apply-functions
-* [Advanced plotting (ggplot2 package)](https://github.com/nmnh-r-users/R-Basics/wiki/Advanced-plotting)) **
+* [Apply functions](https://github.com/nmnh-r-users/R-Basics/wiki/Apply-functions)
+* [Advanced plotting (ggplot2 package)](https://github.com/nmnh-r-users/R-Basics/wiki/Advanced-plotting) **
 * [Efficient data analysis (dplyr package)](https://github.com/nmnh-r-users/R-Basics/wiki/Efficient-data-analysis) **
 * Wrap up

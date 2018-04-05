@@ -1,4 +1,4 @@
-ggplot2 is a widely used package for data visualization, allowing you to create highly customizable plots with aesthetically pleasing defaults.
+ggplot2 is a widely used package for data visualization, allowing you to create highly customizable plots with aesthetically pleasing defaults.  Documentation for ggplot2 is quite good and many resources exist out there that can provide you with example code for various modifications.
 
 The syntax for ggplot2 is different than what we've encountered before.  Think of it, however, as functioning much in the same way as Adobe Illustrator - you build your plots layer by layer, adjusting either each layer or the entire workspace until the final image looks the way you want it to.
 
@@ -207,12 +207,6 @@ plot3 +
   theme(axis.text = element_blank(),
         plot.background = element_rect(fill = "violet"))
 ```
-
-### Labels
-
-### Legends
-
-
 
 # More
 

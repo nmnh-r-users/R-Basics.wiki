@@ -17,7 +17,7 @@ Example:
 ```R
 apply(occ, MARGIN = 1, FUN = sum) #remember, R is case-sensitive
 ```
-Other ‘apply’-family functions:
+Other `apply`-family functions:
 ```R
 lapply() #output is a list; extremely helpful when making aggregations
 	from multiple dataframes or model outputs

@@ -13,9 +13,7 @@ plot(Sepal.Length ~ Sepal.Width, data = iris)
 > Use the help file to:
 > - Make the points triangles rather than circles.
 > - Make the lines dashed. 
-> - Create a title. Color it blue.
-> - Add a legend.
-> - Make a horizontal line
+> - Create a title.
 
 We can add on linear regressions too:
 ```R

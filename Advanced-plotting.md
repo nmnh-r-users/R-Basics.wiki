@@ -210,13 +210,21 @@ plot3 +
 
 ### Scales
 
-`scale_xxx_yyy()` functions adjust anything having to do with data boundaries: how far apart tick marks are, what colors to use in a heatmap, 
+`scale_xxx_yyy()` functions adjust anything having to do with data boundaries: how far apart tick marks are, the range colors to use in a heatmap, the colors of categories, the minimum and maximum values to show on an axis, etc.
+
+```R
+# only show conc from 0 to 300
+ggplot(data = CO2, aes(x = conc, y = uptake)) +
+  geom_point(aes(colour = Plant)) +
+  facet_grid(Treatment ~ Type) +
+  scale_x_continuous(limit = c(0, 300))
+```
 
 > ### Exercise
 > 
-> Reverse the x axis on plot3 from earlier.
+> 1. Reverse the x axis on plot3 from earlier.
 > 
-> Change the three colors used in plot3 to "olivedrab", "sienna", and "lawngreen".
+> 2. Change the three colors used in plot3 to "olivedrab", "sienna", and "lawngreen".
 
 # More
 

@@ -43,5 +43,4 @@ boxplot(Petal.Width ~ Species, data = iris)
 iris$Species <- factor(iris$Species, levels = c("virginica", "versicolor", "setosa"))
 ```
 > ### Exercise:
-> What is the spread of petal widths per species?
-> What is the median petal width per species?
+> Get the minimum value, maximum value, range of values, and median value of petal widths for each species.

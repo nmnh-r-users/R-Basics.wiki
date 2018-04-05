@@ -244,6 +244,18 @@ ggplot(data = CO2, aes(x = conc, y = uptake)) +
 
 You can plot multiple datasets on the same plot by defining the "data = " argument for each layer that does not match the default.
 
+```R
+text.corners <- data.frame(
+  x = c(1, 1, 2, 2, 1.5),
+  y = c(1, 2, 1, 2, 1.5),
+  text = c("bottom-left", "bottom-right", "top-left", "top-right", "center")
+)
+
+ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width)) +
+  geom_point() +
+  geom_text(data = text.corners, aes(label = text))
+```
+
 # References
 
 [Cookbook for R's ggplot2 resource](http://www.cookbook-r.com/Graphs/)

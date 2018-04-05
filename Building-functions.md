@@ -30,7 +30,7 @@ printName()
 printName("Mary")
 ```
 
-By default, the value the function returns is whatever is given , but you can define a specific output using `return()`.
+By default, the value the function returns is whatever object is called up last, but you can define a specific output using `return()`.
 
 All the things created inside of a function does not get saved (it all happens internally; temporary variables).
 

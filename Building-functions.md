@@ -14,17 +14,17 @@ myfunction <- function(arg1, arg2, ... ){
 }
 ```
 ```
-MyFunction <- function(name = "Joe Shmoe"){
+printName <- function(name = "Joe Shmoe"){
   print(name)
   print("That's my name.")
 }
 ```
-So now `MyFunction()` runs just like any other function already built in. Notice we had set a default value for the argument called "name".
+So now `printName()` runs just like any other function already built in. Notice we had set a default value for the argument called "name".
 
 ```R
-MyFunction()
+printName()
 
-MyFunction("Mary")
+printName("Mary")
 ```
 
 All the things created inside of a function does not get saved (it all happens internally; temporary variables).

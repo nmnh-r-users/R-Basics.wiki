@@ -7,9 +7,8 @@
 The general formula is y ~ x. This is useful annotation as it is used in the lm() and anova() functions as well.
 
 ```R
-> model.iris <- lm(Sepal.Length ~ Sepal.Width, data = iris)
+
 > plot(Sepal.Length ~ Sepal.Width, data = iris)
-> abline(model.iris)
 ```
 > ### Exercise: (using the help file)
 > - Make the points triangles rather than circles.
@@ -17,6 +16,12 @@ The general formula is y ~ x. This is useful annotation as it is used in the lm(
 > - Create a title. Color it blue.
 > - Add a legend.
 > - Make a horizontal line
+
+We can add on linear regressions too:
+```R
+> model.iris <- lm(Sepal.Length ~ Sepal.Width, data = iris)
+> abline(model.iris)
+```
 
 ## Pairs
 ```R

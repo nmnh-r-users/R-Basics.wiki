@@ -218,7 +218,7 @@ plot3 +
 
 You can plot multiple datasets on the same plot by defining the "data = " argument for each layer that does not match the default.
 
-# Guides
+# References
 
 [Cookbook for R's ggplot2 resource](http://www.cookbook-r.com/Graphs/)
 

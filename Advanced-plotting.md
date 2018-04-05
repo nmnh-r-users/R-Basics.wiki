@@ -265,6 +265,6 @@ ggplot(data = iris, aes(x = Sepal.Length, y = Sepal.Width)) +
 
 [Cookbook for R's ggplot2 resource](http://www.cookbook-r.com/Graphs/)
 
-[Reference page linking to worked examples](http://ggplot2.tidyverse.org/reference/)
+[Reference page for ggplot2 functions](http://ggplot2.tidyverse.org/reference/)
 
 [Cheat sheet](https://www.rstudio.com/wp-content/uploads/2015/03/ggplot2-cheatsheet.pdf)

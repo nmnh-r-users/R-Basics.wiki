@@ -127,6 +127,7 @@ Placement and order are key.  I mentioned earlier that arguments in the initial 
 >   geom_point(colour = "peachpuff3") +
 >   geom_smooth(method = lm)
 > ```
+> 4) reverse the x axis on plot3
 
 # Facets (`facet_wrap()` and `facet_grid()`)
 

@@ -79,16 +79,16 @@ while(i < 1000) {
 
 You can nest loops inside of loops.  This may be useful if you wanted to, say, cell by cell.  One counter keeps track of what row you're on (j) and one counter keeps track of what column you're on (i).
 
-> ```R
-> # call a cell from your dataframe, e.g., occ[i, j]
-> occ[1,2]
-> 0
->  
-> #use a loop to get each cell:
-> for(i in 1:length(occ)){ # for each column...
->   print(sum(occ[i, ]))
->   for(j in 1:length(species)){ # for each row...
->     print(occ[i, j])
->   }
-> }	
-> ```
+```R
+# call a cell from your dataframe, e.g., occ[i, j]
+occ[1,2]
+0
+ 
+#use a loop to get each cell:
+for(i in 1:length(occ)){ # for each column...
+  print(sum(occ[i, ]))
+  for(j in 1:length(species)){ # for each row...
+    print(occ[i, j])
+  }
+}	
+```

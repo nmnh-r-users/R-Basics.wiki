@@ -56,7 +56,7 @@ or
 'next' is useful if you want to omit certain data, like NAs or rainy days, to inspect/visualize data, subset data, or control flow. 
 ```R
 #e.g., you only want results for species with more than one observation
-> for (i in 1:length(data)) {
+> for (i in 1:length(species)) {
 >   if (sum(occ[i,]) == 1){
 >     next  #ends reading the loop & goes to the next [i] in the sequence
 >   }
@@ -76,17 +76,17 @@ Similarly, ‘while’ is useful for evaluating specific parts of your data. As 
 > 
 > Exercise: Make one that repeats "hippo". How do you get out of it?
 
-Nested loops: allow you to go cell by cell (rows: i; columns: j)
+Nested loops: allow you to go cell by cell (rows: j; columns: i)
 ```R
-#call a cell from your dataframe, e.g., occ[i,j]
+> #call a cell from your dataframe, e.g., occ[i,j]
 > occ[1,2]
 >> 0
- 
-> for(i in 1:length(occ)){
+>  
+> #use a loop to get each cell:
+> for(i in 1:length(occ)){ #number of columns
 >   print(sum(occ[i,]))
->   for(j in 1:length(species)){
->     print(data[i,j])
+>   for(j in 1:length(species)){ #number of rows
+>     print(occ[i,j])
 >   }
 > }	
 ```
-> What is the output?  Discuss.

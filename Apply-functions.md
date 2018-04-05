@@ -1,4 +1,5 @@
-The `apply()` family of functions
+The `apply()` family of functions perform much like for loops, but with added features.
+
 Rather than iterating 
 
 Apply functions are highly efficient for loops.  

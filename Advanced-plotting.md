@@ -208,6 +208,10 @@ plot3 +
         plot.background = element_rect(fill = "violet"))
 ```
 
+> ### Exercise
+> 
+> You see that grid of white lines in the background of plot3?  Change that grid to any color you'd like.
+
 ### Scales
 
 `scale_xxx_yyy()` functions adjust anything having to do with data boundaries: how far apart tick marks are, the range colors to use in a heatmap, the colors of categories, the minimum and maximum values to show on an axis, etc.

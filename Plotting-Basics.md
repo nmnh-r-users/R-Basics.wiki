@@ -1,10 +1,10 @@
 * [xy Plot](https://github.com/nmnh-r-users/R-Basics/wiki/Plotting-Basics#xy-plot)
 * [Pairs](https://github.com/nmnh-r-users/R-Basics/wiki/Plotting-Basics#pairs)
 * [Histogram](https://github.com/nmnh-r-users/R-Basics/wiki/Plotting-Basics#histogram)
-* [Box Plot](https://github.com/nmnh-r-users/R-Basics/wiki/Plotting-Basics#box-plot)
+* [Box plot](https://github.com/nmnh-r-users/R-Basics/wiki/Plotting-Basics#box-plot)
 
-### xy Plot 
-The general formula is y ~ x. This is useful annotation as it is used in the lm() and anova() functions as well.
+# xy Plot 
+The general formula is y ~ x. This is useful annotation as it is used in the `lm()` and `anova()` functions as well.
 
 ```R
 plot(Sepal.Length ~ Sepal.Width, data = iris)
@@ -31,7 +31,7 @@ pairs(iris)
 
 # Histogram
 ```R
-> hist(iris$Petal.Length)
+hist(iris$Petal.Length)
 ```
 > ### Exercise:
 > - Log-transform the histogram

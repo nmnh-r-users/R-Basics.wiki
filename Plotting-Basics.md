@@ -12,15 +12,14 @@ plot(Sepal.Length ~ Sepal.Width, data = iris)
 > ### Exercise
 > Use the help file to:
 > - Make the points triangles rather than circles.
-> - Make the lines dashed. 
 > - Create a title.
 
 We can add on linear regressions too:
 ```R
 model.iris <- lm(Sepal.Length ~ Sepal.Width, data = iris)
 abline(model.iris)
+#Make the line dashed
 ```
-
 # Pairs
 ```R
 pairs(iris)

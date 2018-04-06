@@ -26,6 +26,7 @@ Day 5
 * [Apply functions](https://github.com/nmnh-r-users/R-Basics/wiki/Apply-functions)
 * [Efficient data analysis (dplyr package)](https://github.com/nmnh-r-users/R-Basics/wiki/Efficient-data-analysis)
 * [Wrap up](https://github.com/nmnh-r-users/R-Basics/wiki/Wrap-up)
+* [Recap](https://github.com/nmnh-r-users/R-Basics/wiki/Day-5-recap)
 
 Extra
 * [Advanced plotting (ggplot2 package)](https://github.com/nmnh-r-users/R-Basics/wiki/Advanced-plotting)

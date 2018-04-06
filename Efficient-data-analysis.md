@@ -35,20 +35,26 @@ iris.grouped <- group_by(iris, Species)
 spp.vals <- summarise(iris.grouped,
                       min = min(Petal.Width),
                       max = max(Petal.Width),
+                      range1 = range(Petal.Width)[1],
+                      range2 = range(Petal.Width)[2],
                       median = median(Petal.Width))
 
 # if you're done doing all the splitting, you can turn it back into a plain old data frame
 spp.vals <- as.data.frame(spp.vals)
 
 
+# if we wanted something more complex (like including the range, which has 
 summariseIris <- function(df){
+  # this function returns a vector including the following values
   data.frame(min = min(df$Petal.Width),
-  max = max(df$Petal.Width),
-range = range(df$Petal.Width),
-median = median(df$Petal.Width)
+             max = max(df$Petal.Width),
+             range1 = range(df$Petal.Width)[1],
+             range2 = range(df$Petal.Width)[2],
+             median = median(df$Petal.Width))
 }
 
-do(iris.grouped, )
+do(iris.grouped, summariseIris(.))
+
 ```
 
 # Chaining

@@ -33,7 +33,7 @@ for(i in 1:length(spp)){
   spp.vals <- rbind(spp.vals, c(Species = spp[i],
                                 min = min(species.petal.w),
                                 max = max(species.petal.w),
-                                range = range(species.petal.w),
+                                range = diff(range(species.petal.w)),
                                 median = median(species.petal.w)))
   
   # move on to next species
@@ -43,7 +43,7 @@ spp.vals
 
 Notice again here we have to write the values that we want to keep to an outside variable, since the next iteration of the for loop will rewrite all the variables in the curly brackets.
 
-The dplyr package provides functions that streamline this process using intuitive function names.  For example, the above for loop can be rewritten using dplyr functions `group_by()` and `summarise()` as:
+The dplyr package provides functions that streamline this process using intuitive function names.  For example, the above for loop can be rewritten using dplyr functions `group_by()` and `summarise()`.  Notice you don't have to use dollar signs or anything for it to recognize what column you are trying to refer to.
 
 ```R
 # identify groups
@@ -53,8 +53,7 @@ iris.grouped <- group_by(iris, Species)
 spp.vals <- summarise(iris.grouped,
                       min = min(Petal.Width),
                       max = max(Petal.Width),
-                      range1 = range(Petal.Width)[1],
-                      range2 = range(Petal.Width)[2],
+                      range = diff(range(Petal.Width)),
                       median = median(Petal.Width))
 
 # if you're done doing all the splitting, you can convert it
@@ -72,8 +71,7 @@ summariseIris <- function(df){
   # this function returns a named data frame including the following values
   data.frame(min = min(df$Petal.Width),
              max = max(df$Petal.Width),
-             range1 = range(df$Petal.Width)[1],
-             range2 = range(df$Petal.Width)[2],
+             range = diff(range(df$Petal.Width)),
              median = median(df$Petal.Width))
 }
 
@@ -178,6 +176,9 @@ On the flip side, `dlply()` takes a data frame, split-apply-combines it, then re
 sepal.model <- function(sp){
   return(lm(Sepal.Length ~ Sepal.Width, data = sp))
 }
+
+# test that your function works on something you know
+sepal.model(iris)
 
 model.per.sp <- dlply(iris, .(Species), sepal.model)
 

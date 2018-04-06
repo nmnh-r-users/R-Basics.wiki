@@ -1,6 +1,6 @@
 The `apply()` family of functions are streamlined ways of performing iterative sets of actions.
 
-Remember when we discussed loops that we used a for loop nested inside another for loop to print the contents of each cell to the console.  One updated what column we were in, another updated what row we were in.
+Remember when we discussed loops, we updated some variable (defined in the `for()` function) and re-ran the same code block (`{ }`) with the updated variable?
 
 ```R
 species <- letters[1:4]

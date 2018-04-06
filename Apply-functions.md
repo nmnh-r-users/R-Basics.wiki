@@ -1,4 +1,4 @@
-The `apply()` family of functions are streamlined ways of performing loops.
+The `apply()` family of functions are streamlined ways of performing iterative sets of actions.
 
 Remember when we discussed loops that we used a for loop nested inside another for loop to print the contents of each cell to the console.  One updated what column we were in, another updated what row we were in.
 

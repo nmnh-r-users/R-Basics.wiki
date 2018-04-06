@@ -89,17 +89,20 @@ spp.vals
 
 The package dplyr also introduces the ability to chain functions together using the `%>%` operator.  Essentially, the output of one line gets used as the first argument of the next line.  You can chain together any functions, not just ones included in dplyr.
 
+You write functions in the sequence you expect them to be applied (as opposed to being nested).
+
 ```R
+sqrt(c(4, 16))
+sum(sqrt(c(4, 16))) # sqrt happens before sum, but here is written after it
+
+# equivalent to:
+
 c(4, 16) %>%
   sqrt
 
 c(4, 16) %>%
   sqrt %>%
   sum
-
-# equivalent to
-sqrt(c(4, 16))
-sum(sqrt(c(4, 16)))
 
 # instead of running all your actions on separate lines:
 mtcars

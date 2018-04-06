@@ -31,11 +31,12 @@ General form:
 * `MARGIN` has two values: 1, which performs over all rows, and 2, which performs over all columns (and `c(1, 2)` performs over rows and columns)
 * `FUN` is the function to be applied
 
-Example:
-apply(occ, MARGIN = 1, FUN = sum) #remember, R is case-sensitive
+```R
+apply(occ, MARGIN = 1, FUN = sum)
 
-apply(occ,
+apply(occ, MARGIN = 2, FUN = sum)
 ```
+
 Other `apply`-family functions:
 ```R
 lapply() #output is a list; extremely helpful when making aggregations

@@ -1,3 +1,13 @@
+* [Load the ggplot2 package](https://github.com/nmnh-r-users/R-Basics/wiki/Advanced-plotting#load-the-ggplot2-package)
+* [Initialize a plot (`ggplot()`)](https://github.com/nmnh-r-users/R-Basics/wiki/Advanced-plotting#initialize-a-plot-ggplot)
+* [Aesthetic mappings (`aes()`)](https://github.com/nmnh-r-users/R-Basics/wiki/Advanced-plotting#aesthetic-mappings-aes)
+* [Adding components](https://github.com/nmnh-r-users/R-Basics/wiki/Advanced-plotting#adding-components)
+* [Defaults and overrides](https://github.com/nmnh-r-users/R-Basics/wiki/Advanced-plotting#defaults-and-overrides)
+* [Facets (`facet_wrap()` and `facet_grid()`)](https://github.com/nmnh-r-users/R-Basics/wiki/Advanced-plotting#facets-facet_wrap-and-facet_grid)
+* [Changing cosmetic details](https://github.com/nmnh-r-users/R-Basics/wiki/Advanced-plotting#changing-cosmetic-details)
+* [More](https://github.com/nmnh-r-users/R-Basics/wiki/Advanced-plotting#more)
+* [References](https://github.com/nmnh-r-users/R-Basics/wiki/Advanced-plotting#references)
+
 ggplot2 is a widely used package for data visualization, allowing you to create highly customizable plots with aesthetically pleasing defaults.  Documentation for ggplot2 is quite good and many resources exist out there that can provide you with example code for various modifications.
 
 The syntax for ggplot2 is different than what we've encountered before.  Think of it, however, as functioning much in the same way as Adobe Illustrator - you build your plots layer by layer, adjusting either each layer or the entire workspace until the final image looks the way you want it to.

@@ -171,7 +171,7 @@ lapply(stuff.named, FUN = length)
 ldply(stuff.named, length)
 ```
 
-On the flip side, `dlply()` takes a data frame, split-apply-combines it, then returns a list.  The syntax for splitting data frames apart in plyr is slightly different than in dplyr.
+On the flip side, `dlply()` takes a data frame, split-apply-combines it, then returns a list.  The syntax for splitting data frames apart in plyr is slightly different than in dplyr - you use the argument `.(column_name)` to designate what column has the groups in it.
 
 ```R
 # run a regression on Sepal.Length and Sepal.Width for each Species of iris separately

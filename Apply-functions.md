@@ -39,10 +39,27 @@ The for loop above can be rewritten as:
 occSums <- apply(occ, MARGIN = 2, FUN = sum)
 ```
 
-### Exercise
-```R
-names1 <- data.frame(
-```
+The returned value is the simplest (lowest dimensional) data structure R can manage.
+
+> ### Exercise
+> 
+> We're trying to keep in each column only its unique values.
+> 
+> ```R
+> people1 <- data.frame(first = c("Amy", "Brian", "Brian"),
+>                      last = c("Douglas", "Douglas", "Farmer"),
+>                      age = c(29, 29, 23))
+> 
+> people2 <- data.frame(first = c("Amy", "Brian", "Chris"),
+>                      last = c("Douglas", "Douglas", "Farmer"),
+>                      age = c(29, 29, 23))
+> 
+> apply(people1, MARGIN = 2, FUN = unique)
+> apply(people2, MARGIN = 2, FUN = unique)
+> ```
+> 
+> Turn to a neighbor and discuss what happened when you tried to apply unique to each data frame and why it happened.
+
 
 
 
@@ -52,7 +69,7 @@ Other `apply`-family functions:
 ```R
 lapply() #output is a list; extremely helpful when making aggregations
 	from multiple dataframes or model outputs
-lapply(data, “[“, ,2]
+lapply(data, "[", ,2]
 ```
 
 

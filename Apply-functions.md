@@ -38,7 +38,7 @@ The for loop above can be rewritten as:
 ```R
 occSums <- apply(occ, MARGIN = 2, FUN = sum)
 ```
-The returned value is the simplest (lowest dimensional) data structure R can manage.
+The returned value is the simplest (lowest dimensional) object R can manage to make given the structure of the results from each iteration.
 
 > ### Exercise
 > Try out the following example, where we're trying to keep in each column only its unique values.

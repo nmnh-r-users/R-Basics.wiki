@@ -71,6 +71,14 @@ spp.vals <- as.data.frame(spp.vals)
 spp.vals
 ```
 
+> ### Exercise
+> 
+> Below loads a dataset of fossil occurrences of whales.  Using any approach you feel comfortable using, tell me how many unique genera are in each county?
+> 
+> ```R
+> whales <- read.csv("https://paleobiodb.org/data1.2/occs/list.txt?base_name=Cetacea&interval=Miocene&show=loc,class")
+> ```
+
 # Chaining
 
 The package dplyr also introduces the ability to chain functions together using the `%>%` operator.  Essentially, the output of one line gets used as the first argument of the next line.

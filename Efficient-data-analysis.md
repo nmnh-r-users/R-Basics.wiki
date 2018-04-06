@@ -1,5 +1,8 @@
 * ["split-apply-combine"](https://github.com/nmnh-r-users/R-Basics/wiki/Efficient-data-analysis#split-apply-combine)
 * [Chaining](https://github.com/nmnh-r-users/R-Basics/wiki/Efficient-data-analysis#chaining)
+* [plyr package]()
+
+Here we'll cover two packages that are useful for analyzing data efficiently and cleanly, plyr and dplyr.  The two are very similar, however dplyr is an updated version of plyr just for data frames.  We'll focus on dplyr, with 
 
 # "split-apply-combine"
 
@@ -140,3 +143,13 @@ mtcars.final
 > ### Exercise
 > 
 > Rewrite the fossil whale example into one chain of functions.
+
+# plyr package
+
+So I mentioned that dplyr is a version of plyr specifically geared towards making analyses with data frames go smoother.
+
+plyr, however, has a few functions that allow for more than just data frames.
+
+`ldply()` runs a function (custom or otherwise) over *each* element in a **l**ist and returns a **d**ata frame
+
+A good overview of what plyr functions can do can be found [here](http://nicercode.github.io/2014-02-13-UNSW/lessons/40-repeating/).

@@ -23,7 +23,7 @@ Notice that the only way to save information in a for loop is to assign it to an
 * do *not* inherently return a value
 * will rewrite the variables inside the loop with each iteration
 
-Apply functions automatically return the results of your function smooshed together into one object.
+`apply()` and related functions automatically return the results of your function smooshed together into one object.
 
 General form:
 

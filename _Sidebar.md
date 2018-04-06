@@ -25,4 +25,4 @@ Day 5
 * [Advanced plotting (ggplot2 package)](https://github.com/nmnh-r-users/R-Basics/wiki/Advanced-plotting)
 * [Apply functions](https://github.com/nmnh-r-users/R-Basics/wiki/Apply-functions)
 * [Efficient data analysis (dplyr package)](https://github.com/nmnh-r-users/R-Basics/wiki/Efficient-data-analysis)
-* Wrap up
+* [Wrap up](https://github.com/nmnh-r-users/R-Basics/wiki/Wrap-up)

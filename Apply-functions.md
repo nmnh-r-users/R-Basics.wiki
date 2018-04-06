@@ -79,7 +79,7 @@ apply(occ, MARGIN = 2, FUN = customFun)
 There are lots of different variations of apply functions.  Pick which one fits the format of the object your are attempting to analyze (e.g., `apply()` works across rows or columns in a vector, matrix, or data frame, `lapply()` works across each element in a list).
 
 ```R
-stuff <- list(c(66:101), "second", mtcars)
+stuff.named <- list(numbers = c(66:101), word = "second", dat = mtcars)
 
 # find the length of each element in the list called stuff
 lapply(stuff, FUN = length)

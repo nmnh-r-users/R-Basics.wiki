@@ -129,6 +129,6 @@ mtcars.final <- mtcars %>%
 mtcars.final
 ```
 
-### Exercise
-
-Rewrite the whale diversity functions 
+> ### Exercise
+> 
+> Rewrite the fossil whale example as one chain of functions.

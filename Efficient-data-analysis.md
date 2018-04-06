@@ -171,6 +171,19 @@ lapply(stuff.named, FUN = length)
 ldply(stuff.named, length)
 ```
 
+On the flip side, `dlply()` takes a data frame, split-apply-combines it, then returns a list.  The syntax for splitting data frames apart in plyr is slightly different than in dplyr.
+
+```R
+# run a regression on Sepal.Length and Sepal.Width for each Species of iris separately
+sepal.model <- function(sp){
+  return(lm(Sepal.Length ~ Sepal.Width, data = sp))
+}
+
+dlply(iris, .(Species), sepal.model)
+```
+
+
 A good overview of what plyr functions can do can be found [here](http://nicercode.github.io/2014-02-13-UNSW/lessons/40-repeating/).
 
+Vertical says what goes in, horizontal says what comes out.
 ![](http://nicercode.github.io/2014-02-13-UNSW/lessons/40-repeating/full_apply_suite.png)

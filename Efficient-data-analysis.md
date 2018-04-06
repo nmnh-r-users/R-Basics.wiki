@@ -63,12 +63,26 @@ do(iris.grouped, summariseIris(.))
 
 # Chaining
 
-You can chain together functions using the `%>%` operator.  Essentially, the output of one line gets used as the first argument of the next line.
+The package dplyr also introduces the ability to chain functions together using the `%>%` operator.  Essentially, the output of one line gets used as the first argument of the next line.
 
 ```R
-mtcars %>% 
+# instead of running all your actions on separate lines:
+mtcars
+mtcars1 <- group_by(mtcars, cyl, am)
+mtcars2 <- select(mtcars1, mpg, cyl, wt, am)
+mtcars3 <- summarise(mtcars2, avgmpg = mean(mpg), avgwt = mean(wt))
+mtcars4 <- filter(mtcars3, avgmpg > 20)
+mtcars.final <- as.data.frame(mtcars4)
+
+mtcars.final
+
+# you can create a pipeline:
+mtcars.final <- mtcars %>% 
   group_by(cyl, am) %>%
   select(mpg, cyl, wt, am) %>%
   summarise(avgmpg = mean(mpg), avgwt = mean(wt)) %>%
-  filter(avgmpg > 20)
+  filter(avgmpg > 20) %>%
+  as.data.frame
+
+mtcars.final
 ```

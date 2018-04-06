@@ -91,5 +91,6 @@ There are lots of different variations of apply functions.  Pick which one fits 
 ```R
 stuff <- list(c(66:101), "second", mtcars)
 
+# find the length of each element in the list called stuff
 lapply(stuff, FUN = length)
 ```

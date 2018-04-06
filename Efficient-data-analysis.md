@@ -59,7 +59,7 @@ If we wanted something more complex, we can write our own function!  We apply th
 
 ```R
 summariseIris <- function(df){
-  # this function returns a vector including the following values
+  # this function returns a named data frame including the following values
   data.frame(min = min(df$Petal.Width),
              max = max(df$Petal.Width),
              range1 = range(df$Petal.Width)[1],

@@ -16,12 +16,17 @@ spp <- levels(iris$Species)
 spp.vals <- c()
 
 for(i in 1:length(spp)){
+  # subset by species name and isolate Petal.Width
   species.petal.w <- subset(iris, Species == spp[i])$Petal.Width
+  
+  # add a new row to spp.vals with all the sought after values
   spp.vals <- rbind(spp.vals, c(Species = spp[i],
                                 min = min(species.petal.w),
                                 max = max(species.petal.w),
                                 range = range(species.petal.w),
                                 median = median(species.petal.w)))
+  
+  # move on to next species
 }
 spp.vals
 ```

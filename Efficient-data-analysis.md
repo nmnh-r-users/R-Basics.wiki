@@ -148,7 +148,7 @@ mtcars.final
 
 So, I mentioned that dplyr is a version of plyr specifically geared towards making analyses with data frames go smoother.
 
-plyr, however, has a few functions that allow for more than just data frames.
+plyr, however, has a few functions that split-apply-combine more than just data frames.
 
 `ldply()` runs a function (custom or otherwise) over *each* element in a **L**ist and returns a **D**ata frame
 

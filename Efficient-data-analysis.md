@@ -93,13 +93,14 @@ You write functions in the sequence you expect them to be applied (as opposed to
 
 ```R
 sqrt(c(4, 16))
-sum(sqrt(c(4, 16))) # sqrt happens before sum, but here is written after it
 
 # equivalent to:
-
 c(4, 16) %>%
   sqrt
 
+sum(sqrt(c(4, 16))) # sqrt happens before sum, but here is written after it
+
+# equivalent to:
 c(4, 16) %>%
   sqrt %>%
   sum

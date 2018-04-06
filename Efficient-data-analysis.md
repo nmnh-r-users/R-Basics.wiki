@@ -94,7 +94,7 @@ spp.vals
 
 The package dplyr also introduces the ability to chain functions together using the `%>%` operator.  Essentially, the output of one line gets used as the first argument of the next line.  You can chain together any functions, not just ones included in dplyr.
 
-This approach encourages you to write functions in the sequence you expect them to be applied (as opposed to being nested).  It also helps to reduce the number of variables you create.
+This approach encourages you to write functions in the sequence you expect them to be applied (as opposed to being nested).  It also helps reduce the number of variables you make.
 
 ```R
 # simple example 1

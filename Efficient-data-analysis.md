@@ -93,7 +93,6 @@ You write functions in the sequence you expect them to be applied (as opposed to
 
 ```R
 # simple example 1
-
 sqrt(c(4, 16))
 
 # equivalent to:
@@ -101,7 +100,6 @@ c(4, 16) %>%
   sqrt
 
 # simple example 2
-
 sum(sqrt(c(4, 16))) # sqrt happens before sum, but here is written after it
 
 # equivalent to:

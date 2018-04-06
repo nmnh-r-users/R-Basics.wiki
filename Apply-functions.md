@@ -55,7 +55,7 @@ The returned value is the simplest (lowest dimensional) data structure R can man
 > ```
 > Turn to a neighbor and discuss what happened when you tried to apply unique to each data frame and why it happened.
 
-# Custom function
+# Applying custom functions
 
 `apply()` illustrates why building your own custom functions is so incredibly useful.  A custom function could contain any number of manipulations, filters, adjustments you want.  When put into function form, we can then apply it quickly across flexible divisions of your data structure.
 
@@ -71,8 +71,6 @@ customFun(c(2,4,5,1,1,11))
 
 apply(occ, MARGIN = 2, FUN = customFun)
 ```
-
-
 
 
 

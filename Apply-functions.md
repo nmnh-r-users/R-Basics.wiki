@@ -9,6 +9,13 @@ There are lots of different variations of apply functions.  Pick which one fits 
 Remember when we discussed loops that we used a for loop nested inside another for loop to print the contents of each cell to the console.  One updated what column we were in, another updated what row we were in.
 
 ```R
+species <- letters[1:4]
+local.1 <- rep(1, 4)
+local.2 <- c(0, 0, 1, 0)
+local.3 <- c(0, 0, 1, 1)
+local.4 <- c(0, 1, 1, 0)
+occ <- data.frame(local.1, local.2, local.3, local.4)
+rownames(occ) <- species
 
 for(i in 1:length(occ)){ # for each column...
   for(j in 1:length(species)){ # for each row...

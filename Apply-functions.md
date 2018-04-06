@@ -84,3 +84,4 @@ stuff <- list(c(66:101), "second", mtcars)
 # find the length of each element in the list called stuff
 lapply(stuff, FUN = length)
 ```
+Notice the default output is a list.  We'll talk about a few ways to do this that return other data structures.

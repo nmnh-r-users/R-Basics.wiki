@@ -185,6 +185,16 @@ model.per.sp
 str(model.per.sp)
 ```
 
+> ### Exercise
+> 
+> Make a data frame that has all the coefficients from the per-species regressions above.
+> 
+> Use whatever approach you'd like:
+> * apply functions
+> * dplyr functions
+> * plyr functions
+> * for loop
+> Figure out what works for you!
 
 A good overview of what plyr functions can do can be found [here](http://nicercode.github.io/2014-02-13-UNSW/lessons/40-repeating/).
 

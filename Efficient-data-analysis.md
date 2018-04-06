@@ -150,6 +150,6 @@ So I mentioned that dplyr is a version of plyr specifically geared towards makin
 
 plyr, however, has a few functions that allow for more than just data frames.
 
-`ldply()` runs a function (custom or otherwise) over *each* element in a **l**ist and returns a **d**ata frame
+`ldply()` runs a function (custom or otherwise) over *each* element in a **L**ist and returns a **D**ata frame
 
 A good overview of what plyr functions can do can be found [here](http://nicercode.github.io/2014-02-13-UNSW/lessons/40-repeating/).

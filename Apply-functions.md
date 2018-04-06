@@ -2,6 +2,8 @@ The `apply()` family of functions are streamlined ways of performing iterative s
 
 Remember when we discussed loops, we updated some variable (defined in the `for()` function) and re-ran the same code block (`{ }`) with the updated variable over and over again?
 
+An attempt to calculate (and write to a variable!) would look something like this:
+
 ```R
 species <- letters[1:4]
 local.1 <- rep(1, 4)

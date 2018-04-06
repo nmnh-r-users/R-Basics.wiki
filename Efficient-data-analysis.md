@@ -39,6 +39,16 @@ spp.vals <- summarise(iris.grouped,
 
 # if you're done doing all the splitting, you can turn it back into a plain old data frame
 spp.vals <- as.data.frame(spp.vals)
+
+
+summariseIris <- function(df){
+  data.frame(min = min(df$Petal.Width),
+  max = max(df$Petal.Width),
+range = range(df$Petal.Width),
+median = median(df$Petal.Width)
+}
+
+do(iris.grouped, )
 ```
 
 # Chaining

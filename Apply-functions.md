@@ -89,5 +89,7 @@ lapply(data, "[", ,2]
 There are lots of different variations of apply functions.  Pick which one fits the format of the object your are attempting to analyze (e.g., `apply()` works across rows or columns in a vector, matrix, or data frame, `lapply()` works across each element in a list).
 
 ```R
+stuff <- list(c(66:101), "second", mtcars)
+
 lapply(stuff, FUN = length)
 ```

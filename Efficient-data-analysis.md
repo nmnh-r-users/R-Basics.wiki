@@ -92,11 +92,15 @@ The package dplyr also introduces the ability to chain functions together using 
 You write functions in the sequence you expect them to be applied (as opposed to being nested).
 
 ```R
+# simple example 1
+
 sqrt(c(4, 16))
 
 # equivalent to:
 c(4, 16) %>%
   sqrt
+
+# simple example 2
 
 sum(sqrt(c(4, 16))) # sqrt happens before sum, but here is written after it
 
@@ -104,7 +108,8 @@ sum(sqrt(c(4, 16))) # sqrt happens before sum, but here is written after it
 c(4, 16) %>%
   sqrt %>%
   sum
-
+```
+```R
 # instead of running all your actions on separate lines:
 mtcars
 mtcars1 <- group_by(mtcars, cyl, am)

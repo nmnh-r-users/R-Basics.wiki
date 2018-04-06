@@ -82,6 +82,6 @@ There are lots of different variations of apply functions.  Pick which one fits 
 stuff.named <- list(numbers = c(66:101), word = "second", dat = mtcars)
 
 # find the length of each element in the list called stuff
-lapply(stuff, FUN = length)
+lapply(stuff.named, FUN = length)
 ```
 Notice the default output is a list.  We'll talk about a few ways to do this that return other data structures.

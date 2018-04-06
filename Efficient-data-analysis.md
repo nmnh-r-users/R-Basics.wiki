@@ -148,9 +148,9 @@ mtcars.final
 
 So, I mentioned that dplyr is a version of plyr specifically geared towards making analyses with data frames go smoother.
 
-plyr, however, has a few functions that *split* more than just data frames and *combine* into more than just data frames.
+plyr, however, has a few functions that *split* more than just data frames and *combine* into more than just data frames.  You have more control.
 
-`ldply()` runs a function (custom or otherwise) over *each* element in a list and returns a data frame
+`ldply()` runs a function (custom or otherwise) over *each* element in a list and returns a data frame.  This is very similar to `lapply()`, but you designated that the output must be in a data frame structure.
 
 A good overview of what plyr functions can do can be found [here](http://nicercode.github.io/2014-02-13-UNSW/lessons/40-repeating/).
 

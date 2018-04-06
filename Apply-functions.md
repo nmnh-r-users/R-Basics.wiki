@@ -1,8 +1,4 @@
-The `apply()` family of functions can perform much like for loops, but streamlined.
-
-Rather than iterating 
-
-Apply functions are highly efficient for loops.  
+The `apply()` family of functions are streamlined ways of performing loops.
 
 Remember when we discussed loops that we used a for loop nested inside another for loop to print the contents of each cell to the console.  One updated what column we were in, another updated what row we were in.
 
@@ -27,18 +23,28 @@ Notice that the only way to save information in a for loop is to assign it to an
 * do *not* inherently return a value
 * will rewrite the variables inside the loop with each iteration
 
-Apply functions automatically return the results of your function smooshed together.
+Apply functions automatically return the results of your function smooshed together into one object.
 
 General form:
 
 `apply(x, MARGIN, FUN)`
 * `x` is an array or matrix
-* `MARGIN` has two values: 1, which performs over all rows, and 2, which performs over all columns (and `c(1, 2)` performs over rows and columns)
+* `MARGIN` you designate as 1 (to say to iterate over each row), 2 (to say to iterate over each columns), or `c(1, 2)` (to say to iterate over both rows and columns aka every cell)
 * `FUN` is the function to be applied
 
 The for loop above can be rewritten as:
 ```R
 occSums <- apply(occ, MARGIN = 2, FUN = sum)
+```
+
+This is why building your own custom functions is so useful.  Let's imagine I want both the sum and the mean of every column in a data frame.
+
+```R
+customFun <- function(col){
+  c(sum(col), mean(col))
+}
+
+apply(occ, MARGIN = 2, FUN = customFun)
 ```
 
 The returned value is the simplest (lowest dimensional) data structure R can manage.
@@ -75,6 +81,8 @@ lapply(data, "[", ,2]
 
 # Extensions of `apply()`
 
-There are lots of different variations of apply functions.  Pick which one fits the format of the object your are attempting to analyze (e.g., `apply()` works across rows or columns in a data frame, `lapply()` works across each element in a list).
+There are lots of different variations of apply functions.  Pick which one fits the format of the object your are attempting to analyze (e.g., `apply()` works across rows or columns in a vector, matrix, or data frame, `lapply()` works across each element in a list).
 
-
+```R
+lapply(stuff, FUN = length)
+```

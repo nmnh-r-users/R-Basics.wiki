@@ -1,3 +1,6 @@
+* ["split-apply-combine"](https://github.com/nmnh-r-users/R-Basics/wiki/Efficient-data-analysis#split-apply-combine)
+* [Chaining](https://github.com/nmnh-r-users/R-Basics/wiki/Efficient-data-analysis#chaining)
+
 # "split-apply-combine"
 
 Often what you'll want to do with a data frame is not necessarily move through it row by row but group by group.  In other words, you want to

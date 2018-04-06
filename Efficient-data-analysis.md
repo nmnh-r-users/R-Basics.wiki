@@ -4,6 +4,10 @@
 
 Here we'll cover two packages that are useful for analyzing data efficiently and cleanly, plyr and dplyr.  The two are very similar, however dplyr is an updated version of plyr just for data frames.  We'll focus mainly on dplyr, with some comments on plyr at the end.
 
+```R
+library(dplyr)
+```
+
 # "split-apply-combine"
 
 Often what you'll want to do with a data frame is not necessarily move through it row by row but group by group.  In other words, you want to
@@ -150,7 +154,22 @@ So, I mentioned that dplyr is a version of plyr specifically geared towards maki
 
 plyr, however, has a few functions that *split* more than just data frames and *combine* into more than just data frames.  You have more control.
 
+```R
+install.packages("plyr")
+library(plyr)
+```
+
 `ldply()` runs a function (custom or otherwise) over *each* element in a list and returns a data frame.  This is very similar to `lapply()`, but you designated that the output must be in a data frame structure.
+
+```R
+stuff.named <- list(numbers = c(66:101), word = "second", dat = mtcars)
+
+# find the length of each element in the list called stuff
+lapply(stuff.named, FUN = length)
+
+# return it as a data frame instead
+ldply(stuff.named, length)
+```
 
 A good overview of what plyr functions can do can be found [here](http://nicercode.github.io/2014-02-13-UNSW/lessons/40-repeating/).
 

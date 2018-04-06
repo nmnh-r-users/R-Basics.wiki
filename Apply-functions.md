@@ -15,14 +15,17 @@ local.4 <- c(0, 1, 1, 0)
 occ <- data.frame(local.1, local.2, local.3, local.4)
 rownames(occ) <- species
 
-
+occSums <- c()
 
 for(i in 1:length(occ)){ # for each column...
-  
+  localSum <- sum(occ[i, ])
+  occSums <- c(occSums, localSum)
 }
 ```
 
-These are used to apply a function(s) repeatedly over an array or matrix.
+Notice that the only way to save information in a for loop is to assign it to a variable somewhere inside the loop!
+
+Apply functions automatically return the results of your function smooshed together.
 
 General form:
 
@@ -31,11 +34,19 @@ General form:
 * `MARGIN` has two values: 1, which performs over all rows, and 2, which performs over all columns (and `c(1, 2)` performs over rows and columns)
 * `FUN` is the function to be applied
 
+The for loop above can be rewritten as:
 ```R
-apply(occ, MARGIN = 1, FUN = sum)
-
-apply(occ, MARGIN = 2, FUN = sum)
+occSums <- apply(occ, MARGIN = 2, FUN = sum)
 ```
+
+### Exercise
+```R
+names1 <- data.frame(
+```
+
+
+
+
 
 Other `apply`-family functions:
 ```R

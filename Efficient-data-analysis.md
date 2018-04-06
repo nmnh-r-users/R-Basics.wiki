@@ -179,7 +179,10 @@ sepal.model <- function(sp){
   return(lm(Sepal.Length ~ Sepal.Width, data = sp))
 }
 
-dlply(iris, .(Species), sepal.model)
+model.per.sp <- dlply(iris, .(Species), sepal.model)
+
+model.per.sp
+str(model.per.sp)
 ```
 
 

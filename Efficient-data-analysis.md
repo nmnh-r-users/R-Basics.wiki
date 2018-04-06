@@ -14,7 +14,7 @@ mean.data <- iris %>%
 
 # "split-apply-combine"
 
-Often what you'll want to do with a data frame is not necessarily move through it row by row but group by group.  In other words, you want to split it apart by some grouping designated in one of the columns, apply some function or functions to the group, then combine your findings into a data frame.
+Often what you'll want to do with a data frame is not necessarily move through it row by row but group by group.  In other words, you want to **split** it apart by some grouping designated in one of the columns, **apply** an action or multiple actions to the group, then **combine** your findings into a data frame.
 
 Recall the practice problem: Get the minimum value, maximum value, range of values, and median value of petal widths for each species.
 
@@ -38,6 +38,8 @@ spp.vals
 ```
 
 Creating a results table and storing values in it is not a straightforward task.
+
+The dplyr package provides functions that 
 
 ```R
 iris.grouped <- group_by(iris, Species)

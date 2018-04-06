@@ -74,16 +74,6 @@ customFun(c(2,4,5,1,1,11))
 apply(occ, MARGIN = 2, FUN = customFun)
 ```
 
-
-
-Other `apply`-family functions:
-```R
-lapply() #output is a list; extremely helpful when making aggregations
-	from multiple dataframes or model outputs
-lapply(data, "[", ,2]
-```
-
-
 # Extensions of `apply()`
 
 There are lots of different variations of apply functions.  Pick which one fits the format of the object your are attempting to analyze (e.g., `apply()` works across rows or columns in a vector, matrix, or data frame, `lapply()` works across each element in a list).

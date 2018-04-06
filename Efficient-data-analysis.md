@@ -7,7 +7,7 @@ Often what you'll want to do with a data frame is not necessarily move through i
 
 Recall the practice problem: Get the minimum value, maximum value, range of values, and median value of petal widths for each species.
 
-You could do this in a for loop.  An example would be something like this (but there are zillion ways to accomplish the same task):
+You could do this in a for loop, where you subset `iris` by species and then run your actions on the subset.  An example would be something like this (but there are zillion ways to accomplish the same task):
 
 ```R
 spp <- levels(iris$Species)

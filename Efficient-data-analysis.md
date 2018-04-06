@@ -75,7 +75,7 @@ spp.vals
 > 
 > The line below loads a dataset of fossil occurrences of whales.
 > 
-> Using any approach you feel comfortable using, tell me how many unique genera have been found in each county.
+> Using any approach you feel comfortable using, tell me how many unique genera have been found in each county.  Keep this in a variable called `county.diversity` where one column has your county and another column has your genus count.
 > 
 > ```R
 > whales <- read.csv("https://paleobiodb.org/data1.2/occs/list.txt?base_name=Cetacea&interval=Miocene&show=loc,class")
@@ -83,9 +83,16 @@ spp.vals
 
 # Chaining
 
-The package dplyr also introduces the ability to chain functions together using the `%>%` operator.  Essentially, the output of one line gets used as the first argument of the next line.
+The package dplyr also introduces the ability to chain functions together using the `%>%` operator.  Essentially, the output of one line gets used as the first argument of the next line.  You can chain together any functions, not just ones included in dplyr.
 
 ```R
+c(4, 16) %>%
+  sqrt
+
+c(4, 16) %>%
+  sqrt %>%
+  sum
+
 # instead of running all your actions on separate lines:
 mtcars
 mtcars1 <- group_by(mtcars, cyl, am)
@@ -106,3 +113,7 @@ mtcars.final <- mtcars %>%
 
 mtcars.final
 ```
+
+### Exercise
+
+Rewrite the whale diversity functions 

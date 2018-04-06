@@ -37,7 +37,7 @@ for(i in 1:length(spp)){
 spp.vals
 ```
 
-Creating a results table and storing values in it is not a straightforward task.
+Notice again here we have to write the values that we want to keep to an outside variable, since the next iteration of the for loop will rewrite all the variables in the curly brackets.
 
 The dplyr package provides functions that streamline this process using intuitive function names.  For example, the above for loop can be rewritten using dplyr functions `group_by()` and `summarise()` as:
 
@@ -94,7 +94,7 @@ spp.vals
 > whales <- read.csv("https://paleobiodb.org/data1.2/occs/list.txt?base_name=Cetacea&interval=Miocene&show=loc,class")
 > ```
 > Bonus:
-> Merge `county.diversity` back into `whales`.  Now you have a column that tells you how many genera shared a county with each occurrence!
+> Merge `county.diversity` into `whales`.  Now you have a column that tells you how many genera shared a county with each occurrence!
 
 # Chaining
 

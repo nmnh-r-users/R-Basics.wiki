@@ -75,11 +75,15 @@ spp.vals
 > 
 > The line below loads a dataset of fossil occurrences of whales.
 > 
-> Using any approach you feel comfortable using, tell me how many unique genera have been found in each county.  Store your counts in a data frame called `county.diversity` where one column has your county and another column has your genus count.
+> Using any approach you feel comfortable using, tell me how many unique genera have been found in each county.
+> 
+> Store your counts in a data frame called `county.diversity` where one column has your county ("county") and another column has your genus count ("county.diversity").
 > 
 > ```R
 > whales <- read.csv("https://paleobiodb.org/data1.2/occs/list.txt?base_name=Cetacea&interval=Miocene&show=loc,class")
 > ```
+> Bonus:
+> Merge `county.diversity` back into `whales`.  Now you have a column that tells you how many genera shared a county with each occurrence!
 
 # Chaining
 

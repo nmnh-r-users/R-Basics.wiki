@@ -46,8 +46,13 @@ spp.vals <- summarise(iris.grouped,
 # from a "tibble" back into a plain old data frame
 spp.vals <- as.data.frame(spp.vals)
 
+spp.vals
+```
 
-# if we wanted something more complex (like including the range, which has 
+If we wanted something more complex, we can write our own function!  We apply this to our groups using the `do()` function. 
+ The `.` symbol is a stand-in for your subset data frame ("group").
+
+```R
 summariseIris <- function(df){
   # this function returns a vector including the following values
   data.frame(min = min(df$Petal.Width),
@@ -57,8 +62,13 @@ summariseIris <- function(df){
              median = median(df$Petal.Width))
 }
 
-do(iris.grouped, summariseIris(.))
+# check to make sure our function works with a data frame we know
+summariseIris(iris)
 
+spp.vals <- do(iris.grouped, summariseIris(.))
+spp.vals <- as.data.frame(spp.vals)
+
+spp.vals
 ```
 
 # Chaining

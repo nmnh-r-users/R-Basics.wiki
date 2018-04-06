@@ -1,17 +1,3 @@
-dplyr
-example
-```R
-mean.data <- ddply(iris, ‘Species’, function(df){ #or ‘Species’
-  avg <- mean(df$Sepal.Length)
-  return(avg)
-})
-
-mean.data <- iris %>%
-  group_by(Species) %>%
-  summarise(avg = mean(Sepal.Width)) %>%
-  as.data.frame
-```
-
 # "split-apply-combine"
 
 Often what you'll want to do with a data frame is not necessarily move through it row by row but group by group.  In other words, you want to

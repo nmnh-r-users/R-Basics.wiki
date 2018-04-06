@@ -14,6 +14,12 @@ mean.data <- iris %>%
 
 # "split-apply-combine"
 
+Often what you'll want to do with a data frame is not necessarily move through it row by row but group by group.  In other words, you want to split it apart by some grouping designated in one of the columns, apply some function or functions to the group, then combine your findings into a data frame.
+
+Recall the practice problem: Get the minimum value, maximum value, range of values, and median value of petal widths for each species.
+
+You could do this in a for loop.  An example would be something like this (but there are zillion ways to accomplish the same task):
+
 ```R
 spp <- levels(iris$Species)
 
@@ -31,14 +37,23 @@ for(i in 1:length(spp)){
 spp.vals
 ```
 
+Creating a results table and storing values in it is not a straightforward task.
+
+iris.grouped <- group_by(iris, Species)
+spp.vals <- summarise(iris.grouped,
+                      min = min(species.petal.w),
+                      max = max(species.petal.w),
+                      median = median(species.petal.w))
+
+
 # Chaining
 
-You can chain together functions using the `%.%` operator.  Essentially, the output of one line gets used as the first argument of the next line.
+You can chain together functions using the `%>%` operator.  Essentially, the output of one line gets used as the first argument of the next line.
 
 ```R
-mtcars %.% 
-  group_by(cyl, am) %.%
-  select(mpg, cyl, wt, am) %.%
-  summarise(avgmpg = mean(mpg), avgwt = mean(wt)) %.%
+mtcars %>% 
+  group_by(cyl, am) %>%
+  select(mpg, cyl, wt, am) %>%
+  summarise(avgmpg = mean(mpg), avgwt = mean(wt)) %>%
   filter(avgmpg > 20)
 ```

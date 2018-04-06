@@ -82,7 +82,7 @@ spp.vals
 > 
 > Using any approach you feel comfortable using, tell me how many unique genera have been found in each county.
 > 
-> Store your counts in a data frame called `county.diversity` where one column has your county ("county") and another column has your genus count ("county.diversity").
+> Store your counts in a data frame called `county.diversity` where one column has your county ("county") and another column has your genus count ("county_div").
 > 
 > ```R
 > whales <- read.csv("https://paleobiodb.org/data1.2/occs/list.txt?base_name=Cetacea&interval=Miocene&show=loc,class")
@@ -136,4 +136,4 @@ mtcars.final
 
 > ### Exercise
 > 
-> Rewrite the fossil whale example as one chain of functions.
+> Rewrite the fossil whale example into one chain of functions.

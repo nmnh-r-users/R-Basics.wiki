@@ -73,7 +73,9 @@ spp.vals
 
 > ### Exercise
 > 
-> Below loads a dataset of fossil occurrences of whales.  Using any approach you feel comfortable using, tell me how many unique genera have been found in each county.
+> The line below loads a dataset of fossil occurrences of whales.
+> 
+> Using any approach you feel comfortable using, tell me how many unique genera have been found in each county.
 > 
 > ```R
 > whales <- read.csv("https://paleobiodb.org/data1.2/occs/list.txt?base_name=Cetacea&interval=Miocene&show=loc,class")

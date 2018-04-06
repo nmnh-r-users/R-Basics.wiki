@@ -39,12 +39,13 @@ spp.vals
 
 Creating a results table and storing values in it is not a straightforward task.
 
+```R
 iris.grouped <- group_by(iris, Species)
 spp.vals <- summarise(iris.grouped,
                       min = min(species.petal.w),
                       max = max(species.petal.w),
                       median = median(species.petal.w))
-
+```
 
 # Chaining
 

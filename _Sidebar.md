@@ -20,6 +20,7 @@ Day 4
 * [Building functions](https://github.com/nmnh-r-users/R-Basics/wiki/Building-Functions)
 * [Plotting basics](https://github.com/nmnh-r-users/R-Basics/wiki/Plotting-Basics)
 * [Practice](https://github.com/nmnh-r-users/R-Basics/wiki/Day-4-Practice)
+* [Recap](https://github.com/nmnh-r-users/R-Basics/wiki/Day-4-recap)
 
 Day 5
 * [Apply functions](https://github.com/nmnh-r-users/R-Basics/wiki/Apply-functions)

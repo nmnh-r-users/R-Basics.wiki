@@ -39,14 +39,17 @@ spp.vals
 
 Creating a results table and storing values in it is not a straightforward task.
 
-The dplyr package provides functions that 
+The dplyr package provides functions that streamline this process using intuitive function names.  For example, the above for loop can be rewritten using dplyr functions `group_by()` and `summarise()` as:
 
 ```R
 iris.grouped <- group_by(iris, Species)
 spp.vals <- summarise(iris.grouped,
-                      min = min(species.petal.w),
-                      max = max(species.petal.w),
-                      median = median(species.petal.w))
+                      min = min(Petal.Width),
+                      max = max(Petal.Width),
+                      median = median(Petal.Width))
+
+# if you're done doing all the splitting, you can turn it back into a plain old data frame
+spp.vals <- as.data.frame(spp.vals)
 ```
 
 # Chaining

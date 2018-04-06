@@ -25,7 +25,7 @@ for(i in 1:length(occ)){ # for each column...
 
 Notice that the only way to save information in a for loop is to assign it to an external variable while inside the loop!  Loops
 * do *not* inherently return a value
-* will rewrite loop-internal variables with each iteration if not stored outside of the loop
+* will rewrite the variables inside the loop with each iteration
 
 Apply functions automatically return the results of your function smooshed together.
 

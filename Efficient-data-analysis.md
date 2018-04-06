@@ -55,7 +55,7 @@ spp.vals
 ```
 
 If we wanted something more complex, we can write our own function!  We apply this to our groups using the `do()` function. 
- The `.` symbol is a stand-in for your subset data frame ("group").
+ The `.` symbol is a stand-in for your subsetted data frame ("group").
 
 ```R
 summariseIris <- function(df){

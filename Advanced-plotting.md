@@ -280,80 +280,11 @@ Packages of interest (this list can grow):
 * [cowplot](https://cran.r-project.org/web/packages/cowplot/vignettes/introduction.html) and others - arrange ggplot objects with panel labels and flexible spacing
 * [ggrepel](https://cran.r-project.org/web/packages/ggrepel/vignettes/ggrepel.html) - offset labels to improve readability
 
-# Example
+# Decode
 
-```R
-# initiate plot for intervals
-plot.time <- ggplot(cretaceous.div, aes(x = mid_ma)) +
-  geom_rect(aes(xmin = min_ma, xmax = max_ma, ymin = 0, ymax = Inf, fill = rep_len(c("a", "b"), nrow(cretaceous.div)))) +
-  scale_fill_manual(guide = "none", values = c("white", "grey92")) +
-  theme_classic() +
-  scale_x_reverse("Time (Mya)", expand = c(0, 0), breaks = seq(65, 145, 10)) +
-  theme(text = element_text(size = 16),
-        axis.ticks.length = unit(.5, "cm"),
-        axis.title.x = element_blank(),
-        axis.text.x = element_blank(),
-        axis.ticks.x = element_blank(),
-        axis.text.y = element_text(margin = margin(0, 5, 0, 10, "pt")),
-        panel.border = element_rect(size = 1, color = "black", fill = NA),
-        plot.margin = unit(c(0, 1, 0, 1), "cm"))
-plot.time
+What does it take to get a plot like this?
 
-# diversity in study (treatise and morphological datasets)
-plot.div <- plot.time +
-  expand_limits(y = 147) +
-  geom_line(aes(y = div, lty = dataset), size = 1.2) +
-  scale_linetype_manual(guide = "none", values = c("dashed", "solid")) +
-  geom_point(aes(y = div), size = 2, shape = 21, fill = "white", color = "black", stroke = 2) +
-  geom_line(aes(y = Nb, x = max_ma, lty = dataset), size = 1.2, color = "#D38020") +
-  geom_point(aes(y = Nb, x = max_ma), size = 2, shape = 23, fill = "white", color = "#D38020", stroke = 2) +
-  scale_y_continuous("Number of genera", expand = c(0, 0), breaks = seq(0, 200, 25))
-plot.div
-
-# per capita extinction rate
-plot.ext <- plot.time +
-  expand_limits(y = 0.75) +
-  geom_line(aes(y = q, lty = dataset), size = 1.2) +
-  scale_linetype_manual(guide = "none", values = c("dashed", "solid")) +
-  geom_point(aes(y = q), size = 2, shape = 21, fill = "white", color = "black", stroke = 2) +
-  scale_y_continuous("Per capita extinction rate", expand = c(0, 0))
-plot.ext
-
-# plot timescale
-plot.scale <- ggplot(cretaceous.time) +
-  geom_rect(aes(xmin = min_ma, xmax = max_ma, ymin = 3, ymax = 6), fill = "white", color = "black") +
-  geom_rect(data = unique(cretaceous.time[, c("epoch", "epoch.min", "epoch.max", "epoch.mid")]), aes(xmin = epoch.min, xmax = epoch.max, ymin = 0, ymax = 3), fill = "white", color = "black") +
-  geom_text(aes(label = abbrev, x = mid_ma, y = 4.5), vjust = "center", hjust = "center") +
-  geom_text(data = unique(cretaceous.time[, c("epoch", "epoch.min", "epoch.max", "epoch.mid")]), aes(label = epoch, x = epoch.mid, y = 1.5), vjust = "center", hjust = "center") +
-  scale_x_reverse("Time (Ma)", breaks = seq(65, 145, 10)) +
-  ylim(0, 6) +
-  coord_fixed(expand = F) +
-  theme_classic() +
-  theme(text = element_text(size = 16),
-        axis.ticks.length = unit(.5, "cm"),
-        axis.ticks.y = element_blank(),
-        axis.text.x = element_text(margin = margin(5, 0, 10, 0, "pt")),
-        axis.text.y = element_blank(),
-        axis.line = element_blank(),
-        axis.title.y = element_blank(),
-        panel.border = element_rect(size = 1, color = "black", fill = NA),
-        plot.margin = unit(c(-2, 1, 0, 1), "cm"))
-plot.scale
-
-# add legend to timescale to render at bottom of the plot
-plot.comp.scale <- plot.scale +
-  geom_line(data = cretaceous.div, aes(x = mid_ma, y = q, lty = dataset), size = 1.2, alpha = 0) +
-  scale_linetype_manual(values = c("dashed", "solid"), labels = c("Wright et al. (1996)       ", "This study")) +
-  guides(linetype = guide_legend(override.aes = list(alpha = 1))) +
-  theme(legend.position = "bottom",
-        legend.title = element_blank(),
-        legend.key.width = unit(2, "cm"))
-plot.comp.scale
-
-plot.comp.div <- plot_grid(plot.div, plot.ext, plot.comp.scale, ncol = 1, align = "v", labels = c("A", "B"), label_size = 18, scale = 0.95)
-plot.comp.div
-```
-
+<img src="https://github.com/nmnh-r-users/R-Basics/blob/master/plot.div.png" width = "60%">
 
 # References
 

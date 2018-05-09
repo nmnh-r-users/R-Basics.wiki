@@ -6,6 +6,8 @@
 * [Facets (`facet_wrap()` and `facet_grid()`)](https://github.com/nmnh-r-users/R-Basics/wiki/Advanced-plotting#facets-facet_wrap-and-facet_grid)
 * [Changing cosmetic details](https://github.com/nmnh-r-users/R-Basics/wiki/Advanced-plotting#changing-cosmetic-details)
 * [More](https://github.com/nmnh-r-users/R-Basics/wiki/Advanced-plotting#more)
+* [Extending ggplot2](https://github.com/nmnh-r-users/R-Basics/wiki/Advanced-plotting#extending-ggplot2)
+* [Decode](https://github.com/nmnh-r-users/R-Basics/wiki/Advanced-plotting#decode)
 * [References](https://github.com/nmnh-r-users/R-Basics/wiki/Advanced-plotting#references)
 
 ggplot2 is a widely used package for data visualization, allowing you to create highly customizable plots with aesthetically pleasing defaults.  Documentation for ggplot2 is quite good and many resources exist out there that can provide you with example code for various modifications.
@@ -298,4 +300,4 @@ Packages of interest (this list can grow):
 
 [Cheat sheet](https://www.rstudio.com/wp-content/uploads/2015/03/ggplot2-cheatsheet.pdf)
 
-[Breaking down a plot from the Economist](http://tutorials.iq.harvard.edu/R/Rgraphics/Rgraphics.html#putting_it_all_together)
+\*\*[Breaking down a plot from the Economist](http://tutorials.iq.harvard.edu/R/Rgraphics/Rgraphics.html#putting_it_all_together)\*\* (this is a fun one)

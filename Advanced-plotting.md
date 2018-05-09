@@ -282,9 +282,13 @@ Packages of interest (this list can grow):
 
 # Decode
 
-What does it take to get a plot like this?
+* What components are in this plot?
+* How many datasets are being used?
+* What is the order in which you have to add elements?
 
-<img src="https://github.com/nmnh-r-users/R-Basics/blob/master/plot.div.png" width = "60%">
+<img src="https://github.com/nmnh-r-users/R-Basics/blob/master/plot.div.png" width = "80%">
+
+[annotated version](https://github.com/nmnh-r-users/R-Basics/blob/master/plot.div.annotated.png)
 
 # References
 

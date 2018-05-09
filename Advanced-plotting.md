@@ -290,7 +290,7 @@ Packages of interest (this list can grow):
 
 <img src="https://github.com/nmnh-r-users/R-Basics/blob/master/plot.div.png" width = "80%">
 
-[annotated version](https://github.com/nmnh-r-users/R-Basics/blob/master/plot.div.annotated.png)
+[annotated version](https://github.com/nmnh-r-users/R-Basics/blob/master/plot.div.annotate.png)
 
 # References
 

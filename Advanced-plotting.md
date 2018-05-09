@@ -279,7 +279,7 @@ There exist many packages that build on ggplot2 to provide shortcuts for visuali
 
 Packages of interest (this list can grow):
 * [ggtree](https://bioconductor.org/packages/release/bioc/html/ggtree.html) - for visualizing phylogenetic trees, including annotations, figures, etc.
-* [cowplot](https://cran.r-project.org/web/packages/cowplot/vignettes/introduction.html) and others - arrange ggplot objects with panel labels and flexible spacing
+* [cowplot](https://cran.r-project.org/web/packages/cowplot/vignettes/introduction.html), [patchwork](https://github.com/thomasp85/patchwork), and others - arrange ggplot objects with panel labels and flexible spacing
 * [ggrepel](https://cran.r-project.org/web/packages/ggrepel/vignettes/ggrepel.html) - offset labels to improve readability
 
 # Decode

@@ -284,7 +284,7 @@ Packages of interest (this list can grow):
 
 # Decode
 
-* What components are in this plot?
+* What geoms are in this plot?
 * How many datasets are being used?
 * What is the order in which you have to add elements?
 
